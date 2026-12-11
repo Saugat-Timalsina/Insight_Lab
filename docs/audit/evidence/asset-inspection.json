@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-10",
+  "staticFiles": 44,
+  "publicSourceMaps": [],
+  "checkedPatterns": ["privateKey", "apiKeyShape", "freshCanary"],
+  "matches": [],
+  "limits": "Bounded pattern scan and source/build review, not exhaustive secret or vulnerability detection."
+}

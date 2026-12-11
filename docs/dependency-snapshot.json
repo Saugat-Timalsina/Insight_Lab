@@ -1,0 +1,229 @@
+{
+  "accessedDate": "2026-12-08",
+  "method": "Read-only HTTPS npm registry latest metadata; no install or dependency resolution",
+  "packages": [
+    {
+      "name": "next",
+      "version": "16.5.1",
+      "engines": {
+        "node": ">=20.9.0"
+      },
+      "peerDependencies": {
+        "sass": "^1.3.0",
+        "react": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
+        "react-dom": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
+        "@playwright/test": "^1.51.1",
+        "@opentelemetry/api": "^1.1.0",
+        "babel-plugin-react-compiler": "*"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/next/latest"
+    },
+    {
+      "name": "create-next-app",
+      "version": "16.5.1",
+      "engines": {
+        "node": ">=20.9.0"
+      },
+      "peerDependencies": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/create-next-app/latest"
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "engines": {
+        "node": ">=0.10.0"
+      },
+      "peerDependencies": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/react/latest"
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "engines": null,
+      "peerDependencies": {
+        "react": "^19.3.1"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/react-dom/latest"
+    },
+    {
+      "name": "typescript",
+      "version": "7.0.2",
+      "engines": {
+        "node": ">=16.20.0"
+      },
+      "peerDependencies": null,
+      "license": "Apache-2.0",
+      "source": "https://registry.npmjs.org/typescript/latest"
+    },
+    {
+      "name": "tailwindcss",
+      "version": "4.3.5",
+      "engines": null,
+      "peerDependencies": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/tailwindcss/latest"
+    },
+    {
+      "name": "@tailwindcss/postcss",
+      "version": "4.3.5",
+      "engines": null,
+      "peerDependencies": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@tailwindcss%2Fpostcss/latest"
+    },
+    {
+      "name": "papaparse",
+      "version": "5.7.1",
+      "engines": null,
+      "peerDependencies": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/papaparse/latest"
+    },
+    {
+      "name": "@types/papaparse",
+      "version": "5.5.2",
+      "engines": null,
+      "peerDependencies": {},
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@types%2Fpapaparse/latest"
+    },
+    {
+      "name": "recharts",
+      "version": "3.11.3",
+      "engines": {
+        "node": ">=18"
+      },
+      "peerDependencies": {
+        "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+        "react-is": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+        "react-dom": "^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+        "@types/react": "*"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/recharts/latest"
+    },
+    {
+      "name": "simple-statistics",
+      "version": "8.0.0",
+      "engines": {
+        "node": "*"
+      },
+      "peerDependencies": null,
+      "license": "ISC",
+      "source": "https://registry.npmjs.org/simple-statistics/latest"
+    },
+    {
+      "name": "vitest",
+      "version": "5.1.2",
+      "engines": {
+        "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+      },
+      "peerDependencies": {
+        "vite": "^6.4.0 || ^7.0.0 || ^8.0.0",
+        "jsdom": "*",
+        "happy-dom": "*",
+        "@vitest/ui": "5.1.2",
+        "@types/node": "^22.0.0 || >=24.0.0",
+        "@edge-runtime/vm": "*",
+        "@opentelemetry/api": "^1.9.0",
+        "@vitest/coverage-v8": "5.1.2",
+        "@vitest/browser-preview": "5.1.2",
+        "@vitest/coverage-istanbul": "5.1.2",
+        "@vitest/browser-playwright": "5.1.2",
+        "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/vitest/latest"
+    },
+    {
+      "name": "@vitest/coverage-v8",
+      "version": "5.1.2",
+      "engines": null,
+      "peerDependencies": {
+        "vitest": "5.1.2",
+        "@vitest/browser": "5.1.2"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@vitest%2Fcoverage-v8/latest"
+    },
+    {
+      "name": "@playwright/test",
+      "version": "1.65.2",
+      "engines": {
+        "node": ">=20"
+      },
+      "peerDependencies": null,
+      "license": "Apache-2.0",
+      "source": "https://registry.npmjs.org/@playwright%2Ftest/latest"
+    },
+    {
+      "name": "eslint",
+      "version": "10.16.0",
+      "engines": {
+        "node": "^20.19.0 || ^22.13.0 || >=24"
+      },
+      "peerDependencies": {
+        "jiti": "*"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/eslint/latest"
+    },
+    {
+      "name": "eslint-config-next",
+      "version": "16.5.1",
+      "engines": null,
+      "peerDependencies": {
+        "eslint": ">=9.0.0",
+        "typescript": ">=4.8.4 <6.1.0"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/eslint-config-next/latest"
+    },
+    {
+      "name": "prettier",
+      "version": "3.10.2",
+      "engines": {
+        "node": ">=14"
+      },
+      "peerDependencies": null,
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/prettier/latest"
+    },
+    {
+      "name": "eslint-config-prettier",
+      "version": "10.2.0",
+      "engines": null,
+      "peerDependencies": {
+        "eslint": ">=7.0.0"
+      },
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/eslint-config-prettier/latest"
+    },
+    {
+      "name": "@axe-core/playwright",
+      "version": "4.14.1",
+      "engines": {
+        "node": ">=22.12.0"
+      },
+      "peerDependencies": {
+        "playwright-core": ">= 1.0.0"
+      },
+      "license": "MPL-2.0",
+      "source": "https://registry.npmjs.org/@axe-core%2Fplaywright/latest"
+    }
+  ],
+  "compatibleSelections": {
+    "typescript": "6.0.3",
+    "eslint": "9.39.5",
+    "@types/node": "24.19.4"
+  },
+  "compatibilityNotes": [
+    "Latest TypeScript exceeds eslint-config-next 16.5.1 peer upper bound <6.1.0.",
+    "Latest ESLint exceeds several Next lint plugin peer upper bounds.",
+    "These observations are not a lockfile or installation test."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "representation",
+  "version": "1.0",
+  "synthetic": true,
+  "creator": "Saugat Timalsina / InsightLab",
+  "created": "2026-12-08",
+  "license": "Release license pending; original synthetic data, no third-party source.",
+  "source": "Original synthetic construction; no observed people or places.",
+  "description": "40 invented trips; 36 Riverside/4 Hilltop; one 180-minute journey; constant recruitment source.",
+  "construction": "i=1..40; ordinary time=12+(3i mod 17); final time=180; area split 36/4. Fictional convenience-sample context, no real population.",
+  "rowCount": 40,
+  "columns": [
+    {
+      "name": "trip_id",
+      "definition": "Fictional trip id; labels are not measurements"
+    },
+    {
+      "name": "area",
+      "definition": "Fictional area; labels are not measurements"
+    },
+    {
+      "name": "travel_minutes",
+      "definition": "Invented travel duration in minutes"
+    },
+    {
+      "name": "mode",
+      "definition": "Fictional mode; labels are not measurements"
+    },
+    {
+      "name": "recruitment",
+      "definition": "Fictional recruitment; labels are not measurements"
+    }
+  ],
+  "limitations": [
+    "Invented observations; no empirical population claims.",
+    "For learning and software verification only."
+  ]
+}

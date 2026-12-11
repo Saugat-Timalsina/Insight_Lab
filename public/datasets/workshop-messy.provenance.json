@@ -1,0 +1,42 @@
+{
+  "id": "messy",
+  "version": "1.0",
+  "synthetic": true,
+  "creator": "Saugat Timalsina / InsightLab",
+  "created": "2026-12-08",
+  "license": "Release license pending; original synthetic data, no third-party source.",
+  "source": "Original synthetic construction; no observed people or places.",
+  "description": "16 invented records; two duplicate excess rows, blanks, literal NA, spaced values, and mixed rating/minutes fields.",
+  "construction": "Hand-authored 14 distinct fictional records with two exact repeated rows.",
+  "rowCount": 16,
+  "columns": [
+    {
+      "name": "participant_id",
+      "definition": "Fictional participant id; labels are not measurements"
+    },
+    {
+      "name": "session",
+      "definition": "Fictional session; labels are not measurements"
+    },
+    {
+      "name": "minutes",
+      "definition": "Invented session attendance duration in minutes"
+    },
+    {
+      "name": "rating",
+      "definition": "Fictional 1\u20135 response with deliberate inconsistent entries"
+    },
+    {
+      "name": "attended",
+      "definition": "Fictional attended; labels are not measurements"
+    },
+    {
+      "name": "note",
+      "definition": "Fictional note; labels are not measurements"
+    }
+  ],
+  "limitations": [
+    "Invented observations; no empirical population claims.",
+    "For learning and software verification only."
+  ]
+}

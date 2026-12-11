@@ -1,0 +1,16 @@
+name: Statistical or educational review
+description: Identify a specific method, rule or explanation requiring review.
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Method, rule or criterion ID, candidate commit and synthetic example
+    validations:
+      required: true
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: Expected result or interpretation and independent reference
+      description: Separate verified error, pedagogical concern and untested hypothesis. No real student records.
+    validations:
+      required: true

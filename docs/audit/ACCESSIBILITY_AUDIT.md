@@ -1,0 +1,25 @@
+# Accessibility and user-experience audit
+
+2026-12-10. Automated production review uses Playwright **1.65.2** and axe-core through **@axe-core/playwright 4.14.1**, Chromium, Firefox and WebKit projects. WebKit is an automated engine, not an actual Safari/VoiceOver test. Agent visual inspection uses original native browser screenshots, not an image reconstruction.
+
+## Route and interaction scope
+
+All ten public routes (`/`, About, Docs, Privacy and all six functional modules) receive fresh **wcag2a, wcag2aa, wcag21aa, wcag22aa** scans without exclusions at **720×500 CSS px**, reduced-motion emulation, page-overflow and visible-button minimum-size checks. The test now explicitly waits for `main h1`, preventing a loading shell from falsely satisfying the scan. The strengthened final run passes **3/3** across engines after the full suite. Inherited loaded/expanded module scans at **1440/ 390/ 320 CSS px**, every statistical method, all eight Bias lessons, seven Evidence demos and all 24 Readiness criteria remain passing in the complete suite.
+
+Supplemental native keyboard review visits every route: Tab exposes **Skip to content**; Enter moves focus to `main`. At 390 px, keyboard opens the menu, Escape closes it and returns focus to its button. Actual normal production returns 404 and hides the internal technical fixture. [Route record](evidence/route-review.json). Existing production journeys exercise native selectors, sliders, review/disclosure buttons, cancellation/errors, confirmed clear/reset and numerical scroll regions. Status/alert roles and accessible names were inspected in source and exercised by browser checks; their spoken announcement timing is unverified without assistive technology.
+
+720×500 models the layout space of 1440×1000 at 200% zoom. It **does not operate the browser/OS zoom control** or test text-only zoom. Separate 320 CSS-pixel reflow checks cover narrow layout; scrollable two-dimensional chart/table regions are intentional. Visible buttons meet 24×24 CSS px in the fresh route probe. This is not a blanket target-size claim for every inline link/native control; [WCAG 2.2 minimum-target guidance](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) includes spacing, inline and native-control exceptions.
+
+## Native visual review
+
+Inspected **26 fresh screenshots** in `evidence/screenshots/`: loaded Doctor, scatter/line/12-variable heatmap, Statistics, Evidence and Readiness/Bias views at **1440×1000 and 390×1000**; full Home/About/Docs/Privacy at both widths; mobile navigation and an 80-entry journal fragment. Public-page captures were corrected to await loaded content before review. Screenshots are representative states/regions, not a claim that every offscreen pixel or all combinations were visually inspected.
+
+Observed consistent typography, teal/navy hierarchy, readable wrapping, clear source/eligible/displayed counts and visible focus. Small-screen forms stack and action labels remain readable. The 20,000-row scatter explicitly distinguishes its 1,000 display marks from full-data statistics. The dense 12-variable heatmap horizontally scrolls within its canvas, has signed numeric labels/pairwise n and table alternatives; it does not squeeze all cells into a phone width. The date fixture exposes a dense oscillating mean line with its aggregation and chronological explanation; a narrow y-range requires the stated units/context and is not a zero-baseline bar. The mobile line screenshot includes an ordinary hover tooltip, not a permanent overlay. Long journal text wraps but makes a long page; the screenshot is a fragment, not an image of all 80 entries.
+
+Readiness shows review activity separately from scientific validity and explicitly labels missing chart linkage in the measured source workflow. Evidence counts carry a no-quality-score explanation; source/design assertions remain unverified. Empty Studio's obsolete future-work text is corrected (A8-10). No redesign was needed.
+
+## Limitations and release conditions
+
+No actual VoiceOver, NVDA, JAWS, switch/voice input, physical touch device, real iOS/Android Safari, text-only zoom or classroom-device test occurred. Axe does not establish reading order quality, understandable statistical wording, cognitive accessibility or complete WCAG conformance. Form-level focus restoration after every reset/error was not exhaustively tested with assistive technology. Color/contrast checks apply to the scanned rendered states, not an unconditional palette or future theme guarantee.
+
+The Firefox option-query crash investigation is retained in [test quality](TEST_QUALITY_AUDIT.md); all final Firefox assertions pass with native option observation, but the underlying Gecko/automation cause remains unresolved. Real Firefox plus assistive technology should be included in release validation. Conduct target-device, screen-reader and actual-zoom sessions before broad/unsupervised educational use; record outcomes instead of claiming certification. No external educator/student usability evaluation was performed.

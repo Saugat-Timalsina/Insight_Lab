@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-08",
+  "runtime": {
+    "node": "v24.22.0",
+    "browser": "159.0.8154.6",
+    "arch": "arm64",
+    "osRelease": "25.5.0",
+    "cpu": "Apple M5",
+    "memoryGiB": 24
+  },
+  "method": "Three fresh browser workers per case; warm worker asset cache; fixed synthetic CSV. Wall includes startup, File read, parsing, profiling and profile reply; main heartbeat every 10 ms. Full UI maximum-file run separately measures restart through first 20-row preview.",
+  "measurements": [
+    {
+      "rows": 100,
+      "columns": 12,
+      "bytes": 2938,
+      "medianMs": 3.900000000372529,
+      "minMs": 3.800000000745058,
+      "maxMs": 5.400000000372529,
+      "maxHeartbeatGapMs": 0,
+      "samples": [
+        {
+          "wallMs": 5.400000000372529,
+          "parseMs": 0.8000000007450581,
+          "profileMs": 1.299999998882413,
+          "rows": 100,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": null
+        },
+        {
+          "wallMs": 3.800000000745058,
+          "parseMs": 0.6999999992549419,
+          "profileMs": 1.1000000014901161,
+          "rows": 100,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": null
+        },
+        {
+          "wallMs": 3.900000000372529,
+          "parseMs": 0.6999999992549419,
+          "profileMs": 1.099999999627471,
+          "rows": 100,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": null
+        }
+      ]
+    },
+    {
+      "rows": 1000,
+      "columns": 12,
+      "bytes": 29038,
+      "medianMs": 8,
+      "minMs": 7.900000000372529,
+      "maxMs": 8.199999999254942,
+      "maxHeartbeatGapMs": 0,
+      "samples": [
+        {
+          "wallMs": 8.199999999254942,
+          "parseMs": 1.099999999627471,
+          "profileMs": 5.200000001117587,
+          "rows": 1000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": null
+        },
+        {
+          "wallMs": 8,
+          "parseMs": 1.1000000014901161,
+          "profileMs": 4.599999999627471,
+          "rows": 1000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": null
+        },
+        {
+          "wallMs": 7.900000000372529,
+          "parseMs": 1,
+          "profileMs": 4.5,
+          "rows": 1000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": null
+        }
+      ]
+    },
+    {
+      "rows": 5000,
+      "columns": 12,
+      "bytes": 145038,
+      "medianMs": 19.700000001117587,
+      "minMs": 19.5,
+      "maxMs": 20.5,
+      "maxHeartbeatGapMs": 11.800000000745058,
+      "samples": [
+        {
+          "wallMs": 20.5,
+          "parseMs": 2.599999999627471,
+          "profileMs": 15.700000001117587,
+          "rows": 5000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 11.800000000745058
+        },
+        {
+          "wallMs": 19.700000001117587,
+          "parseMs": 2.400000000372529,
+          "profileMs": 15.099999999627471,
+          "rows": 5000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 11.5
+        },
+        {
+          "wallMs": 19.5,
+          "parseMs": 2.599999999627471,
+          "profileMs": 14.900000000372529,
+          "rows": 5000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 11.5
+        }
+      ]
+    },
+    {
+      "rows": 10000,
+      "columns": 12,
+      "bytes": 290038,
+      "medianMs": 35.09999999962747,
+      "minMs": 35,
+      "maxMs": 35.40000000037253,
+      "maxHeartbeatGapMs": 12.099999999627471,
+      "samples": [
+        {
+          "wallMs": 35,
+          "parseMs": 4.400000000372529,
+          "profileMs": 28.199999999254942,
+          "rows": 10000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 12.099999999627471
+        },
+        {
+          "wallMs": 35.09999999962747,
+          "parseMs": 4.299999998882413,
+          "profileMs": 28.600000001490116,
+          "rows": 10000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 11.799999998882413
+        },
+        {
+          "wallMs": 35.40000000037253,
+          "parseMs": 4.300000000745058,
+          "profileMs": 28.699999999254942,
+          "rows": 10000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 11.900000000372529
+        }
+      ]
+    },
+    {
+      "rows": 20000,
+      "columns": 12,
+      "bytes": 580038,
+      "medianMs": 65,
+      "minMs": 63.600000001490116,
+      "maxMs": 65.5,
+      "maxHeartbeatGapMs": 12,
+      "samples": [
+        {
+          "wallMs": 65.5,
+          "parseMs": 7.699999999254942,
+          "profileMs": 55.30000000074506,
+          "rows": 20000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 12
+        },
+        {
+          "wallMs": 63.600000001490116,
+          "parseMs": 7.400000000372529,
+          "profileMs": 53.69999999925494,
+          "rows": 20000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 12
+        },
+        {
+          "wallMs": 65,
+          "parseMs": 7.5,
+          "profileMs": 55,
+          "rows": 20000,
+          "columns": 12,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 12
+        }
+      ]
+    },
+    {
+      "rows": 20000,
+      "columns": 100,
+      "bytes": 5242880,
+      "medianMs": 448.90000000037253,
+      "minMs": 444.40000000037253,
+      "maxMs": 457.59999999962747,
+      "maxHeartbeatGapMs": 12.400000000372529,
+      "samples": [
+        {
+          "wallMs": 448.90000000037253,
+          "parseMs": 35.30000000074506,
+          "profileMs": 410.09999999962747,
+          "rows": 20000,
+          "columns": 100,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 12.400000000372529
+        },
+        {
+          "wallMs": 444.40000000037253,
+          "parseMs": 35.80000000074506,
+          "profileMs": 405.19999999925494,
+          "rows": 20000,
+          "columns": 100,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 12
+        },
+        {
+          "wallMs": 457.59999999962747,
+          "parseMs": 35.29999999888241,
+          "profileMs": 418.90000000037253,
+          "rows": 20000,
+          "columns": 100,
+          "mean": {
+            "available": true,
+            "value": 4.5
+          },
+          "maxHeartbeatGapMs": 12.300000000745058
+        }
+      ]
+    }
+  ],
+  "maximumUi": {
+    "bytes": 5242880,
+    "cancelMs": 36.69633299999987,
+    "restartThroughPreviewMs": 830.8797919999997,
+    "maxHeartbeatGapMs": 24.700000001117587,
+    "ticks": 82
+  }
+}

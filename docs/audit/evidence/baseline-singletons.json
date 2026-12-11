@@ -1,0 +1,10 @@
+{
+  "id": "A8-05",
+  "diagnostic": {
+    "id": "variance",
+    "kind": "observed",
+    "title": "Observed group spread",
+    "detail": "Sample SD range: Infinity to -Infinity. Different sample SDs do not prove different population variances, and similar SDs do not establish homogeneity."
+  },
+  "unavailable": "Welch’s test requires at least two measurements in each group."
+}

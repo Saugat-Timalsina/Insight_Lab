@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-09",
+  "hardware": {
+    "model": "Apple M5",
+    "memoryGiB": 24,
+    "platform": "darwin",
+    "release": "25.5.0",
+    "arch": "arm64"
+  },
+  "node": "v24.22.0",
+  "browser": "159.0.8154.6",
+  "cases": [
+    {
+      "id": "simpson",
+      "config": {
+        "id": "simpson",
+        "seed": 20261209,
+        "parameters": {
+          "n": 400,
+          "share": 50,
+          "separation": 4,
+          "slope": 1,
+          "noise": 2
+        }
+      },
+      "samples": [
+        {
+          "ms": 7.900000000372529,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 96312,
+          "chartCount": 3
+        },
+        {
+          "ms": 5.699999999254942,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 96312,
+          "chartCount": 3
+        },
+        {
+          "ms": 5.1000000005587935,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 96312,
+          "chartCount": 3
+        }
+      ],
+      "medianMs": 5.699999999254942,
+      "ui": {
+        "maxHeartbeatGapMs": 20.899999999441206,
+        "svgElements": 63,
+        "wallMs": 243.75599999999986
+      }
+    },
+    {
+      "id": "sampling",
+      "config": {
+        "id": "sampling",
+        "seed": 20261209,
+        "parameters": {
+          "method": "Unequal weights",
+          "n": 1000,
+          "weight": 0.25,
+          "gap": 60,
+          "trials": 400
+        }
+      },
+      "samples": [
+        {
+          "ms": 171.8999999994412,
+          "maxHeartbeatGapMs": 11.200000000186265,
+          "replyBytes": 7690,
+          "chartCount": 2
+        },
+        {
+          "ms": 140.6000000005588,
+          "maxHeartbeatGapMs": 11.800000000745058,
+          "replyBytes": 7690,
+          "chartCount": 2
+        },
+        {
+          "ms": 139.59999999962747,
+          "maxHeartbeatGapMs": 11.799999999813735,
+          "replyBytes": 7690,
+          "chartCount": 2
+        }
+      ],
+      "medianMs": 140.6000000005588,
+      "ui": {
+        "maxHeartbeatGapMs": 16.799999999813735,
+        "svgElements": 99,
+        "wallMs": 810.5633330000005
+      }
+    },
+    {
+      "id": "confounding",
+      "config": {
+        "id": "confounding",
+        "seed": 20261209,
+        "parameters": {
+          "n": 400,
+          "share": 50,
+          "delta": 6,
+          "gamma": 10,
+          "beta": 2,
+          "noiseX": 3,
+          "noiseY": 3
+        }
+      },
+      "samples": [
+        {
+          "ms": 14.299999999813735,
+          "maxHeartbeatGapMs": 11.399999999441206,
+          "replyBytes": 103408,
+          "chartCount": 2
+        },
+        {
+          "ms": 10.5,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 103408,
+          "chartCount": 2
+        },
+        {
+          "ms": 8.900000000372529,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 103408,
+          "chartCount": 2
+        }
+      ],
+      "medianMs": 10.5,
+      "ui": {
+        "maxHeartbeatGapMs": 24,
+        "svgElements": 42,
+        "wallMs": 246.8179170000003
+      }
+    },
+    {
+      "id": "causation",
+      "config": {
+        "id": "causation",
+        "seed": 20261209,
+        "parameters": {
+          "n": 400,
+          "model": "Direct effect",
+          "a": 3,
+          "noise": 3,
+          "dose": 3
+        }
+      },
+      "samples": [
+        {
+          "ms": 11.299999999813735,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 99724,
+          "chartCount": 2
+        },
+        {
+          "ms": 8.599999999627471,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 99724,
+          "chartCount": 2
+        },
+        {
+          "ms": 7.599999999627471,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 99724,
+          "chartCount": 2
+        }
+      ],
+      "medianMs": 8.599999999627471,
+      "ui": {
+        "maxHeartbeatGapMs": 19.59999999962747,
+        "svgElements": 41,
+        "wallMs": 251.76191700000072
+      }
+    },
+    {
+      "id": "outlier",
+      "config": {
+        "id": "outlier",
+        "seed": 20261209,
+        "parameters": {
+          "n": 200,
+          "slope": 2,
+          "noise": 2,
+          "included": "Included",
+          "x": 20,
+          "y": 30
+        }
+      },
+      "samples": [
+        {
+          "ms": 10.700000000186265,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 52439,
+          "chartCount": 2
+        },
+        {
+          "ms": 8.200000000186265,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 52439,
+          "chartCount": 2
+        },
+        {
+          "ms": 7.599999999627471,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 52439,
+          "chartCount": 2
+        }
+      ],
+      "medianMs": 8.200000000186265,
+      "ui": {
+        "maxHeartbeatGapMs": 19.40000000037253,
+        "svgElements": 41,
+        "wallMs": 250.93612499999927
+      }
+    },
+    {
+      "id": "misleading",
+      "config": {
+        "id": "misleading",
+        "seed": 20261209,
+        "parameters": {
+          "mode": "Histogram bins",
+          "baseline": 95,
+          "span": 200,
+          "bins": 30,
+          "order": "Alphabetical",
+          "cut": 60
+        }
+      },
+      "samples": [
+        {
+          "ms": 7.6000000005587935,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 6117,
+          "chartCount": 2
+        },
+        {
+          "ms": 4.900000000372529,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 6117,
+          "chartCount": 2
+        },
+        {
+          "ms": 4.5,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 6117,
+          "chartCount": 2
+        }
+      ],
+      "medianMs": 4.900000000372529,
+      "ui": {
+        "maxHeartbeatGapMs": 23.399999999441206,
+        "svgElements": 74,
+        "wallMs": 245.62366699999984
+      }
+    },
+    {
+      "id": "missing",
+      "config": {
+        "id": "missing",
+        "seed": 20261209,
+        "parameters": {
+          "mechanism": "MNAR",
+          "rate": 50,
+          "strength": 1,
+          "gap": 60
+        }
+      },
+      "samples": [
+        {
+          "ms": 19.299999999813735,
+          "maxHeartbeatGapMs": 10.600000000558794,
+          "replyBytes": 48020,
+          "chartCount": 2
+        },
+        {
+          "ms": 12.200000000186265,
+          "maxHeartbeatGapMs": 11.400000000372529,
+          "replyBytes": 48020,
+          "chartCount": 2
+        },
+        {
+          "ms": 9.299999999813735,
+          "maxHeartbeatGapMs": null,
+          "replyBytes": 48020,
+          "chartCount": 2
+        }
+      ],
+      "medianMs": 12.200000000186265,
+      "ui": {
+        "maxHeartbeatGapMs": 21.5,
+        "svgElements": 78,
+        "wallMs": 234.1876659999998
+      }
+    },
+    {
+      "id": "multiple",
+      "config": {
+        "id": "multiple",
+        "seed": 20261209,
+        "parameters": {
+          "tests": 200,
+          "alpha": 0.05,
+          "trials": 2000,
+          "dependence": "Independent",
+          "reporting": "All attempted tests"
+        }
+      },
+      "samples": [
+        {
+          "ms": 16.799999999813735,
+          "maxHeartbeatGapMs": 11.200000000186265,
+          "replyBytes": 13331,
+          "chartCount": 2
+        },
+        {
+          "ms": 15.299999999813735,
+          "maxHeartbeatGapMs": 11.099999999627471,
+          "replyBytes": 13331,
+          "chartCount": 2
+        },
+        {
+          "ms": 11.600000000558794,
+          "maxHeartbeatGapMs": 10.800000000745058,
+          "replyBytes": 13331,
+          "chartCount": 2
+        }
+      ],
+      "medianMs": 15.299999999813735,
+      "ui": {
+        "maxHeartbeatGapMs": 16.700000000186265,
+        "svgElements": 134,
+        "wallMs": 219.62395800000104
+      }
+    }
+  ]
+}

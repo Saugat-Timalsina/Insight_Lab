@@ -1,0 +1,46 @@
+{
+  "id": "garden",
+  "version": "1.0",
+  "synthetic": true,
+  "creator": "Saugat Timalsina / InsightLab",
+  "created": "2026-12-08",
+  "license": "Release license pending; original synthetic data, no third-party source.",
+  "source": "Original synthetic construction; no observed people or places.",
+  "description": "24 invented garden plots; complete observations, three equally sized groups, dates and protected plot labels.",
+  "construction": "Hand-authored formula: i=1..24; sunlight=4+(i mod 6)*0.5; water=2+(i mod 4)*0.25; height=15+(7i mod 25).",
+  "rowCount": 24,
+  "columns": [
+    {
+      "name": "plot_id",
+      "definition": "Fictional plot id; labels are not measurements"
+    },
+    {
+      "name": "planting_group",
+      "definition": "Fictional planting group; labels are not measurements"
+    },
+    {
+      "name": "sunlight_hours",
+      "definition": "Invented sunlight hours per day"
+    },
+    {
+      "name": "water_liters",
+      "definition": "Invented water in liters per day"
+    },
+    {
+      "name": "height_cm",
+      "definition": "Invented plant height in centimeters"
+    },
+    {
+      "name": "measured_on",
+      "definition": "Invented observation date, ISO YYYY-MM-DD"
+    },
+    {
+      "name": "mulched",
+      "definition": "Fictional mulched; labels are not measurements"
+    }
+  ],
+  "limitations": [
+    "Invented observations; no empirical population claims.",
+    "For learning and software verification only."
+  ]
+}

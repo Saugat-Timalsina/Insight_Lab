@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "baseline": "3eff31f57264276401cd7dd4db4a402fbff70c48",
+  "node": "v24.22.0",
+  "npm": "11.19.1",
+  "engines": {
+    "chromium": "159.0.8154.6",
+    "firefox": "159.0",
+    "webkit": "27.2",
+    "nativeSafariLimitedSmoke": "26.5"
+  },
+  "browser": {
+    "release-normal-browser.json": {
+      "startTime": "2026-12-11T01:52:14.359Z",
+      "duration": 398848.99199999997,
+      "expected": 255,
+      "skipped": 3,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "release-static-browser.json": {
+      "startTime": "2026-12-11T01:50:00.523Z",
+      "duration": 27083.263,
+      "expected": 12,
+      "skipped": 0,
+      "unexpected": 3,
+      "flaky": 0
+    },
+    "release-static-final.json": {
+      "startTime": "2026-12-11T02:02:28.154Z",
+      "duration": 49452.992,
+      "expected": 24,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "unit": {
+    "files": 14,
+    "passed": 718,
+    "seconds": 1.37
+  },
+  "builds": {
+    "normal": "pass, default retained",
+    "static": "pass, opt-in ignored work/release/static-build"
+  },
+  "staticFailureInvestigation": "Initial 3 fixture HTTP-status failures resolved with explicit /internal/ 404 route. Replayed original checks plus all eight lessons, PNG/data exports and policy checks:24 passes. This serving rule is a required real-host contract.",
+  "checks": {
+    "typecheck": "pass",
+    "lint": "pass",
+    "format": "pass",
+    "documentationLinks": {
+      "checked": 190,
+      "errors": []
+    },
+    "dependencyAdvisories": 0,
+    "githubCI": "not run",
+    "publicHosting": "not performed",
+    "projectLicense": "not selected",
+    "remote": "none",
+    "featureSource": "unchanged",
+    "workflowYaml": "Parsed with installed js-yaml; SHA-pinned actions, contents read, no pull_request_target. Not executed on GitHub.",
+    "auditBaselineHashes": "unchanged",
+    "featureSourceAndDependencies": "unchanged from 3eff31f",
+    "requiredReports": 11,
+    "architectureDiagrams": 8,
+    "whitespace": "git diff --check passed",
+    "upstreamLicenseTexts": "207 original byte-identical texts; SHA256-derived names; scoped gitattributes preserves legal text whitespace, normal authored-file checks retained."
+  },
+  "CI": "Pinned actions checkout/setup-node v6 commit IDs verified by read-only official GitHub metadata; local command validation only, no Linux/GitHub claim.",
+  "environment": {
+    "system": "Darwin",
+    "release": "25.5.0",
+    "machine": "arm64",
+    "macOS": "26.5.1"
+  }
+}

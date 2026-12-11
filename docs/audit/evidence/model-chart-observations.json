@@ -1,0 +1,366 @@
+[
+  {
+    "id": "simpson",
+    "metrics": [
+      {
+        "label": "Group A r",
+        "value": {
+          "available": true,
+          "value": 0.9999999999999999
+        }
+      },
+      {
+        "label": "Group B r",
+        "value": {
+          "available": true,
+          "value": 0.9999999999999999
+        }
+      },
+      {
+        "label": "Combined r",
+        "value": {
+          "available": true,
+          "value": -0.9571353894406692
+        }
+      }
+    ]
+  },
+  {
+    "id": "sampling",
+    "metrics": [
+      {
+        "label": "Population mean",
+        "value": {
+          "available": true,
+          "value": 48
+        }
+      },
+      {
+        "label": "Eligible population",
+        "value": {
+          "available": true,
+          "value": 1000
+        }
+      },
+      {
+        "label": "Sample mean",
+        "value": {
+          "available": true,
+          "value": 46.58048672216583
+        }
+      },
+      {
+        "label": "This sample error",
+        "value": {
+          "available": true,
+          "value": -1.4195132778341701
+        }
+      },
+      {
+        "label": "Monte Carlo mean error (bias estimate)",
+        "value": {
+          "available": true,
+          "value": -0.0779272864064402
+        }
+      },
+      {
+        "label": "Repeated-estimate sample SD",
+        "value": {
+          "available": true,
+          "value": 1.6752135106307897
+        }
+      },
+      {
+        "label": "Monte Carlo RMSE",
+        "value": {
+          "available": true,
+          "value": 1.6728362940334618
+        }
+      },
+      {
+        "label": "Theoretical SRS standard error",
+        "value": {
+          "available": true,
+          "value": 1.612673083801596
+        }
+      }
+    ]
+  },
+  {
+    "id": "confounding",
+    "metrics": [
+      {
+        "label": "True X effect (β)",
+        "value": {
+          "available": true,
+          "value": 0
+        }
+      },
+      {
+        "label": "Unadjusted slope",
+        "value": {
+          "available": true,
+          "value": 1.160297087845415
+        }
+      },
+      {
+        "label": "Z-adjusted slope",
+        "value": {
+          "available": true,
+          "value": 0.007597649302750511
+        }
+      }
+    ]
+  },
+  {
+    "id": "causation",
+    "metrics": [
+      {
+        "label": "Observational r",
+        "value": {
+          "available": true,
+          "value": 0.8361224453608659
+        }
+      },
+      {
+        "label": "Randomized r",
+        "value": {
+          "available": true,
+          "value": 0.09717991083019926
+        }
+      },
+      {
+        "label": "Exact paired model effect (+dose minus −dose)",
+        "value": {
+          "available": true,
+          "value": 0
+        }
+      },
+      {
+        "label": "Realized randomized group difference",
+        "value": {
+          "available": true,
+          "value": 0.26345008337565234
+        }
+      }
+    ]
+  },
+  {
+    "id": "outlier",
+    "metrics": [
+      {
+        "label": "Base mean Y",
+        "value": {
+          "available": true,
+          "value": -0.004508489217224909
+        }
+      },
+      {
+        "label": "After mean Y",
+        "value": {
+          "available": true,
+          "value": -0.2503362189021887
+        }
+      },
+      {
+        "label": "Base slope",
+        "value": {
+          "available": true,
+          "value": 0.9943664259140358
+        }
+      },
+      {
+        "label": "After slope",
+        "value": {
+          "available": true,
+          "value": -0.24543972592567903
+        }
+      }
+    ]
+  },
+  {
+    "id": "misleading",
+    "metrics": [
+      {
+        "label": "Source observations",
+        "value": {
+          "available": true,
+          "value": 60
+        }
+      },
+      {
+        "label": "Full-data correlation",
+        "value": {
+          "available": true,
+          "value": 0.7543404526922353
+        }
+      }
+    ]
+  },
+  {
+    "id": "missing",
+    "metrics": [
+      {
+        "label": "Complete-data mean",
+        "value": {
+          "available": true,
+          "value": 48
+        }
+      },
+      {
+        "label": "Available-case mean",
+        "value": {
+          "available": true,
+          "value": 47.6626312405754
+        }
+      },
+      {
+        "label": "Available-case error",
+        "value": {
+          "available": true,
+          "value": -0.3373687594245993
+        }
+      },
+      {
+        "label": "Expected missing fraction",
+        "value": {
+          "available": true,
+          "value": 0.4
+        }
+      },
+      {
+        "label": "Realized missing fraction",
+        "value": {
+          "available": true,
+          "value": 0.397
+        }
+      },
+      {
+        "label": "Retained n",
+        "value": {
+          "available": true,
+          "value": 603
+        }
+      }
+    ]
+  },
+  {
+    "id": "multiple",
+    "metrics": [
+      {
+        "label": "Theoretical family-wise error",
+        "value": {
+          "available": true,
+          "value": 0.6415140775914578
+        }
+      },
+      {
+        "label": "Simulated family-wise error",
+        "value": {
+          "available": true,
+          "value": 0.624
+        }
+      },
+      {
+        "label": "Theoretical Bonferroni family-wise error",
+        "value": {
+          "available": true,
+          "value": 0.04883012474683423
+        }
+      },
+      {
+        "label": "Simulated Bonferroni family-wise error",
+        "value": {
+          "available": true,
+          "value": 0.042
+        }
+      },
+      {
+        "label": "Theoretical Monte Carlo SE (unadjusted)",
+        "value": {
+          "available": true,
+          "value": 0.0151648859489097
+        }
+      },
+      {
+        "label": "Bonferroni per-test threshold",
+        "value": {
+          "available": true,
+          "value": 0.0025
+        }
+      }
+    ]
+  },
+  {
+    "chart": "scatter",
+    "counts": {
+      "total": 7,
+      "missing": 2,
+      "invalid": 0,
+      "filtered": 0,
+      "eligible": 5,
+      "displayed": 5,
+      "aggregated": 0
+    }
+  },
+  {
+    "chart": "histogram",
+    "counts": {
+      "total": 7,
+      "missing": 1,
+      "invalid": 0,
+      "filtered": 0,
+      "eligible": 6,
+      "displayed": 3,
+      "aggregated": 6
+    }
+  },
+  {
+    "chart": "bar",
+    "counts": {
+      "total": 7,
+      "missing": 1,
+      "invalid": 0,
+      "filtered": 0,
+      "eligible": 6,
+      "displayed": 2,
+      "aggregated": 6
+    }
+  },
+  {
+    "chart": "box",
+    "counts": {
+      "total": 7,
+      "missing": 1,
+      "invalid": 0,
+      "filtered": 0,
+      "eligible": 6,
+      "displayed": 1,
+      "aggregated": 6
+    }
+  },
+  {
+    "chart": "line",
+    "counts": {
+      "total": 7,
+      "missing": 1,
+      "invalid": 0,
+      "filtered": 0,
+      "eligible": 6,
+      "displayed": 5,
+      "aggregated": 6
+    }
+  },
+  {
+    "chart": "heatmap",
+    "counts": {
+      "total": 7,
+      "missing": 2,
+      "invalid": 0,
+      "filtered": 0,
+      "eligible": 5,
+      "displayed": 4,
+      "aggregated": 0
+    }
+  }
+]

@@ -1,0 +1,5233 @@
+{
+  "scope": "Standalone source-mapped deterministic audit harness, not the complete unit/browser suite or statement/branch coverage. Coverage demonstrates execution exposure only, not correctness or adequacy.",
+  "functions": [
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 2,
+      "name": "available",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 3,
+      "name": "unavailable",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 7,
+      "name": "finite",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 11,
+      "name": "sum$1",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 22,
+      "name": "average",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 24,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 26,
+      "name": "quantile7",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 34,
+      "name": "histogram",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 22
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 43,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 55,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 57,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 62,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 81,
+      "name": "summarize",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 20
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 105,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 107,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 131,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 134,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 139,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 142,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 145,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 158,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 181,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 4,
+      "name": "compensated",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 15,
+      "name": "centered",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 17,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 20,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 24,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 26,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 28,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 30,
+      "name": "pearson",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 9
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 37,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 46,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 48,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 49,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 55,
+      "name": "deterministicSample",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 59,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 62,
+      "name": "boxSummary",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 11
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 74,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 78,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 79,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 109,
+      "name": "aggregate",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 22,
+      "name": "shortLabel",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 24,
+      "name": "formatValue",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 30,
+      "name": "domain",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 44,
+      "name": "timeDomain",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 65,
+      "name": "scale",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 115,
+      "name": "plotGeometry",
+      "executed": true,
+      "unexecutedRanges": 11,
+      "totalRanges": 28
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 122,
+      "name": "text",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 130,
+      "name": "line",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 137,
+      "name": "axes",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 158,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 214,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 217,
+      "name": "py",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 238,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 255,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 262,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 300,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 302,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 317,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 416,
+      "name": "escapeXml",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 424,
+      "name": "chartSvg",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 10
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 428,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 5,
+      "totalRanges": 15
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 444,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/svg.ts",
+      "line": 448,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/content/experiments.ts",
+      "line": 3,
+      "name": "range",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/content/experiments.ts",
+      "line": 12,
+      "name": "select",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/content/experiments.ts",
+      "line": 613,
+      "name": "definition",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/content/experiments.ts",
+      "line": 614,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/content/experiments.ts",
+      "line": 618,
+      "name": "initialConfig",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/content/experiments.ts",
+      "line": 623,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 14,
+      "name": "random",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 25,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 30,
+      "name": "validate$2",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 8
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 56,
+      "name": "value",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 60,
+      "name": "cell",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 63,
+      "name": "mean",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 66,
+      "name": "ols",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 10
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 73,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 78,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 79,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 93,
+      "name": "regressionRow",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 94,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 95,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 114,
+      "name": "table",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 117,
+      "name": "chart",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 11
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 169,
+      "name": "scatter",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 182,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 183,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 184,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 186,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 187,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 192,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 197,
+      "name": "hist",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 203,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 209,
+      "name": "bars",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 218,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 221,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 224,
+      "name": "result",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 236,
+      "name": "population",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 243,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 245,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 251,
+      "name": "weightedSample",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 258,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 259,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 263,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/simulations/core.ts",
+      "line": 265,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 6,
+      "name": "logGamma",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 21,
+      "name": "nonzero",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 24,
+      "name": "betaFraction",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 43,
+      "name": "probability",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 48,
+      "name": "regularizedBeta",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 69,
+      "name": "gammaSurvival",
+      "executed": true,
+      "unexecutedRanges": 5,
+      "totalRanges": 12
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 100,
+      "name": "studentSurvival",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 111,
+      "name": "studentCritical",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 128,
+      "name": "fSurvival",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 141,
+      "name": "chiSurvival",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/distributions.ts",
+      "line": 146,
+      "name": "normalCritical",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 12,
+      "name": "numeric",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 16,
+      "name": "val",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 20,
+      "name": "sum",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 31,
+      "name": "supported",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 34,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 42,
+      "name": "sample",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 47,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 49,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 50,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 59,
+      "name": "meanInterval",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 72,
+      "name": "interval",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 82,
+      "name": "ranks",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 83,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 83,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 96,
+      "name": "correlation",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 142,
+      "name": "spearman",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 177,
+      "name": "count",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 179,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 183,
+      "name": "enumerate",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 223,
+      "name": "welch",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 229,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 229,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 250,
+      "name": "paired",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 253,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 273,
+      "name": "regression",
+      "executed": true,
+      "unexecutedRanges": 8,
+      "totalRanges": 9
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 288,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 290,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 291,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 292,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 339,
+      "name": "anova",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 340,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 345,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 346,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 349,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 349,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 370,
+      "name": "chiSquare",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 379,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 379,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 386,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 386,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 388,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 388,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 390,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 390,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 392,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 393,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 397,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/statistics.ts",
+      "line": 397,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 23,
+      "name": "num",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 24,
+      "name": "text",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 25,
+      "name": "pt",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 31,
+      "name": "simpsonPoints",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 58,
+      "name": "simpson",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 70,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 71,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 84,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 87,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 89,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 90,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 93,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 117,
+      "name": "sampling",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 15
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 120,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 157,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 159,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 160,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 162,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 174,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 179,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 180,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 181,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 185,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 187,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 199,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 207,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 209,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 210,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 227,
+      "name": "confounding",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 240,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 240,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 243,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 244,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 245,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 248,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 249,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 256,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 257,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 265,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 302,
+      "name": "causalOutcome",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 315,
+      "name": "causation",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 23
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 326,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 360,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 361,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 366,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 367,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 373,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 374,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 386,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 386,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 410,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 410,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 431,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 450,
+      "name": "sensitivityRows",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 452,
+      "name": "row",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 453,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 454,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 471,
+      "name": "outlier",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 475,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 487,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 487,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 510,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 511,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 515,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 516,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 522,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 523,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 537,
+      "name": "presentationPoints",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 541,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 542,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 543,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 546,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 553,
+      "name": "misleading",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 21
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 557,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 559,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 559,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 573,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 574,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 602,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 610,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 627,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 662,
+      "name": "missingProbabilities",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 10
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 669,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 670,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 673,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 680,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 681,
+      "name": "logistic",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 686,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 690,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 692,
+      "name": "missing",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 695,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 698,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 704,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 705,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 707,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 734,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 735,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 736,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 740,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 743,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 744,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 751,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 759,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 782,
+      "name": "familyProbability",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 793,
+      "name": "multiple",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 17
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 832,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 832,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 833,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 838,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/simulations/models.ts",
+      "line": 897,
+      "name": "runExperiment",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/csv/limits.ts",
+      "line": 11,
+      "name": "DatasetError",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/csv/parse.ts",
+      "line": 21,
+      "name": "parseCsv",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/csv/parse.ts",
+      "line": 23,
+      "name": "progress",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/csv/parse.ts",
+      "line": 35,
+      "name": "step",
+      "executed": true,
+      "unexecutedRanges": 12,
+      "totalRanges": 19
+    },
+    {
+      "file": "src/lib/csv/parse.ts",
+      "line": 93,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/inference.ts",
+      "line": 1,
+      "name": "isMissing",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/inference.ts",
+      "line": 3,
+      "name": "numericValue",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 10
+    },
+    {
+      "file": "src/lib/profiling/inference.ts",
+      "line": 17,
+      "name": "protectedNumber",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/profiling/inference.ts",
+      "line": 27,
+      "name": "invalidNumber",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/profiling/inference.ts",
+      "line": 33,
+      "name": "validDate",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/profiling/inference.ts",
+      "line": 39,
+      "name": "datePattern",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/inference.ts",
+      "line": 40,
+      "name": "booleanValue",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/diagnostics.ts",
+      "line": 6,
+      "name": "datasetDiagnostics",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/profiling/diagnostics.ts",
+      "line": 50,
+      "name": "columnDiagnostics",
+      "executed": true,
+      "unexecutedRanges": 9,
+      "totalRanges": 22
+    },
+    {
+      "file": "src/lib/profiling/diagnostics.ts",
+      "line": 53,
+      "name": "add",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 31,
+      "name": "profileTable",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 34,
+      "name": "progress",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 41,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 49,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 12,
+      "totalRanges": 32
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 111,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 116,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 135,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 140,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/profiling/profile.ts",
+      "line": 159,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 16,
+      "name": "numericColumns",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 17,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 18,
+      "name": "categoryColumns",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 19,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 20,
+      "name": "defaultSpec",
+      "executed": true,
+      "unexecutedRanges": 5,
+      "totalRanges": 16
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 23,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 28,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 34,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/recommendations.ts",
+      "line": 35,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 28,
+      "name": "fail",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 31,
+      "name": "compare",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 32,
+      "name": "column",
+      "executed": true,
+      "unexecutedRanges": 5,
+      "totalRanges": 9
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 37,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 49,
+      "name": "validate$1",
+      "executed": true,
+      "unexecutedRanges": 5,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 55,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 62,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 67,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 68,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 77,
+      "name": "categorySelection",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 87,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 88,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 94,
+      "name": "period",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 102,
+      "name": "nextTime",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 109,
+      "name": "prepareChart",
+      "executed": true,
+      "unexecutedRanges": 49,
+      "totalRanges": 87
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 126,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 127,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 128,
+      "name": "add",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 130,
+      "name": "index",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 130,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 132,
+      "name": "collect",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 11
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 140,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 145,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 170,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 171,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 172,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 173,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 218,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 243,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 251,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 253,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 254,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 260,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 260,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 261,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 261,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 266,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 283,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 308,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 324,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 369,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 370,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 388,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 390,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 407,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 430,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 431,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 433,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 437,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 442,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 443,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 449,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 453,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 470,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 495,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 502,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 511,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 543,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 544,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 551,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 552,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 555,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 556,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 571,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 576,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 576,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 590,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 590,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 594,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 594,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 653,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 665,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 666,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 691,
+      "name": "chartPage",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/visualization/export.ts",
+      "line": 2,
+      "name": "csvCell",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/visualization/export.ts",
+      "line": 13,
+      "name": "visualizationExport",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/visualization/export.ts",
+      "line": 30,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/content/statistical-methods.ts",
+      "line": 131,
+      "name": "methodDefinition",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/content/statistical-methods.ts",
+      "line": 132,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/content/statistical-methods.ts",
+      "line": 136,
+      "name": "defaultAnalysis",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/content/statistical-methods.ts",
+      "line": 137,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 5,
+      "name": "validateAnalysis",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 21,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 24,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 36,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 41,
+      "name": "prepareAnalysisInput",
+      "executed": true,
+      "unexecutedRanges": 14,
+      "totalRanges": 52
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 48,
+      "name": "select",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 49,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 92,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 92,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 93,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 110,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/input.ts",
+      "line": 149,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 6,
+      "name": "model",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 19,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 60,
+      "name": "analysisScatter",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 69,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 79,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 101,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 107,
+      "name": "analysisHistogram",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 127,
+      "name": "analysisBoxes",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 133,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 134,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 141,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 146,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 32,
+      "name": "inferenceGate",
+      "executed": true,
+      "unexecutedRanges": 11,
+      "totalRanges": 15
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 54,
+      "name": "analyze",
+      "executed": true,
+      "unexecutedRanges": 19,
+      "totalRanges": 30
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 62,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 82,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 94,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 96,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 105,
+      "name": "none",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 114,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 172,
+      "name": "measure",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 8
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 189,
+      "name": "ci",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 201,
+      "name": "cell",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 209,
+      "name": "addTable",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 211,
+      "name": "label",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 212,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 213,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 214,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 216,
+      "name": "groupSummaries",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 225,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 230,
+      "name": "showGroups",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 235,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 271,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 281,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 286,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 321,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 349,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 449,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 490,
+      "name": "uncertainty",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 558,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 586,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 622,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 673,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 740,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 750,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 751,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 756,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 757,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 758,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 802,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 826,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 842,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 11,
+      "name": "datasetEvidence",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 22,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 29,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 35,
+      "name": "analysisEvidence",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 38,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 44,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 45,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 49,
+      "name": "chartEvidence",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/registry.ts",
+      "line": 80,
+      "name": "analysisVariables",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/evidence/defaults.ts",
+      "line": 7,
+      "name": "emptyClaim",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/defaults.ts",
+      "line": 38,
+      "name": "emptyStudy",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/defaults.ts",
+      "line": 54,
+      "name": "emptySource",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/defaults.ts",
+      "line": 67,
+      "name": "emptyReflection",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/scenarios.ts",
+      "line": 59,
+      "name": "demonstration",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 26
+    },
+    {
+      "file": "src/lib/evidence/scenarios.ts",
+      "line": 60,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/scenarios.ts",
+      "line": 65,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 12
+    },
+    {
+      "file": "src/lib/evidence/session.ts",
+      "line": 28,
+      "name": "evaluationKey",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/evidence/session.ts",
+      "line": 37,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/evidence/session.ts",
+      "line": 38,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/session.ts",
+      "line": 43,
+      "name": "claimGeneralizes",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 16,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 45,
+      "name": "outcome",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 49,
+      "name": "info",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 51,
+      "name": "na",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 53,
+      "name": "ok",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 54,
+      "name": "concern",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 55,
+      "name": "bad",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 56,
+      "name": "claimNumber",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 61,
+      "name": "primaryEffect",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 74,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 76,
+      "name": "context",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 10
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 78,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 81,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 95,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 99,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 130,
+      "name": "needed",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 134,
+      "name": "define",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 174,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 193,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 218,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 239,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 261,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 280,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 10
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 315,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 8,
+      "totalRanges": 18
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 392,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 13
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 428,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 8
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 455,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 5,
+      "totalRanges": 9
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 486,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 517,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 544,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 15
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 589,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 601,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 618,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 649,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 5,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 692,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 722,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 745,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 778,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 814,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 843,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 869,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 889,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 909,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 913,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 919,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 920,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 937,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 962,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 983,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1015,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1040,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1061,
+      "name": "validate",
+      "executed": true,
+      "unexecutedRanges": 9,
+      "totalRanges": 17
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1079,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1094,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1130,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1142,
+      "name": "finite",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 8
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1147,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1149,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1153,
+      "name": "evaluateEvidence",
+      "executed": true,
+      "unexecutedRanges": 4,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1156,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 5
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1170,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1175,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1183,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1196,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1197,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1207,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/catalog.ts",
+      "line": 51,
+      "name": "c",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/catalog.ts",
+      "line": 357,
+      "name": "emptyProject",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/catalog.ts",
+      "line": 373,
+      "name": "emptyReadiness",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/demonstration.ts",
+      "line": 24,
+      "name": "readinessDemonstration",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/demonstration.ts",
+      "line": 27,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 11,
+      "name": "sameContext",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 13,
+      "name": "currentBinding",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 15,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 24,
+      "name": "presentationScope",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 31,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 36,
+      "name": "presentationPrompts",
+      "executed": true,
+      "unexecutedRanges": 6,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 38,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 39,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 42,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 108,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 114,
+      "name": "currentEntries",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 118,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 121,
+      "name": "availability",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 28
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 125,
+      "name": "has",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 125,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 159,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 167,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 171,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 176,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 178,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 183,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 188,
+      "name": "applicability",
+      "executed": true,
+      "unexecutedRanges": 5,
+      "totalRanges": 12
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 199,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 210,
+      "name": "criterionScope",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 15
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 226,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 227,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 231,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 232,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 237,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 237,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 240,
+      "name": "assessReadiness",
+      "executed": true,
+      "unexecutedRanges": 13,
+      "totalRanges": 21
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 257,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 285,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 291,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 292,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 302,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 306,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 6,
+      "totalRanges": 36
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 309,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 315,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 316,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 319,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 321,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 323,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 324,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 332,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 358,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 367,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 367,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 367,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 368,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 378,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 379,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 397,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 399,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 400,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 413,
+      "name": "reviewCriterion",
+      "executed": true,
+      "unexecutedRanges": 3,
+      "totalRanges": 4
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 419,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 7,
+      "name": "outputSummary",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 40,
+      "name": "readinessReport",
+      "executed": true,
+      "unexecutedRanges": 6,
+      "totalRanges": 7
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 46,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 48,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 49,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 61,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 86,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 6
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 89,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 110,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 154,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 1,
+      "totalRanges": 2
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 175,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 188,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 210,
+      "name": "readinessExport",
+      "executed": true,
+      "unexecutedRanges": 2,
+      "totalRanges": 11
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 241,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 3
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 250,
+      "name": "flatten",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 12
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 267,
+      "name": "anonymous",
+      "executed": true,
+      "unexecutedRanges": 0,
+      "totalRanges": 1
+    }
+  ],
+  "observedFunctions": 617,
+  "executedFunctions": 581,
+  "unexecuted": [
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 142,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/statistics/numeric.ts",
+      "line": 145,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 20,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 59,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/statistics.ts",
+      "line": 79,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/csv/limits.ts",
+      "line": 11,
+      "name": "DatasetError",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 28,
+      "name": "fail",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 62,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 88,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/visualization/transform.ts",
+      "line": 551,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 79,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/graphics.ts",
+      "line": 107,
+      "name": "analysisHistogram",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 105,
+      "name": "none",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 349,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 490,
+      "name": "uncertainty",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 558,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 673,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 740,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 750,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 751,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 756,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 757,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 758,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 802,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/analysis/engine.ts",
+      "line": 826,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/evidence/engine.ts",
+      "line": 1170,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 118,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 159,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 167,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 171,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 178,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 183,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 319,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/engine.ts",
+      "line": 332,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 175,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    },
+    {
+      "file": "src/lib/readiness/report.ts",
+      "line": 188,
+      "name": "anonymous",
+      "executed": false,
+      "unexecutedRanges": 1,
+      "totalRanges": 1
+    }
+  ]
+}

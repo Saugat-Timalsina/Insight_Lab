@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "dataset",
+    "outcome": "timeout"
+  },
+  {
+    "kind": "experiments",
+    "outcome": "uncaught-worker-error",
+    "message": "Uncaught TypeError: Cannot destructure property 'requestId' of 'e.data' as it is null."
+  },
+  {
+    "kind": "statistics",
+    "outcome": "uncaught-worker-error",
+    "message": "Uncaught TypeError: Cannot read properties of null (reading 'requestId')"
+  }
+]

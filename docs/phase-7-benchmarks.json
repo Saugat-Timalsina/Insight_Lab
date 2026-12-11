@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-10",
+  "hardware": {
+    "model": "Apple M5",
+    "memoryGiB": 24,
+    "platform": "darwin",
+    "release": "25.5.0",
+    "arch": "arm64"
+  },
+  "node": "v24.22.0",
+  "browser": "159.0.8154.6",
+  "source": {
+    "rows": 20000,
+    "columns": 100,
+    "bytes": 5242880
+  },
+  "imports": 1,
+  "cases": [
+    {
+      "label": "all-source-caps-long-claim",
+      "samples": [
+        {
+          "wallMs": 147.2869580000006,
+          "maxHeartbeatGapMs": 25.19999999552965,
+          "elements": 1191,
+          "reportCharacters": 190585
+        },
+        {
+          "wallMs": 115.77337499999976,
+          "maxHeartbeatGapMs": 22.399999998509884,
+          "elements": 1191,
+          "reportCharacters": 190585
+        },
+        {
+          "wallMs": 114.94079099999999,
+          "maxHeartbeatGapMs": 23,
+          "elements": 1191,
+          "reportCharacters": 190585
+        }
+      ],
+      "medianWallMs": 115.77337499999976
+    },
+    {
+      "label": "all-source-caps-and-expanded-24-criteria-long-project",
+      "samples": [
+        {
+          "wallMs": 112.52900000000045,
+          "maxHeartbeatGapMs": 26.600000001490116,
+          "elements": 1191,
+          "reportCharacters": 219358
+        },
+        {
+          "wallMs": 116.00125000000025,
+          "maxHeartbeatGapMs": 25.100000001490116,
+          "elements": 1191,
+          "reportCharacters": 219358
+        },
+        {
+          "wallMs": 115.91970899999978,
+          "maxHeartbeatGapMs": 26,
+          "elements": 1191,
+          "reportCharacters": 219358
+        }
+      ],
+      "medianWallMs": 115.91970899999978
+    }
+  ],
+  "exports": [
+    {
+      "format": "JSON report",
+      "wallMs": 42.973791999999776,
+      "bytes": 219369
+    },
+    {
+      "format": "TEXT report",
+      "wallMs": 29.433374999999614,
+      "bytes": 209067
+    },
+    {
+      "format": "CSV report",
+      "wallMs": 33.08783399999993,
+      "bytes": 276058
+    },
+    {
+      "format": "manifest JSON",
+      "wallMs": 30.528792000000067,
+      "bytes": 40730
+    }
+  ],
+  "limits": "Desktop Chromium, warm assets, three samples, no throttling/concurrent tests. UI wall covers binding, assessment/render, full preview generation, automation polling/scrolling and two frames. Heartbeat is a responsiveness proxy, not input-delay/heap/low-memory/mobile/battery measurement. Exports include browser prep, automation and completed download; not isolated serialization or disk latency."
+}

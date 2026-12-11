@@ -1,0 +1,1282 @@
+{
+  "date": "2026-12-08",
+  "runtime": {
+    "node": "v24.22.0",
+    "browser": "159.0.8154.6",
+    "cpu": "Apple M5",
+    "memoryGiB": 24,
+    "arch": "arm64",
+    "osRelease": "25.5.0"
+  },
+  "method": "Three fresh workers per size, warmed assets. CSV import once, then each chart request once per worker. Worker wall includes transformation and bounded reply; excludes fixture injection. Three original synthetic groups and repeated ISO dates; line uses explicit day means. UI measured separately once per chart after the maximum import, from Build click through two animation frames; includes automation overhead. Main heartbeat every 10 ms; null or aggregate zero means a request ended before a tick.",
+  "cases": [
+    {
+      "rows": 100,
+      "columns": 12,
+      "bytes": 3775,
+      "charts": [
+        {
+          "kind": "scatter",
+          "medianMs": 0.7000000011175871,
+          "minMs": 0.6999999992549419,
+          "maxMs": 0.8000000007450581,
+          "displayed": 100,
+          "eligible": 100,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "histogram",
+          "medianMs": 0.09999999962747097,
+          "minMs": 0,
+          "maxMs": 0.19999999925494194,
+          "displayed": 20,
+          "eligible": 100,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "bar",
+          "medianMs": 0.19999999925494194,
+          "minMs": 0.10000000149011612,
+          "maxMs": 0.2000000011175871,
+          "displayed": 3,
+          "eligible": 100,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "box",
+          "medianMs": 0.2000000011175871,
+          "minMs": 0.19999999925494194,
+          "maxMs": 0.2999999988824129,
+          "displayed": 3,
+          "eligible": 100,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "line",
+          "medianMs": 0.40000000037252903,
+          "minMs": 0.40000000037252903,
+          "maxMs": 0.5,
+          "displayed": 100,
+          "eligible": 100,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "heatmap",
+          "medianMs": 2.099999999627471,
+          "minMs": 2.099999999627471,
+          "maxMs": 2.5,
+          "displayed": 81,
+          "eligible": 100,
+          "maxHeartbeatGapMs": 0
+        }
+      ],
+      "samples": [
+        {
+          "importMs": 4.5,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 0.8000000007450581,
+              "displayed": 100,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 0.19999999925494194,
+              "displayed": 20,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 0.10000000149011612,
+              "displayed": 3,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 0.19999999925494194,
+              "displayed": 3,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 0.5,
+              "displayed": 100,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 2.5,
+              "displayed": 81,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            }
+          ]
+        },
+        {
+          "importMs": 4.199999999254942,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 0.7000000011175871,
+              "displayed": 100,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 0.09999999962747097,
+              "displayed": 20,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 0.19999999925494194,
+              "displayed": 3,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 0.2000000011175871,
+              "displayed": 3,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 0.40000000037252903,
+              "displayed": 100,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 2.099999999627471,
+              "displayed": 81,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            }
+          ]
+        },
+        {
+          "importMs": 4,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 0.6999999992549419,
+              "displayed": 100,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 0,
+              "displayed": 20,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 0.2000000011175871,
+              "displayed": 3,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 0.2999999988824129,
+              "displayed": 3,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 0.40000000037252903,
+              "displayed": 100,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 2.099999999627471,
+              "displayed": 81,
+              "eligible": 100,
+              "maxHeartbeatGapMs": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rows": 1000,
+      "columns": 12,
+      "bytes": 37390,
+      "charts": [
+        {
+          "kind": "scatter",
+          "medianMs": 2.199999999254942,
+          "minMs": 2.099999999627471,
+          "maxMs": 2.200000001117587,
+          "displayed": 1000,
+          "eligible": 1000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "histogram",
+          "medianMs": 0.599999999627471,
+          "minMs": 0.599999999627471,
+          "maxMs": 0.6000000014901161,
+          "displayed": 20,
+          "eligible": 1000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "bar",
+          "medianMs": 0.8000000007450581,
+          "minMs": 0.8000000007450581,
+          "maxMs": 0.8999999985098839,
+          "displayed": 3,
+          "eligible": 1000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "box",
+          "medianMs": 0.7999999988824129,
+          "minMs": 0.6999999992549419,
+          "maxMs": 0.8000000007450581,
+          "displayed": 3,
+          "eligible": 1000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "line",
+          "medianMs": 2,
+          "minMs": 1.900000000372529,
+          "maxMs": 2.099999999627471,
+          "displayed": 365,
+          "eligible": 1000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "heatmap",
+          "medianMs": 13.5,
+          "minMs": 13.099999999627471,
+          "maxMs": 15.800000000745058,
+          "displayed": 81,
+          "eligible": 1000,
+          "maxHeartbeatGapMs": 11.099999999627471
+        }
+      ],
+      "samples": [
+        {
+          "importMs": 8.300000000745058,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 2.199999999254942,
+              "displayed": 1000,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 0.6000000014901161,
+              "displayed": 20,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 0.8999999985098839,
+              "displayed": 3,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 0.8000000007450581,
+              "displayed": 3,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 1.900000000372529,
+              "displayed": 365,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 13.5,
+              "displayed": 81,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": 11
+            }
+          ]
+        },
+        {
+          "importMs": 8.400000000372529,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 2.099999999627471,
+              "displayed": 1000,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 0.599999999627471,
+              "displayed": 20,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 0.8000000007450581,
+              "displayed": 3,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 0.7999999988824129,
+              "displayed": 3,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 2,
+              "displayed": 365,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 15.800000000745058,
+              "displayed": 81,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": 11.099999999627471
+            }
+          ]
+        },
+        {
+          "importMs": 8.299999998882413,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 2.200000001117587,
+              "displayed": 1000,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 0.599999999627471,
+              "displayed": 20,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 0.8000000007450581,
+              "displayed": 3,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 0.6999999992549419,
+              "displayed": 3,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 2.099999999627471,
+              "displayed": 365,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 13.099999999627471,
+              "displayed": 81,
+              "eligible": 1000,
+              "maxHeartbeatGapMs": 10.900000000372529
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rows": 5000,
+      "columns": 12,
+      "bytes": 186790,
+      "charts": [
+        {
+          "kind": "scatter",
+          "medianMs": 5.200000001117587,
+          "minMs": 5.199999999254942,
+          "maxMs": 5.200000001117587,
+          "displayed": 1000,
+          "eligible": 5000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "histogram",
+          "medianMs": 2.099999999627471,
+          "minMs": 2,
+          "maxMs": 2.099999999627471,
+          "displayed": 20,
+          "eligible": 5000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "bar",
+          "medianMs": 2.699999999254942,
+          "minMs": 2.5,
+          "maxMs": 2.700000001117587,
+          "displayed": 3,
+          "eligible": 5000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "box",
+          "medianMs": 2.5,
+          "minMs": 2.5,
+          "maxMs": 2.5,
+          "displayed": 3,
+          "eligible": 5000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "line",
+          "medianMs": 5.300000000745058,
+          "minMs": 5.299999998882413,
+          "maxMs": 5.300000000745058,
+          "displayed": 365,
+          "eligible": 5000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "heatmap",
+          "medianMs": 61.20000000111759,
+          "minMs": 60.79999999888241,
+          "maxMs": 70.5,
+          "displayed": 81,
+          "eligible": 5000,
+          "maxHeartbeatGapMs": 11.099999999627471
+        }
+      ],
+      "samples": [
+        {
+          "importMs": 22.200000001117587,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 5.199999999254942,
+              "displayed": 1000,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 2.099999999627471,
+              "displayed": 20,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 2.700000001117587,
+              "displayed": 3,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 2.5,
+              "displayed": 3,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 5.299999998882413,
+              "displayed": 365,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 61.20000000111759,
+              "displayed": 81,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": 11
+            }
+          ]
+        },
+        {
+          "importMs": 21.299999998882413,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 5.200000001117587,
+              "displayed": 1000,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 2,
+              "displayed": 20,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 2.699999999254942,
+              "displayed": 3,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 2.5,
+              "displayed": 3,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 5.300000000745058,
+              "displayed": 365,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 60.79999999888241,
+              "displayed": 81,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": 11
+            }
+          ]
+        },
+        {
+          "importMs": 20.899999998509884,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 5.200000001117587,
+              "displayed": 1000,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 2.099999999627471,
+              "displayed": 20,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 2.5,
+              "displayed": 3,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 2.5,
+              "displayed": 3,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 5.300000000745058,
+              "displayed": 365,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 70.5,
+              "displayed": 81,
+              "eligible": 5000,
+              "maxHeartbeatGapMs": 11.099999999627471
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rows": 10000,
+      "columns": 12,
+      "bytes": 373540,
+      "charts": [
+        {
+          "kind": "scatter",
+          "medianMs": 8.800000000745058,
+          "minMs": 8.699999999254942,
+          "maxMs": 8.800000000745058,
+          "displayed": 1000,
+          "eligible": 10000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "histogram",
+          "medianMs": 3.799999998882413,
+          "minMs": 3.699999999254942,
+          "maxMs": 4.199999999254942,
+          "displayed": 20,
+          "eligible": 10000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "bar",
+          "medianMs": 4.400000000372529,
+          "minMs": 4.300000000745058,
+          "maxMs": 4.400000000372529,
+          "displayed": 3,
+          "eligible": 10000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "box",
+          "medianMs": 4.099999999627471,
+          "minMs": 3.900000000372529,
+          "maxMs": 4.199999999254942,
+          "displayed": 3,
+          "eligible": 10000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "line",
+          "medianMs": 10,
+          "minMs": 9.799999998882413,
+          "maxMs": 10.200000001117587,
+          "displayed": 365,
+          "eligible": 10000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "heatmap",
+          "medianMs": 104.40000000037253,
+          "minMs": 104,
+          "maxMs": 105.80000000074506,
+          "displayed": 81,
+          "eligible": 10000,
+          "maxHeartbeatGapMs": 11.099999999627471
+        }
+      ],
+      "samples": [
+        {
+          "importMs": 37.40000000037253,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 8.800000000745058,
+              "displayed": 1000,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 3.799999998882413,
+              "displayed": 20,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 4.400000000372529,
+              "displayed": 3,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 3.900000000372529,
+              "displayed": 3,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 9.799999998882413,
+              "displayed": 365,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 105.80000000074506,
+              "displayed": 81,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": 11
+            }
+          ]
+        },
+        {
+          "importMs": 38,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 8.800000000745058,
+              "displayed": 1000,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 3.699999999254942,
+              "displayed": 20,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 4.300000000745058,
+              "displayed": 3,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 4.199999999254942,
+              "displayed": 3,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 10,
+              "displayed": 365,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 104,
+              "displayed": 81,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": 11.099999999627471
+            }
+          ]
+        },
+        {
+          "importMs": 37.600000001490116,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 8.699999999254942,
+              "displayed": 1000,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 4.199999999254942,
+              "displayed": 20,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 4.400000000372529,
+              "displayed": 3,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 4.099999999627471,
+              "displayed": 3,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 10.200000001117587,
+              "displayed": 365,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 104.40000000037253,
+              "displayed": 81,
+              "eligible": 10000,
+              "maxHeartbeatGapMs": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rows": 20000,
+      "columns": 12,
+      "bytes": 747040,
+      "charts": [
+        {
+          "kind": "scatter",
+          "medianMs": 15.299999998882413,
+          "minMs": 15,
+          "maxMs": 15.400000000372529,
+          "displayed": 1000,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 11
+        },
+        {
+          "kind": "histogram",
+          "medianMs": 7.799999998882413,
+          "minMs": 7.5,
+          "maxMs": 7.900000000372529,
+          "displayed": 20,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "bar",
+          "medianMs": 8.599999999627471,
+          "minMs": 8.599999999627471,
+          "maxMs": 8.699999999254942,
+          "displayed": 3,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "box",
+          "medianMs": 8.200000001117587,
+          "minMs": 8.199999999254942,
+          "maxMs": 8.300000000745058,
+          "displayed": 3,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "line",
+          "medianMs": 19.199999999254942,
+          "minMs": 19.199999999254942,
+          "maxMs": 19.300000000745058,
+          "displayed": 365,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 11.099999999627471
+        },
+        {
+          "kind": "heatmap",
+          "medianMs": 218.69999999925494,
+          "minMs": 215.69999999925494,
+          "maxMs": 244.59999999962747,
+          "displayed": 81,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 11.100000001490116
+        }
+      ],
+      "samples": [
+        {
+          "importMs": 68.70000000111759,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 15,
+              "displayed": 1000,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 7.799999998882413,
+              "displayed": 20,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 8.699999999254942,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 8.300000000745058,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 19.199999999254942,
+              "displayed": 365,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11.099999999627471
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 215.69999999925494,
+              "displayed": 81,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            }
+          ]
+        },
+        {
+          "importMs": 68.59999999962747,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 15.299999998882413,
+              "displayed": 1000,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 7.900000000372529,
+              "displayed": 20,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 8.599999999627471,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 8.200000001117587,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 19.199999999254942,
+              "displayed": 365,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11.099999999627471
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 244.59999999962747,
+              "displayed": 81,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            }
+          ]
+        },
+        {
+          "importMs": 68.70000000111759,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 15.400000000372529,
+              "displayed": 1000,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 7.5,
+              "displayed": 20,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 8.599999999627471,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 8.199999999254942,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 19.300000000745058,
+              "displayed": 365,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 218.69999999925494,
+              "displayed": 81,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11.100000001490116
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rows": 20000,
+      "columns": 100,
+      "bytes": 5242880,
+      "charts": [
+        {
+          "kind": "scatter",
+          "medianMs": 17.40000000037253,
+          "minMs": 17.199999999254942,
+          "maxMs": 17.40000000037253,
+          "displayed": 1000,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 11
+        },
+        {
+          "kind": "histogram",
+          "medianMs": 9.199999999254942,
+          "minMs": 9.099999999627471,
+          "maxMs": 9.400000000372529,
+          "displayed": 20,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "bar",
+          "medianMs": 8.800000000745058,
+          "minMs": 8.300000000745058,
+          "maxMs": 9,
+          "displayed": 3,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "box",
+          "medianMs": 8,
+          "minMs": 7.799999998882413,
+          "maxMs": 8,
+          "displayed": 3,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 0
+        },
+        {
+          "kind": "line",
+          "medianMs": 19.199999999254942,
+          "minMs": 18.700000001117587,
+          "maxMs": 19.5,
+          "displayed": 365,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 11.100000001490116
+        },
+        {
+          "kind": "heatmap",
+          "medianMs": 380.1000000014901,
+          "minMs": 359.7999999988824,
+          "maxMs": 383.7000000011176,
+          "displayed": 144,
+          "eligible": 20000,
+          "maxHeartbeatGapMs": 11.100000001490116
+        }
+      ],
+      "samples": [
+        {
+          "importMs": 449.40000000037253,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 17.40000000037253,
+              "displayed": 1000,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 9.199999999254942,
+              "displayed": 20,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 8.300000000745058,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 7.799999998882413,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 18.700000001117587,
+              "displayed": 365,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 359.7999999988824,
+              "displayed": 144,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11.099999999627471
+            }
+          ]
+        },
+        {
+          "importMs": 450.7999999988824,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 17.40000000037253,
+              "displayed": 1000,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 9.400000000372529,
+              "displayed": 20,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 8.800000000745058,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 8,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 19.199999999254942,
+              "displayed": 365,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11.099999999627471
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 383.7000000011176,
+              "displayed": 144,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11.100000001490116
+            }
+          ]
+        },
+        {
+          "importMs": 442.40000000037253,
+          "measurements": [
+            {
+              "kind": "scatter",
+              "wallMs": 17.199999999254942,
+              "displayed": 1000,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11
+            },
+            {
+              "kind": "histogram",
+              "wallMs": 9.099999999627471,
+              "displayed": 20,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "bar",
+              "wallMs": 9,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "box",
+              "wallMs": 8,
+              "displayed": 3,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": null
+            },
+            {
+              "kind": "line",
+              "wallMs": 19.5,
+              "displayed": 365,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11.100000001490116
+            },
+            {
+              "kind": "heatmap",
+              "wallMs": 380.1000000014901,
+              "displayed": 144,
+              "eligible": 20000,
+              "maxHeartbeatGapMs": 11.100000001490116
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "maximumUi": [
+    {
+      "kind": "scatter",
+      "wallMs": 85.43245899999965,
+      "maxHeartbeatGapMs": 22.800000000745058,
+      "ticks": 7,
+      "svgElements": 20
+    },
+    {
+      "kind": "histogram",
+      "wallMs": 289.5042080000003,
+      "maxHeartbeatGapMs": 19.800000000745058,
+      "ticks": 27,
+      "svgElements": 29
+    },
+    {
+      "kind": "bar",
+      "wallMs": 294.1442499999994,
+      "maxHeartbeatGapMs": 17.699999999254942,
+      "ticks": 28,
+      "svgElements": 81
+    },
+    {
+      "kind": "box",
+      "wallMs": 178.30687500000022,
+      "maxHeartbeatGapMs": 17.5,
+      "ticks": 17,
+      "svgElements": 35
+    },
+    {
+      "kind": "line",
+      "wallMs": 123.96983400000045,
+      "maxHeartbeatGapMs": 20.899999998509884,
+      "ticks": 10,
+      "svgElements": 485
+    },
+    {
+      "kind": "heatmap",
+      "wallMs": 846.5029159999995,
+      "maxHeartbeatGapMs": 17,
+      "ticks": 84,
+      "svgElements": 459
+    }
+  ]
+}

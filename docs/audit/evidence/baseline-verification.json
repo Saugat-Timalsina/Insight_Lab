@@ -1,0 +1,22 @@
+{
+  "commit": "70017d94c78c2e89d01ee7308f598489011f995c",
+  "unit": {
+    "passed": 548,
+    "files": 10
+  },
+  "independentProbes": {
+    "cases": 154,
+    "scalarComparisons": 283,
+    "newFixtures": 33,
+    "newProbabilityCases": 99
+  },
+  "browser": {
+    "startTime": "2026-12-10T19:13:29.131Z",
+    "duration": 294656.223,
+    "expected": 231,
+    "skipped": 3,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "scope": "Fresh normal production build and entire inherited suite; separate adversarial probes reproduced defects despite those passes."
+}

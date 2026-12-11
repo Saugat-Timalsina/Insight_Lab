@@ -1,0 +1,638 @@
+{
+  "date": "2026-12-09",
+  "hardware": {
+    "model": "Apple M5",
+    "memoryGiB": 24,
+    "platform": "darwin",
+    "release": "25.5.0",
+    "arch": "arm64"
+  },
+  "node": "v24.22.0",
+  "browser": "159.0.8154.6",
+  "source": {
+    "rows": 20000,
+    "columns": 100,
+    "bytes": 5242880
+  },
+  "cases": [
+    {
+      "method": "descriptive",
+      "config": {
+        "method": "descriptive",
+        "objective": "describe",
+        "x": "c2",
+        "y": "c3",
+        "group": "",
+        "groups": [],
+        "pairId": "",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": false,
+          "paired": false,
+          "measurement": true,
+          "equalVariance": false,
+          "distribution": true,
+          "linear": false,
+          "comparison": "unknown"
+        }
+      },
+      "counts": {
+        "total": 20000,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "included": 20000
+      },
+      "samples": [
+        {
+          "ms": 42.79999999888241,
+          "maxHeartbeatGapMs": 19.600000001490116,
+          "replyCharacters": 115426,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 40.69999999925494,
+          "maxHeartbeatGapMs": 19,
+          "replyCharacters": 115426,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 40.79999999888241,
+          "maxHeartbeatGapMs": 19,
+          "replyCharacters": 115426,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        }
+      ],
+      "medianMs": 40.79999999888241,
+      "ui": {
+        "maxHeartbeatGapMs": 31.699999999254942,
+        "svgElements": 49,
+        "sourceExtractionMs": 23.800000000745058,
+        "wallMs": 90.10599999999977
+      },
+      "exports": {
+        "jsonMs": 3.300000000745058,
+        "jsonCharacters": 1803083,
+        "csvMs": 16.199999999254942,
+        "csvCharacters": 3520091
+      },
+      "sourceExtractionMs": 23.800000000745058
+    },
+    {
+      "method": "pearson",
+      "config": {
+        "method": "pearson",
+        "objective": "describe",
+        "x": "c2",
+        "y": "c3",
+        "group": "",
+        "groups": [],
+        "pairId": "",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": true,
+          "paired": false,
+          "measurement": true,
+          "equalVariance": false,
+          "distribution": true,
+          "linear": false,
+          "comparison": "unknown"
+        }
+      },
+      "counts": {
+        "total": 20000,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "included": 20000
+      },
+      "samples": [
+        {
+          "ms": 43.30000000074506,
+          "maxHeartbeatGapMs": 17.800000000745058,
+          "replyCharacters": 171874,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 43,
+          "maxHeartbeatGapMs": 18,
+          "replyCharacters": 171874,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 42.59999999962747,
+          "maxHeartbeatGapMs": 18.09999999962747,
+          "replyCharacters": 171874,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        }
+      ],
+      "medianMs": 43,
+      "ui": {
+        "maxHeartbeatGapMs": 29.199999999254942,
+        "svgElements": 20,
+        "sourceExtractionMs": 24.09999999962747,
+        "wallMs": 106.25537500000064
+      },
+      "exports": {
+        "jsonMs": 2.400000000372529,
+        "jsonCharacters": 1470667,
+        "csvMs": 15.900000000372529,
+        "csvCharacters": 2927650
+      },
+      "sourceExtractionMs": 24.09999999962747
+    },
+    {
+      "method": "spearman",
+      "config": {
+        "method": "spearman",
+        "objective": "describe",
+        "x": "c2",
+        "y": "c3",
+        "group": "",
+        "groups": [],
+        "pairId": "",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": true,
+          "paired": false,
+          "measurement": true,
+          "equalVariance": false,
+          "distribution": false,
+          "linear": false,
+          "comparison": "unknown"
+        }
+      },
+      "counts": {
+        "total": 20000,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "included": 20000
+      },
+      "samples": [
+        {
+          "ms": 57.5,
+          "maxHeartbeatGapMs": 18,
+          "replyCharacters": 239920,
+          "included": 20000,
+          "procedure": "Large-sample Student-t approximation (>500 pairs); no rank-correlation CI"
+        },
+        {
+          "ms": 57.69999999925494,
+          "maxHeartbeatGapMs": 18,
+          "replyCharacters": 239920,
+          "included": 20000,
+          "procedure": "Large-sample Student-t approximation (>500 pairs); no rank-correlation CI"
+        },
+        {
+          "ms": 57.59999999962747,
+          "maxHeartbeatGapMs": 18,
+          "replyCharacters": 239920,
+          "included": 20000,
+          "procedure": "Large-sample Student-t approximation (>500 pairs); no rank-correlation CI"
+        }
+      ],
+      "medianMs": 57.59999999962747,
+      "ui": {
+        "maxHeartbeatGapMs": 22.800000000745058,
+        "svgElements": 40,
+        "sourceExtractionMs": 21.800000000745058,
+        "wallMs": 119.91112500000054
+      },
+      "exports": {
+        "jsonMs": 3,
+        "jsonCharacters": 2169701,
+        "csvMs": 24.800000000745058,
+        "csvCharacters": 5284483
+      },
+      "sourceExtractionMs": 21.800000000745058
+    },
+    {
+      "method": "regression",
+      "config": {
+        "method": "regression",
+        "objective": "describe",
+        "x": "c2",
+        "y": "c3",
+        "group": "",
+        "groups": [],
+        "pairId": "",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": true,
+          "paired": false,
+          "measurement": true,
+          "equalVariance": false,
+          "distribution": true,
+          "linear": true,
+          "comparison": "unknown"
+        }
+      },
+      "counts": {
+        "total": 20000,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "included": 20000
+      },
+      "samples": [
+        {
+          "ms": 56.600000001490116,
+          "maxHeartbeatGapMs": 18.200000001117587,
+          "replyCharacters": 269098,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 57,
+          "maxHeartbeatGapMs": 18.09999999962747,
+          "replyCharacters": 269098,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 56.79999999888241,
+          "maxHeartbeatGapMs": 18.09999999962747,
+          "replyCharacters": 269098,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        }
+      ],
+      "medianMs": 56.79999999888241,
+      "ui": {
+        "maxHeartbeatGapMs": 24.600000001490116,
+        "svgElements": 44,
+        "sourceExtractionMs": 24.300000000745058,
+        "wallMs": 121.27716700000019
+      },
+      "exports": {
+        "jsonMs": 4.799999998882413,
+        "jsonCharacters": 2696650,
+        "csvMs": 25.200000001117587,
+        "csvCharacters": 6070909
+      },
+      "sourceExtractionMs": 24.300000000745058
+    },
+    {
+      "method": "welch",
+      "config": {
+        "method": "welch",
+        "objective": "describe",
+        "x": "c2",
+        "y": "c3",
+        "group": "c1",
+        "groups": ["A", "B"],
+        "pairId": "",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": false,
+          "paired": false,
+          "measurement": true,
+          "equalVariance": false,
+          "distribution": true,
+          "linear": false,
+          "comparison": "independent"
+        }
+      },
+      "counts": {
+        "total": 20000,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 15000,
+        "included": 5000
+      },
+      "samples": [
+        {
+          "ms": 15.599999999627471,
+          "maxHeartbeatGapMs": 10.599999999627471,
+          "replyCharacters": 32991,
+          "included": 5000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 15.100000001490116,
+          "maxHeartbeatGapMs": 10.200000001117587,
+          "replyCharacters": 32991,
+          "included": 5000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 14.799999998882413,
+          "maxHeartbeatGapMs": 11.099999999627471,
+          "replyCharacters": 32991,
+          "included": 5000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        }
+      ],
+      "medianMs": 15.100000001490116,
+      "ui": {
+        "maxHeartbeatGapMs": 20.300000000745058,
+        "svgElements": 28,
+        "sourceExtractionMs": 18.300000000745058,
+        "wallMs": 114.12299999999959
+      },
+      "exports": {
+        "jsonMs": 0.09999999962747097,
+        "jsonCharacters": 58486,
+        "csvMs": 0.19999999925494194,
+        "csvCharacters": 5815
+      },
+      "sourceExtractionMs": 18.300000000745058
+    },
+    {
+      "method": "paired",
+      "config": {
+        "method": "paired",
+        "objective": "describe",
+        "x": "c2",
+        "y": "c3",
+        "group": "c1",
+        "groups": ["A", "B"],
+        "pairId": "c0",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": false,
+          "paired": true,
+          "measurement": true,
+          "equalVariance": false,
+          "distribution": true,
+          "linear": false,
+          "comparison": "paired"
+        }
+      },
+      "counts": {
+        "total": 20000,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "included": 20000
+      },
+      "samples": [
+        {
+          "ms": 50.69999999925494,
+          "maxHeartbeatGapMs": 18.199999999254942,
+          "replyCharacters": 176137,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 49.899999998509884,
+          "maxHeartbeatGapMs": 18.199999999254942,
+          "replyCharacters": 176137,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 49.30000000074506,
+          "maxHeartbeatGapMs": 18,
+          "replyCharacters": 176137,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        }
+      ],
+      "medianMs": 49.899999998509884,
+      "ui": {
+        "maxHeartbeatGapMs": 27.899999998509884,
+        "svgElements": 69,
+        "sourceExtractionMs": 21.899999998509884,
+        "wallMs": 104.99575000000004
+      },
+      "exports": {
+        "jsonMs": 2.700000001117587,
+        "jsonCharacters": 1750833,
+        "csvMs": 21.299999998882413,
+        "csvCharacters": 4016348
+      },
+      "sourceExtractionMs": 21.899999998509884
+    },
+    {
+      "method": "anova",
+      "config": {
+        "method": "anova",
+        "objective": "describe",
+        "x": "c2",
+        "y": "c3",
+        "group": "c1",
+        "groups": ["A", "B", "C", "D", "E", "F", "G", "H"],
+        "pairId": "c0",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": false,
+          "paired": false,
+          "measurement": true,
+          "equalVariance": true,
+          "distribution": true,
+          "linear": false,
+          "comparison": "independent"
+        }
+      },
+      "counts": {
+        "total": 20000,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "included": 20000
+      },
+      "samples": [
+        {
+          "ms": 43.30000000074506,
+          "maxHeartbeatGapMs": 19.300000000745058,
+          "replyCharacters": 118657,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 43.40000000037253,
+          "maxHeartbeatGapMs": 19.09999999962747,
+          "replyCharacters": 118657,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 43.5,
+          "maxHeartbeatGapMs": 19.300000000745058,
+          "replyCharacters": 118657,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        }
+      ],
+      "medianMs": 43.40000000037253,
+      "ui": {
+        "maxHeartbeatGapMs": 24.200000001117587,
+        "svgElements": 70,
+        "sourceExtractionMs": 22.90000000037253,
+        "wallMs": 96.11220799999865
+      },
+      "exports": {
+        "jsonMs": 0.5,
+        "jsonCharacters": 219424,
+        "csvMs": 0.19999999925494194,
+        "csvCharacters": 11600
+      },
+      "sourceExtractionMs": 22.90000000037253
+    },
+    {
+      "method": "chi-square",
+      "config": {
+        "method": "chi-square",
+        "objective": "describe",
+        "x": "c4",
+        "y": "c5",
+        "group": "c1",
+        "groups": ["A", "B", "C", "D", "E", "F", "G", "H"],
+        "pairId": "c0",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": false,
+          "paired": false,
+          "measurement": true,
+          "equalVariance": false,
+          "distribution": false,
+          "linear": false,
+          "comparison": "independent"
+        }
+      },
+      "counts": {
+        "total": 20000,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "included": 20000
+      },
+      "samples": [
+        {
+          "ms": 33.5,
+          "maxHeartbeatGapMs": 21.09999999962747,
+          "replyCharacters": 112787,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 33.69999999925494,
+          "maxHeartbeatGapMs": 21.199999999254942,
+          "replyCharacters": 112787,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        },
+        {
+          "ms": 33.40000000037253,
+          "maxHeartbeatGapMs": 20.90000000037253,
+          "replyCharacters": 112787,
+          "included": 20000,
+          "procedure": "Deterministic full-data computation; no random sampling for statistics"
+        }
+      ],
+      "medianMs": 33.5,
+      "ui": {
+        "maxHeartbeatGapMs": 24.800000000745058,
+        "svgElements": 24,
+        "sourceExtractionMs": 23.100000001490116,
+        "wallMs": 113.63704100000177
+      },
+      "exports": {
+        "jsonMs": 0.40000000037252903,
+        "jsonCharacters": 214313,
+        "csvMs": 0.19999999925494194,
+        "csvCharacters": 5776
+      },
+      "sourceExtractionMs": 23.100000001490116
+    },
+    {
+      "method": "spearman-permutation-500",
+      "config": {
+        "method": "spearman",
+        "objective": "describe",
+        "x": "c2",
+        "y": "c3",
+        "group": "",
+        "groups": [],
+        "pairId": "",
+        "confidence": 0.95,
+        "seed": 20261209,
+        "design": {
+          "study": "observational",
+          "units": "independent",
+          "sampling": "probability",
+          "aligned": true,
+          "paired": false,
+          "measurement": true,
+          "equalVariance": false,
+          "distribution": false,
+          "linear": false,
+          "comparison": "unknown"
+        }
+      },
+      "counts": {
+        "total": 500,
+        "missing": 0,
+        "invalid": 0,
+        "filtered": 0,
+        "included": 500
+      },
+      "samples": [
+        {
+          "ms": 53.80000000074506,
+          "maxHeartbeatGapMs": 12,
+          "replyCharacters": 67787,
+          "included": 500,
+          "procedure": "Seeded absolute-rho permutation test: 4,999 draws, plus-one p=(b+1)/(B+1)"
+        },
+        {
+          "ms": 51.79999999888241,
+          "maxHeartbeatGapMs": 11.099999999627471,
+          "replyCharacters": 67787,
+          "included": 500,
+          "procedure": "Seeded absolute-rho permutation test: 4,999 draws, plus-one p=(b+1)/(B+1)"
+        },
+        {
+          "ms": 51.69999999925494,
+          "maxHeartbeatGapMs": 12,
+          "replyCharacters": 67787,
+          "included": 500,
+          "procedure": "Seeded absolute-rho permutation test: 4,999 draws, plus-one p=(b+1)/(B+1)"
+        }
+      ],
+      "medianMs": 51.79999999888241,
+      "ui": null,
+      "note": "Standalone original synthetic 500-pair workload to exercise 4,999 permutations; no UI filtering claim."
+    }
+  ]
+}

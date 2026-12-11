@@ -1,0 +1,215 @@
+{
+  "prepared": "2026-12-10",
+  "privateBaseline": "30192b1",
+  "scope": "New inventory of included historical evidence in the sanitized source snapshot. Not the original sealed baseline manifest; private diagnostics and original identity/environment artifacts are withheld. No new external validation is asserted.",
+  "files": [
+    {
+      "file": "docs/audit/evidence/asset-inspection.json",
+      "sha256": "5a088d30fb00872eecf5bd419e03a12adc6eba9079ccc709720285c4a7e2584d"
+    },
+    {
+      "file": "docs/audit/evidence/baseline-browser.json",
+      "sha256": "4678a950a9a1290c010e2fdd52c8b8eb4a2c11b764dc99b9e360e2b9756bd07c"
+    },
+    {
+      "file": "docs/audit/evidence/baseline-causal-conflict.json",
+      "sha256": "f56463fa54fb010ee5ba665271491174df5163d25e2b174f69460ac0eb98d141"
+    },
+    {
+      "file": "docs/audit/evidence/baseline-descriptive.json",
+      "sha256": "e5461d054ccaf431d08e5557c25b4abb91eadcb75be4fe36666e4d013c1e9e09"
+    },
+    {
+      "file": "docs/audit/evidence/baseline-headers.txt",
+      "sha256": "702ad2794bb9cfa0ce49c909a2a437661a89dfb40a97166730f5b03d2e64174f"
+    },
+    {
+      "file": "docs/audit/evidence/baseline-readiness.json",
+      "sha256": "3299a4c764735df328ef9aac7d018b334343dee1354d5cdda523aee5ef771ea4"
+    },
+    {
+      "file": "docs/audit/evidence/baseline-singletons.json",
+      "sha256": "b81ed3d15c2a46c2f852f8a962619ef435e7bba49a725543edfd32dc981f0688"
+    },
+    {
+      "file": "docs/audit/evidence/baseline-verification.json",
+      "sha256": "1ac3121a5f25bd610c3caeef775a5f93a730884f42fe0a62cf996ca19fe4e804"
+    },
+    {
+      "file": "docs/audit/evidence/baseline-worker-envelopes.json",
+      "sha256": "f25b899f6bcf6b6e98b7ef94d7e4208f06ca48c4ba148b5185cc9bf65ff45a9b"
+    },
+    {
+      "file": "docs/audit/evidence/independent-performance.json",
+      "sha256": "1b6580006f75b18dd39625f2ad18213d29a1eab330e05a99d55195212ca7f4e9"
+    },
+    {
+      "file": "docs/audit/evidence/independent-stress.json",
+      "sha256": "0153e068fa66d61be5adadd92586dce70919e493caae1cc2a4e2bc577dbf8b81"
+    },
+    {
+      "file": "docs/audit/evidence/license-final-check.json",
+      "sha256": "71bc6748dd49a0ce79d4c686ed861602aa37cb08670403711eeddaf69a9ec974"
+    },
+    {
+      "file": "docs/audit/evidence/license-inventory.json",
+      "sha256": "e9a22537fec3535316327c45f0de55a9d2ed745865c5b19e89b28be80f6fc7f0"
+    },
+    {
+      "file": "docs/audit/evidence/model-chart-observations.json",
+      "sha256": "e340e6514ef8ce50908b918021f9d4c37205f21d929030bd94ddd4a83c5fc0fe"
+    },
+    {
+      "file": "docs/audit/evidence/npm-audit-baseline.json",
+      "sha256": "3963d0e6d055d703a7169e1174d842b4475aa990b45136549ab99b9644b14d6e"
+    },
+    {
+      "file": "docs/audit/evidence/npm-audit-final.json",
+      "sha256": "3963d0e6d055d703a7169e1174d842b4475aa990b45136549ab99b9644b14d6e"
+    },
+    {
+      "file": "docs/audit/evidence/production-headers.txt",
+      "sha256": "3f159a069fd595a74e54ebe14b75f52b4666094e063eea697973205a2f03bc5b"
+    },
+    {
+      "file": "docs/audit/evidence/route-review.json",
+      "sha256": "1c39b97f3205ababd76526aa950eaa4082d564de8b3a2853f2180d3d9625bada"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/bias-1440.png",
+      "sha256": "0917741b39d65c4d33fa7a7cee8d44de4d82b74613d6c8877c58d92438c1a9cb"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/bias-390.png",
+      "sha256": "872a0404aad29234fdb3e8cb41eb04527c003d548e008ecfcda220fb2802b3f6"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/chart-heatmap-1440.png",
+      "sha256": "a4dae89aec5d039c36cf373ff7f7157be771fc7dbf3267941b7350c8bbb40a78"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/chart-heatmap-390.png",
+      "sha256": "1602b017dd72a17080037570fe7e9c6f9a78291df15f4a84328669efa0c32aaf"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/chart-line-1440.png",
+      "sha256": "b560ae907448d187d4c5bd40de82674101d68480da6beb83745d599d166c9386"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/chart-line-390.png",
+      "sha256": "07e03b1667caba3901ef77693c5470bdddd86b92958dbfa088c57e226d61ae5c"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/chart-scatter-1440.png",
+      "sha256": "e02837ae921e3dd484c10fe47904856bf5c9d42fd673888dc5b4b10ed1d8b751"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/chart-scatter-390.png",
+      "sha256": "070c82b6a3e97a279eae37792a1ff7ce829e2ed209a91941119c75c1004436fd"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/doctor-1440.png",
+      "sha256": "03941c23b65ac91a8960f64d64364aafbe281864ce6a8876d486830f269595c6"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/doctor-390.png",
+      "sha256": "7858804e292caefe1eaaee9d19154742b178c3920993be741b73856bcbd07e1e"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/evidence-1440.png",
+      "sha256": "6910f45d0b9f33f45f0a1f61ef6cfe6ac08ce5d832b78fa1fe92b21d845c517b"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/evidence-390.png",
+      "sha256": "b78f979e9aeb2a503a6ed89a6604b8a532d0978b0a541b7f110aa5a438288daa"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/journal-cap-390.png",
+      "sha256": "ddc938fd750a537ccbc173eb0f4366081ad5ee1ba9ed68f1beb5fa575e0a7a11"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/mobile-menu-390.png",
+      "sha256": "64d3eec018fa570f3017c96cec57e62bcbd863fe2aee8d8509710b91577063c5"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/public-about-1440.png",
+      "sha256": "7ca0d7c86146e92e95192c242a2272d47d17e0c409c4594002c26630a865ad81"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/public-about-390.png",
+      "sha256": "1c09ab91fc32c7e45346ed0f29fe59801c217f37fcedf17f2f37950f3caaaea9"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/public-docs-1440.png",
+      "sha256": "ab0e9c4ae9e56a7efdef962e09e86200dcf399a957e87a575fc8ac725caf2da5"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/public-docs-390.png",
+      "sha256": "22ea0db88d58c925f58d9980b7b9ca73ec81a9bd9b7e5c85ce1b3e99352d5bdd"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/public-home-1440.png",
+      "sha256": "c5fb1a07287c01fac7ab4dcb854998ef06667bdf7aa49c03287ca4b92688fa1e"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/public-home-390.png",
+      "sha256": "c60945517ff1ed284b436d6599202ba11e3441de20884d5bd171f2233a3f9642"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/public-privacy-1440.png",
+      "sha256": "7ef645fc3ae0c45cb08508833ef55bf96bb524011cb5dc16e12734a092c0267e"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/public-privacy-390.png",
+      "sha256": "2ac0a587200cc06c9ab7dce36eb83c7d42b69af0b24678e9063f098bd383240b"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/readiness-1440.png",
+      "sha256": "ecdd5058291560d2bc35c4f94af8af61aac1548e0067389339afe9fd4f7f6f10"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/readiness-390.png",
+      "sha256": "0f2b964c0979a2fbb58a225286b2886c1f6be283b2ca4131051d98931634b2b6"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/statistics-1440.png",
+      "sha256": "07fe2a87b50e143e94e578f8c898e49ed6c4bc1733bf4ee46c7abe3d29a64e0a"
+    },
+    {
+      "file": "docs/audit/evidence/screenshots/statistics-390.png",
+      "sha256": "76fd5fefb2fcc7ae2181a23c54c80989dd108fe30c8c0d42373e9c615a132594"
+    },
+    {
+      "file": "docs/audit/evidence/source-coverage-summary.json",
+      "sha256": "eb18b0c1c6fc26e148df438c131bce9b7b45850b0e7ccf9f1cf88c11b19baa0d"
+    },
+    {
+      "file": "docs/audit/evidence/statistical-comparisons.json",
+      "sha256": "9ca1ff40332d887de56c75228e2ea5cf3c0767fa8d0f7e2f2547e3fca22a9535"
+    },
+    {
+      "file": "docs/audit/evidence/verification.json",
+      "sha256": "e8e72738879e1983338a91e45f428400c48992fce19ec1fbe27f6ab252cc7562"
+    },
+    {
+      "file": "docs/release/evidence/advisories.json",
+      "sha256": "3963d0e6d055d703a7169e1174d842b4475aa990b45136549ab99b9644b14d6e"
+    },
+    {
+      "file": "docs/release/evidence/dependency-licenses.json",
+      "sha256": "b934719c9c6efd8a8e81d9067e7d4ad6fdc55d07c535da29c042691a06592f66"
+    },
+    {
+      "file": "docs/release/evidence/destination.json",
+      "sha256": "8004b12accf81f9d6b202305394c07d3e07765438a60a0587d99883ed56f2784"
+    },
+    {
+      "file": "docs/release/evidence/native-safari.json",
+      "sha256": "9350868c3f881a8d476ba77f412d65f7c96b5e8dc998f0c43452c7ef5f97a1e7"
+    },
+    {
+      "file": "docs/release/evidence/verification.json",
+      "sha256": "892442be89d1af32ec028a2f87577fcb8aefc631ee9692619393933c50196922"
+    }
+  ]
+}

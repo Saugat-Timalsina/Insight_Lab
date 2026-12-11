@@ -1,0 +1,17 @@
+participant_id,session,minutes,rating,attended,note
+001,A,45,4,true,First visit
+002,A,,5,true,
+003,B,40,good,TRUE,NA
+004,B,35,3,false," late "
+005,A,50,4,true,
+006,A,NA,5,true,Not recorded
+007,B,45,,false,
+008,B, 45 ,4,true,Spaced number
+009,A,30,2,false,
+010,A,60,5,true,
+011,B,42,4,true,
+012,B,,3,false,
+013,A,48,4,true,
+014,B,44,4,true,
+001,A,45,4,true,First visit
+003,B,40,good,TRUE,NA

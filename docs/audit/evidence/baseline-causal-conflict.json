@@ -1,0 +1,32 @@
+{
+  "id": "A8-06",
+  "assertions": {
+    "study": "nonrandomized",
+    "sampling": "probability",
+    "units": "independent",
+    "randomAssignment": "unknown",
+    "temporalOrder": "unknown",
+    "identification": "randomized",
+    "strategyNotes": "An explicitly asserted random-assignment strategy.",
+    "confounding": "reviewed",
+    "reverseCausation": "reviewed",
+    "selection": "reviewed",
+    "precisionReviewed": "yes",
+    "measurementReviewed": "yes"
+  },
+  "finding": {
+    "ruleId": "EC-17",
+    "ruleVersion": "1.0",
+    "status": "information",
+    "observed": "A causal strategy is asserted, including any reported random assignment. InsightLab does not verify identification, adherence or causal assumptions.",
+    "missing": ["External methodological review of the strategy."],
+    "evidenceRefs": [
+      "demo-analysis",
+      "dataset:demo-causal",
+      "student:claim",
+      "student:design",
+      "student:source"
+    ]
+  },
+  "expected": "inconsistent: a nonrandomized intervention cannot simultaneously assert random allocation as its identification strategy."
+}

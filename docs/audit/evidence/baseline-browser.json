@@ -1,0 +1,28 @@
+[
+  {
+    "id": "A8-01-statistics",
+    "expected": "No current output from superseded pending configuration",
+    "options": [
+      "Choose a computed analysis",
+      "analysis-1 · pearson · stale",
+      "analysis-2 · pearson · current"
+    ],
+    "confirmed": true
+  },
+  {
+    "id": "A8-01-chart",
+    "expected": "No current chart from pending result after newer draft edit",
+    "options": [
+      "No chart selected",
+      "chart-2 · scatter · stale",
+      "chart-3 · scatter · current"
+    ],
+    "confirmed": true
+  },
+  {
+    "id": "A8-02",
+    "expected": "No obsolete asynchronous image download",
+    "downloads": 1,
+    "confirmed": true
+  }
+]

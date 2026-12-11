@@ -1,0 +1,37 @@
+{
+  "id": "A8-03",
+  "criterionStatus": "Not applicable",
+  "applicability": "not-applicable",
+  "EC06": {
+    "ruleId": "EC-06",
+    "ruleVersion": "1.0",
+    "status": "inconsistent",
+    "observed": "The population-generalization category conflicts with the included-sample scope.",
+    "missing": [],
+    "evidenceRefs": [
+      "demo-analysis-1",
+      "demo-chart-1",
+      "dataset:readiness-demo-v1",
+      "student:claim",
+      "student:design",
+      "student:source"
+    ]
+  },
+  "EC20": {
+    "ruleId": "EC-20",
+    "ruleVersion": "1.0",
+    "status": "concern",
+    "observed": "A convenience/selected sample is being generalized; additional selection/transport assumptions are needed.",
+    "missing": [],
+    "evidenceRefs": [
+      "demo-analysis-1",
+      "demo-chart-1",
+      "dataset:readiness-demo-v1",
+      "student:claim",
+      "student:design",
+      "student:source"
+    ]
+  },
+  "presentationScopePrompt": false,
+  "expected": "Generalization review remains applicable for an explicit population category; contradictory scope must not suppress it."
+}

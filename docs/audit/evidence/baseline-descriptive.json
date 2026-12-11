@@ -1,0 +1,164 @@
+{
+  "id": "A8-04",
+  "config": {
+    "method": "descriptive",
+    "objective": "describe",
+    "x": "c0",
+    "y": "",
+    "group": "",
+    "groups": [],
+    "pairId": "",
+    "confidence": 0.95,
+    "seed": 20261209,
+    "design": {
+      "study": "unknown",
+      "units": "unknown",
+      "sampling": "unknown",
+      "aligned": false,
+      "paired": false,
+      "measurement": false,
+      "equalVariance": false,
+      "distribution": false,
+      "linear": false,
+      "comparison": "unknown"
+    }
+  },
+  "profileMean": {
+    "available": true,
+    "value": 2.4999999999999997e-120
+  },
+  "result": {
+    "schemaVersion": "1.0",
+    "engineVersion": "1.0",
+    "method": "descriptive",
+    "config": {
+      "method": "descriptive",
+      "objective": "describe",
+      "x": "c0",
+      "y": "",
+      "group": "",
+      "groups": [],
+      "pairId": "",
+      "confidence": 0.95,
+      "seed": 20261209,
+      "design": {
+        "study": "unknown",
+        "units": "unknown",
+        "sampling": "unknown",
+        "aligned": false,
+        "paired": false,
+        "measurement": false,
+        "equalVariance": false,
+        "distribution": false,
+        "linear": false,
+        "comparison": "unknown"
+      }
+    },
+    "provenance": {
+      "datasetId": "audit-tiny",
+      "source": {
+        "kind": "local"
+      },
+      "totalRows": 4,
+      "columns": [
+        {
+          "id": "c0",
+          "name": "x",
+          "type": "numeric"
+        }
+      ],
+      "engineVersion": "1.0",
+      "inputVersion": "1.0",
+      "pairing": null
+    },
+    "counts": {
+      "total": 4,
+      "missing": 0,
+      "invalid": 0,
+      "filtered": 0,
+      "included": 4
+    },
+    "includedRows": [1, 2, 3, 4],
+    "measures": [
+      {
+        "id": "n",
+        "label": "Included observations",
+        "value": {
+          "available": true,
+          "value": 4
+        },
+        "meaning": "All included observations enter the numerical calculations; plot display is bounded separately."
+      }
+    ],
+    "intervals": [],
+    "tables": [
+      {
+        "id": "group-summary",
+        "title": "Group descriptive summaries",
+        "headers": [
+          "Group",
+          "n",
+          "Mean",
+          "Median",
+          "Sample SD",
+          "Variance",
+          "Q1",
+          "Q3",
+          "Min",
+          "Max"
+        ],
+        "rows": [
+          [
+            "All observations",
+            4,
+            2.4999999999999997e-120,
+            2.5e-120,
+            1.2909944487358057e-120,
+            1.6666666666666667e-240,
+            1.75e-120,
+            3.25e-120,
+            1e-120,
+            4e-120
+          ]
+        ],
+        "total": 1,
+        "offset": 0
+      }
+    ],
+    "graphics": [],
+    "assumptions": [
+      {
+        "id": "design",
+        "kind": "design",
+        "title": "Design still needs confirmation",
+        "detail": "Confirm the study design before inferential analysis."
+      },
+      {
+        "id": "model",
+        "kind": "design",
+        "title": "Method assumptions",
+        "detail": "A meaningful measurement scale; independent, defensibly modeled units for a t interval of a population mean."
+      }
+    ],
+    "warnings": [
+      "A probability sample was not confirmed. Generalization beyond observed units needs external design justification; a small p-value cannot repair selection bias.",
+      "No randomized allocation was confirmed. Associations and group differences cannot establish causal effects.",
+      "Inferential calculations support magnitudes from 1e-100 to 1e100 (and zero). Rescale measurements with meaningful units."
+    ],
+    "limitations": [
+      "A sample summary does not establish representativeness. Mean intervals are individual, model-based intervals, not a range containing 95% of observations.",
+      "These results support learning and method review, not validated or submission-ready research conclusions.",
+      "P-values do not give the probability that a hypothesis is true. Nonsignificance does not prove absence of an effect.",
+      "Intervals quantify model-based estimation uncertainty, not the probability that this fixed parameter lies in these particular bounds.",
+      "Repeated analysis and multiple comparisons require a planned multiplicity strategy; no automatic adjustment across analyses is applied."
+    ],
+    "inference": "Withheld pending study-design confirmation",
+    "unavailable": "Inferential calculations support magnitudes from 1e-100 to 1e100 (and zero). Rescale measurements with meaningful units.",
+    "reproducibility": {
+      "seed": 20261209,
+      "permutations": 0,
+      "procedure": "Deterministic full-data computation; no random sampling for statistics"
+    }
+  },
+  "expected": "Mean 2.5e-120 remains available; unsupported optional interval is explicitly unavailable."
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "tool": "Native Safari via CUA accessibility tree and native screenshot inspection; not Playwright WebKit",
+  "url": "http://127.0.0.1:3002/research-readiness",
+  "observed": [
+    "Isolated synthetic project opened",
+    "Context/chart/analysis/evaluation show current demo revisions",
+    "36 source /35 included and seven unresolved findings",
+    "Report v1.0 preview generated with demonstration disclosure",
+    "Native Zoom In plus two keyboard increments produced readable larger text; exact percentage not independently measured",
+    "Actual Size restored and only test tab closed"
+  ],
+  "notPerformed": [
+    "VoiceOver spoken output",
+    "Native file upload/download",
+    "Physical iOS/Android/tablet/low-memory device",
+    "Complete six-module Safari regression"
+  ],
+  "limits": "Partial native desktop smoke and magnification observation, not Safari/accessibility certification. Initial offscreen AX clicks did not activate the target; finding the visible button and clicking generated the preview.",
+  "version": "26.5"
+}

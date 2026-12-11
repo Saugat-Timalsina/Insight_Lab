@@ -1,0 +1,1062 @@
+{
+  "provenance": {
+    "generator": "scripts/statistics-reference.py",
+    "reference": "SciPy 1.13.1",
+    "numpy": "2.0.2",
+    "date": "2026-12-09",
+    "notes": "Independent scientific implementation, two-sided tests; chi-square without Yates; absolute-rho labeled permutation enumeration; no original external dataset copied."
+  },
+  "probabilities": [
+    {
+      "kind": "normalCritical",
+      "args": [0.9],
+      "expected": 1.644853626951472
+    },
+    {
+      "kind": "normalCritical",
+      "args": [0.95],
+      "expected": 1.959963984540054
+    },
+    {
+      "kind": "normalCritical",
+      "args": [0.99],
+      "expected": 2.5758293035489004
+    },
+    {
+      "kind": "logGamma",
+      "args": [0.1],
+      "expected": 2.252712651734206
+    },
+    {
+      "kind": "logGamma",
+      "args": [0.5],
+      "expected": 0.5723649429247
+    },
+    {
+      "kind": "logGamma",
+      "args": [1],
+      "expected": 0.0
+    },
+    {
+      "kind": "logGamma",
+      "args": [1.5],
+      "expected": -0.12078223763524526
+    },
+    {
+      "kind": "logGamma",
+      "args": [10],
+      "expected": 12.801827480081469
+    },
+    {
+      "kind": "logGamma",
+      "args": [100],
+      "expected": 359.1342053695754
+    },
+    {
+      "kind": "logGamma",
+      "args": [10000],
+      "expected": 82099.71749644238
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-3, 1],
+      "expected": 0.8975836176504333
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-1, 1],
+      "expected": 0.7500000000000002
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0, 1],
+      "expected": 0.5
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [1e-8, 1],
+      "expected": 0.4999999968169011
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.0001, 1],
+      "expected": 0.4999681690114877
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.5, 1],
+      "expected": 0.3524163823495668
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [2, 1],
+      "expected": 0.1475836176504332
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [10, 1],
+      "expected": 0.03172551743055356
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [50, 1],
+      "expected": 0.006365349100972797
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.9, 1],
+      "expected": 6.313751514800932
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.95, 1],
+      "expected": 12.706204736432095
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.99, 1],
+      "expected": 63.65674116287399
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-3, 2],
+      "expected": 0.9522670168666455
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-1, 2],
+      "expected": 0.7886751345948129
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0, 2],
+      "expected": 0.5
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [1e-8, 2],
+      "expected": 0.49999999646446613
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.0001, 2],
+      "expected": 0.4999646446610291
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.5, 2],
+      "expected": 0.33333333333333337
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [2, 2],
+      "expected": 0.09175170953613696
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [10, 2],
+      "expected": 0.004926228511662846
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [50, 2],
+      "expected": 0.00019988007994404028
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.9, 2],
+      "expected": 2.919985580355516
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.95, 2],
+      "expected": 4.302652729696142
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.99, 2],
+      "expected": 9.92484320091807
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-3, 3],
+      "expected": 0.9711655571887813
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-1, 3],
+      "expected": 0.8044988905221148
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0, 3],
+      "expected": 0.5
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [1e-8, 3],
+      "expected": 0.499999996324474
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.0001, 3],
+      "expected": 0.4999632447403869
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.5, 3],
+      "expected": 0.3257239824240755
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [2, 3],
+      "expected": 0.06966298427942155
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [10, 3],
+      "expected": 0.0010641995292070756
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [50, 3],
+      "expected": 8.808576020635991e-6
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.9, 3],
+      "expected": 2.353363434801826
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.95, 3],
+      "expected": 3.182446305284263
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.99, 3],
+      "expected": 5.840909309733352
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-3, 7.3],
+      "expected": 0.9905097244884332
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-1, 7.3],
+      "expected": 0.8253507717734428
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0, 7.3],
+      "expected": 0.5
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [1e-8, 7.3],
+      "expected": 0.4999999961444842
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.0001, 7.3],
+      "expected": 0.49996144484181815
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.5, 7.3],
+      "expected": 0.3158967634022208
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [2, 7.3],
+      "expected": 0.04197051966705152
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [10, 7.3],
+      "expected": 8.050127600740505e-6
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [50, 7.3],
+      "expected": 7.923980043522108e-11
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.9, 7.3],
+      "expected": 1.8829300179371544
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.95, 7.3],
+      "expected": 2.345066736547702
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.99, 7.3],
+      "expected": 3.451031655622189
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-3, 20],
+      "expected": 0.9964620506043944
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-1, 20],
+      "expected": 0.8353717114141455
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0, 20],
+      "expected": 0.5
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [1e-8, 20],
+      "expected": 0.49999999606011414
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.0001, 20],
+      "expected": 0.4999606011414978
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.5, 20],
+      "expected": 0.3112659211405118
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [2, 20],
+      "expected": 0.029632767723285252
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [10, 20],
+      "expected": 1.5818908793571965e-9
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [50, 20],
+      "expected": 8.766690224621164e-23
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.9, 20],
+      "expected": 1.7247182429207857
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.95, 20],
+      "expected": 2.085963447265837
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.99, 20],
+      "expected": 2.845339709776814
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-3, 100],
+      "expected": 0.9982960423283352
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-1, 100],
+      "expected": 0.8401379221079381
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0, 100],
+      "expected": 0.5
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [1e-8, 100],
+      "expected": 0.49999999602053813
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.0001, 100],
+      "expected": 0.4999602053813734
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.5, 100],
+      "expected": 0.30908678291544334
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [2, 100],
+      "expected": 0.024106089365566817
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [10, 100],
+      "expected": 4.950844492297082e-17
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [50, 100],
+      "expected": 7.23608183988067e-73
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.9, 100],
+      "expected": 1.66023432606575
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.95, 100],
+      "expected": 1.9839715184496334
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.99, 100],
+      "expected": 2.6258905214380177
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-3, 1000],
+      "expected": 0.9986166454778809
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-1, 1000],
+      "expected": 0.8412237909576638
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0, 1000],
+      "expected": 0.5
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [1e-8, 1000],
+      "expected": 0.4999999960115744
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.0001, 1000],
+      "expected": 0.4999601157443352
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.5, 1000],
+      "expected": 0.3085925404169375
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [2, 1000],
+      "expected": 0.022885173246625833
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [10, 1000],
+      "expected": 8.335351479300032e-23
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [50, 1000],
+      "expected": 1.3793362061625976e-274
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.9, 1000],
+      "expected": 1.6463788172854639
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.95, 1000],
+      "expected": 1.9623390808264074
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.99, 1000],
+      "expected": 2.580754698065942
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-3, 19998],
+      "expected": 0.9986484393146199
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [-1, 19998],
+      "expected": 0.8413386962710742
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0, 19998],
+      "expected": 0.5
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [1e-8, 19998],
+      "expected": 0.49999999601062706
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.0001, 19998],
+      "expected": 0.49996010627075094
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [0.5, 19998],
+      "expected": 0.3085402894901521
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [2, 19998],
+      "expected": 0.022756881654236595
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [10, 19998],
+      "expected": 8.652400827098881e-24
+    },
+    {
+      "kind": "studentSurvival",
+      "args": [50, 19998],
+      "expected": 0.0
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.9, 19998],
+      "expected": 1.6449298265797994
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.95, 19998],
+      "expected": 1.9600826170220886
+    },
+    {
+      "kind": "studentCritical",
+      "args": [0.99, 19998],
+      "expected": 2.5760751776068695
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0, 1, 1],
+      "expected": 1.0
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0.01, 1, 1],
+      "expected": 0.9365489651388929
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0.5, 1, 1],
+      "expected": 0.6081734479693929
+    },
+    {
+      "kind": "fSurvival",
+      "args": [1, 1, 1],
+      "expected": 0.5000000000000001
+    },
+    {
+      "kind": "fSurvival",
+      "args": [5, 1, 1],
+      "expected": 0.2677204728012301
+    },
+    {
+      "kind": "fSurvival",
+      "args": [100, 1, 1],
+      "expected": 0.06345103486110715
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0, 2, 7],
+      "expected": 1.0
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0.01, 2, 7],
+      "expected": 0.9900639505363298
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0.5, 2, 7],
+      "expected": 0.6266545330387996
+    },
+    {
+      "kind": "fSurvival",
+      "args": [1, 2, 7],
+      "expected": 0.4149486509808662
+    },
+    {
+      "kind": "fSurvival",
+      "args": [5, 2, 7],
+      "expected": 0.04479937088061744
+    },
+    {
+      "kind": "fSurvival",
+      "args": [100, 2, 7],
+      "expected": 7.11126611515155e-6
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0, 7, 19992],
+      "expected": 1.0
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0.01, 7, 19992],
+      "expected": 0.9999993286240783
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0.5, 7, 19992],
+      "expected": 0.8352115776772333
+    },
+    {
+      "kind": "fSurvival",
+      "args": [1, 7, 19992],
+      "expected": 0.4289163072229718
+    },
+    {
+      "kind": "fSurvival",
+      "args": [5, 7, 19992],
+      "expected": 1.1312094193027635e-5
+    },
+    {
+      "kind": "fSurvival",
+      "args": [100, 7, 19992],
+      "expected": 2.523719600706136e-144
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0, 1, 19998],
+      "expected": 1.0
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0.01, 1, 19998],
+      "expected": 0.9203453278555469
+    },
+    {
+      "kind": "fSurvival",
+      "args": [0.5, 1, 19998],
+      "expected": 0.4795083615225364
+    },
+    {
+      "kind": "fSurvival",
+      "args": [1, 1, 19998],
+      "expected": 0.31732260745600427
+    },
+    {
+      "kind": "fSurvival",
+      "args": [5, 1, 19998],
+      "expected": 0.02535830416871928
+    },
+    {
+      "kind": "fSurvival",
+      "args": [100, 1, 19998],
+      "expected": 1.7304801654077157e-23
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0, 1],
+      "expected": 1.0
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0.1, 1],
+      "expected": 0.7518296340458492
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [1, 1],
+      "expected": 0.31731050786291115
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [5, 1],
+      "expected": 0.025347318677468252
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [50, 1],
+      "expected": 1.537459794428033e-12
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [300, 1],
+      "expected": 3.2943623833139784e-67
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0, 2],
+      "expected": 1.0
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0.1, 2],
+      "expected": 0.951229424500714
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [1, 2],
+      "expected": 0.6065306597126334
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [5, 2],
+      "expected": 0.0820849986238988
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [50, 2],
+      "expected": 1.3887943864964e-11
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [300, 2],
+      "expected": 7.175095973164448e-66
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0, 5],
+      "expected": 1.0
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0.1, 5],
+      "expected": 0.9998376833880774
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [1, 5],
+      "expected": 0.9625657732472964
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [5, 5],
+      "expected": 0.41588018699550783
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [50, 5],
+      "expected": 1.3857973367009573e-9
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [300, 5],
+      "expected": 1.0015302305957817e-62
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0, 12],
+      "expected": 1.0
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0.1, 12],
+      "expected": 0.9999999999792086
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [1, 12],
+      "expected": 0.9999858350626777
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [5, 12],
+      "expected": 0.9579789618046939
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [50, 12],
+      "expected": 1.3971121075428589e-6
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [300, 12],
+      "expected": 4.6959578959561177e-57
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0, 81],
+      "expected": 1.0
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [0.1, 81],
+      "expected": 1.0
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [1, 81],
+      "expected": 1.0
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [5, 81],
+      "expected": 1.0
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [50, 81],
+      "expected": 0.9973450472860701
+    },
+    {
+      "kind": "chiSurvival",
+      "args": [300, 81],
+      "expected": 6.816066593642418e-27
+    }
+  ],
+  "methods": [
+    {
+      "kind": "welch",
+      "a": [1.0, 2.0, 3.0, 4.0, 5.0],
+      "b": [2.0, 4.0, 6.0, 8.0, 10.0],
+      "expected": {
+        "difference": -3.0,
+        "t": -1.8973665961010275,
+        "df": 5.882352941176471,
+        "p": 0.10753119493062718,
+        "lower": -6.887741643736974,
+        "upper": 0.8877416437369741
+      }
+    },
+    {
+      "kind": "welch",
+      "a": [1.0, 2.0, 8.0],
+      "b": [2.0, 3.0, 5.0, 9.0, 12.0, 15.0],
+      "expected": {
+        "difference": -4.0,
+        "t": -1.3124359177794211,
+        "df": 5.572568993726538,
+        "p": 0.2408319284445487,
+        "lower": -11.598497833695959,
+        "upper": 3.5984978336959585
+      }
+    },
+    {
+      "kind": "welch",
+      "a": [10.0, 10.0, 10.0],
+      "b": [9.0, 10.0, 12.0, 15.0],
+      "expected": {
+        "difference": -1.5,
+        "t": -1.1338934190276817,
+        "df": 3.0,
+        "p": 0.33925405085645427,
+        "lower": -5.70998074229925,
+        "upper": 2.7099807422992503
+      }
+    },
+    {
+      "kind": "regression",
+      "x": [1, 2, 4, 6, 9],
+      "y": [2, 2, 5, 4, 8],
+      "expected": {
+        "slope": 0.7184466019417477,
+        "intercept": 1.0388349514563102,
+        "slopeSE": 0.1690919155678075,
+        "interceptSE": 0.8883362511609999,
+        "p": 0.02388824324502395,
+        "r2": 0.857500782962731
+      }
+    },
+    {
+      "kind": "pearson",
+      "x": [1, 2, 4, 6, 9],
+      "y": [2, 2, 5, 4, 8],
+      "expected": {
+        "r": 0.9260133816326472,
+        "p": 0.023888243245024,
+        "lower": 0.2390420160213495,
+        "upper": 0.9952059689079336
+      }
+    },
+    {
+      "kind": "paired",
+      "a": [1, 2, 4, 6, 9],
+      "b": [2, 2, 5, 4, 8],
+      "expected": {
+        "t": 0.34299717028501764,
+        "df": 4.0,
+        "p": 0.7488684500235265,
+        "difference": 0.2,
+        "lower": -1.4189317847087066,
+        "upper": 1.8189317847087065
+      }
+    },
+    {
+      "kind": "regression",
+      "x": [
+        1000000000001.0, 1000000000002.0, 1000000000004.0, 1000000000006.0,
+        1000000000009.0
+      ],
+      "y": [2, 2, 5, 4, 8],
+      "expected": {
+        "slope": 0.7184466018897783,
+        "intercept": -718446601888.7395,
+        "slopeSE": 0.1690919155984936,
+        "interceptSE": 169091915599.2376,
+        "p": 0.02388824326112141,
+        "r2": 0.857500782900703
+      }
+    },
+    {
+      "kind": "pearson",
+      "x": [
+        1000000000001.0, 1000000000002.0, 1000000000004.0, 1000000000006.0,
+        1000000000009.0
+      ],
+      "y": [2, 2, 5, 4, 8],
+      "expected": {
+        "r": 0.9260133815991555,
+        "p": 0.023888243261121298,
+        "lower": 0.23904201579974813,
+        "upper": 0.9952059689056855
+      }
+    },
+    {
+      "kind": "regression",
+      "x": [-3, -1, 2, 4, 5],
+      "y": [4, 2, 5, 10, 8],
+      "expected": {
+        "slope": 0.7831858407079647,
+        "intercept": 4.70353982300885,
+        "slopeSE": 0.31052364707119895,
+        "interceptSE": 1.0298904258679094,
+        "p": 0.0860146001713832,
+        "r2": 0.6795288912024989
+      }
+    },
+    {
+      "kind": "pearson",
+      "x": [-3, -1, 2, 4, 5],
+      "y": [4, 2, 5, 10, 8],
+      "expected": {
+        "r": 0.8243354239643585,
+        "p": 0.08601460017138329,
+        "lower": -0.21242203891116662,
+        "upper": 0.988026505901522
+      }
+    },
+    {
+      "kind": "paired",
+      "a": [-3, -1, 2, 4, 5],
+      "b": [4, 2, 5, 10, 8],
+      "expected": {
+        "t": -5.047146145152359,
+        "df": 4.0,
+        "p": 0.0072455914992532065,
+        "difference": -4.4,
+        "lower": -6.820448727169072,
+        "upper": -1.9795512728309288
+      }
+    },
+    {
+      "kind": "anova",
+      "groups": [
+        [1, 2, 3],
+        [2, 4, 6],
+        [5, 6, 7]
+      ],
+      "expected": {
+        "f": 6.0,
+        "p": 0.03703703703703703
+      }
+    },
+    {
+      "kind": "anova",
+      "groups": [
+        [1, 2],
+        [1, 2, 3, 4],
+        [2, 3, 4, 5, 9]
+      ],
+      "expected": {
+        "f": 2.0151951794603087,
+        "p": 0.19554245807665172
+      }
+    },
+    {
+      "kind": "chiSquare",
+      "observed": [
+        [20, 10],
+        [10, 20]
+      ],
+      "expected": {
+        "stat": 6.666666666666667,
+        "df": 1,
+        "p": 0.009823274507519249,
+        "expected": [
+          [15.0, 15.0],
+          [15.0, 15.0]
+        ]
+      }
+    },
+    {
+      "kind": "chiSquare",
+      "observed": [
+        [10, 10],
+        [10, 10]
+      ],
+      "expected": {
+        "stat": 0.0,
+        "df": 1,
+        "p": 1.0,
+        "expected": [
+          [10.0, 10.0],
+          [10.0, 10.0]
+        ]
+      }
+    },
+    {
+      "kind": "chiSquare",
+      "observed": [
+        [15, 20, 25],
+        [25, 20, 15]
+      ],
+      "expected": {
+        "stat": 5.0,
+        "df": 2,
+        "p": 0.0820849986238988,
+        "expected": [
+          [20.0, 20.0, 20.0],
+          [20.0, 20.0, 20.0]
+        ]
+      }
+    },
+    {
+      "kind": "spearman",
+      "x": [1, 2, 3, 4],
+      "y": [1, 3, 2, 4],
+      "expected": {
+        "rho": 0.7999999999999999,
+        "p": 0.3333333333333333
+      }
+    },
+    {
+      "kind": "spearman",
+      "x": [1, 1, 2, 3, 3],
+      "y": [4, 2, 3, 1, 1],
+      "expected": {
+        "rho": -0.8111071056538127,
+        "p": 0.13333333333333333
+      }
+    },
+    {
+      "kind": "spearman",
+      "x": [1, 2, 3],
+      "y": [3, 2, 1],
+      "expected": {
+        "rho": -1.0,
+        "p": 0.3333333333333333
+      }
+    }
+  ],
+  "permutationReference": {
+    "x": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0],
+    "y": [1.0, 8.0, 3.0, 6.0, 5.0, 4.0, 7.0, 2.0, 9.0],
+    "p": 0.3853229717813051,
+    "rho": 0.33333333333333337,
+    "enumerations": 362880
+  }
+}

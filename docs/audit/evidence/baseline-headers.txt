@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+x-nextjs-cache: HIT
+x-nextjs-prerender: 1
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+Cache-Control: s-maxage=31536000
+ETag: "wop3jx8qj01rnk"
+Content-Type: text/html; charset=utf-8
+Content-Length: 82589
+Date: Thu, 10 Dec 2026 19:13:24 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5

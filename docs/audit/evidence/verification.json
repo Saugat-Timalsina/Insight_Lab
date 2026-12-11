@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "baseline": "70017d94c78c2e89d01ee7308f598489011f995c",
+  "node": "v24.22.0",
+  "npm": "11.19.1",
+  "unit": {
+    "files": 14,
+    "passed": 718,
+    "durationSeconds": 1.2
+  },
+  "browserRuns": [
+    {
+      "file": "final-browser-suite.json",
+      "stats": {
+        "startTime": "2026-12-10T19:40:22.755Z",
+        "duration": 446589.309,
+        "expected": 252,
+        "skipped": 3,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "retries": 0
+    },
+    {
+      "file": "fixture-browser-suite.json",
+      "stats": {
+        "startTime": "2026-12-10T19:49:16.795Z",
+        "duration": 20450.68,
+        "expected": 21,
+        "skipped": 3,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "retries": 0
+    },
+    {
+      "file": "focused-final-browser.json",
+      "stats": {
+        "startTime": "2026-12-10T19:37:54.969Z",
+        "duration": 31168.619000000002,
+        "expected": 21,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "retries": 0
+    },
+    {
+      "file": "final-route-semantic.json",
+      "stats": {
+        "startTime": "2026-12-11T00:30:44.037Z",
+        "duration": 8114.4,
+        "expected": 3,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "retries": 0
+    }
+  ],
+  "cleanInstall": {
+    "command": "npm ci",
+    "packagesAdded": 432,
+    "packagesAudited": 439,
+    "vulnerabilities": 0,
+    "warnings": [
+      "ESLint9 unsupported development tooling",
+      "Optional fsevents install script remained unapproved"
+    ]
+  },
+  "commandsSucceeded": [
+    "npm ci",
+    "npm run typecheck",
+    "npm run lint",
+    "npm run format:check",
+    "npm run build",
+    "npm run build:checks",
+    "npm run build (restore normal)",
+    "INSIGHTLAB_AUDIT_EVIDENCE=1 npm run test:unit",
+    "node scripts/audit-coverage.mjs",
+    "npm run test:e2e -- --reporter=list,json",
+    "npm run test:e2e:checks -- tests/e2e/foundation.spec.ts --reporter=list,json",
+    "npm audit --json",
+    "npm ls --all --json",
+    "node scripts/audit-performance.mjs",
+    "node scripts/audit-stress.mjs",
+    "node scripts/audit-route-review.mjs"
+  ],
+  "limits": "Final documentation/static validation and local commit are recorded in the delivery report; no remote/deployment/license decision.",
+  "referenceRegeneration": {
+    "command": "python3 scripts/audit-statistical-reference.py",
+    "sameParsedFixture": true
+  },
+  "finalStaticChecks": {
+    "typecheck": "pass",
+    "lint": "pass",
+    "format": "pass",
+    "gitDiffCheck": "pass",
+    "requiredReports": 10,
+    "ruleRows": 30,
+    "criterionRows": 24,
+    "baselineHashes": "unchanged",
+    "auditRelativeLinks": "pass",
+    "manifestAndLock": "unchanged"
+  },
+  "browserVersions": {
+    "chromium": "159.0.8154.6",
+    "firefox": "159.0",
+    "webkit": "27.2"
+  }
+}

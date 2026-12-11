@@ -1,0 +1,2290 @@
+{
+  "date": "2026-12-10",
+  "hardware": {
+    "cpu": "Apple M5",
+    "memoryGiB": 24,
+    "platform": "darwin",
+    "release": "25.5.0",
+    "arch": "arm64"
+  },
+  "node": "v24.22.0",
+  "browser": "159.0.8154.6",
+  "fixture": {
+    "rows": 20000,
+    "columns": 100,
+    "bytes": 5242880,
+    "seed": "deterministic audit date/category fixture"
+  },
+  "runs": [
+    {
+      "cpuRate": 1,
+      "measurements": [
+        {
+          "label": "source-import-through-preview",
+          "samples": [1044.6009589999999, 1033.291875, 1051.0260409999996],
+          "medianMs": 1044.6009589999999
+        },
+        {
+          "label": "chart-scatter",
+          "samples": [87.84645799999998, 83.36020800000006, 83.3833340000001],
+          "medianMs": 83.3833340000001
+        },
+        {
+          "label": "chart-histogram",
+          "samples": [73.46875, 82.96720899999946, 82.91370800000004],
+          "medianMs": 82.91370800000004
+        },
+        {
+          "label": "chart-bar",
+          "samples": [96.03512500000033, 116.21570799999972, 83.99954199999956],
+          "medianMs": 96.03512500000033
+        },
+        {
+          "label": "chart-box",
+          "samples": [78.65183400000024, 83.58033299999988, 83.29508400000032],
+          "medianMs": 83.29508400000032
+        },
+        {
+          "label": "chart-line",
+          "samples": [105.79583300000013, 83.33887499999946, 82.42420799999945],
+          "medianMs": 83.33887499999946
+        },
+        {
+          "label": "chart-heatmap",
+          "samples": [829.0612500000007, 100.57954100000097, 100.13583300000028],
+          "medianMs": 100.57954100000097
+        },
+        {
+          "label": "statistics-descriptive",
+          "samples": [131.8709170000002, 116.49495800000113, 116.73575000000164],
+          "medianMs": 116.73575000000164
+        },
+        {
+          "label": "statistics-pearson",
+          "samples": [130.4477079999997, 133.4706670000014, 133.21554200000173],
+          "medianMs": 133.21554200000173
+        },
+        {
+          "label": "statistics-spearman",
+          "samples": [131.0660829999997, 132.8974589999998, 132.35525000000052],
+          "medianMs": 132.35525000000052
+        },
+        {
+          "label": "statistics-regression",
+          "samples": [130.60091699999975, 133.35270800000035, 133.18795899999895],
+          "medianMs": 133.18795899999895
+        },
+        {
+          "label": "statistics-welch",
+          "samples": [113.50995899999907, 132.59704199999942, 117.4455420000013],
+          "medianMs": 117.4455420000013
+        },
+        {
+          "label": "statistics-paired",
+          "samples": [130.56166699999994, 117.13016700000117, 133.3311250000006],
+          "medianMs": 130.56166699999994
+        },
+        {
+          "label": "statistics-anova",
+          "samples": [129.22554200000013, 117.25616699999955, 116.63541599999917],
+          "medianMs": 117.25616699999955
+        },
+        {
+          "label": "statistics-chi-square",
+          "samples": [131.4917089999999, 116.55258299999878, 116.71899999999914],
+          "medianMs": 116.71899999999914
+        },
+        {
+          "label": "evidence-30-rules",
+          "samples": [80.35895800000071, 82.4711669999997, 84.17200000000048],
+          "medianMs": 82.4711669999997
+        },
+        {
+          "label": "readiness-24-criteria-and-report",
+          "samples": [148.1385420000006, 116.61066699999901, 115.94316699999945],
+          "medianMs": 116.61066699999901
+        },
+        {
+          "label": "simulation-Simpson’s paradox",
+          "samples": [226.80441699999938, 251.28983399999925, 250.1096669999988],
+          "medianMs": 250.1096669999988
+        },
+        {
+          "label": "simulation-Sampling bias",
+          "samples": [304.773459, 333.3279580000017, 333.3376250000001],
+          "medianMs": 333.3279580000017
+        },
+        {
+          "label": "simulation-Confounding variables",
+          "samples": [232.61175000000003, 232.11945800000103, 233.41041699999914],
+          "medianMs": 232.61175000000003
+        },
+        {
+          "label": "simulation-Correlation & causation",
+          "samples": [223.5413750000007, 232.56745800000135, 232.77008299999943],
+          "medianMs": 232.56745800000135
+        },
+        {
+          "label": "simulation-Outlier sensitivity",
+          "samples": [224.80525000000125, 232.75829200000226, 233.72412500000064],
+          "medianMs": 232.75829200000226
+        },
+        {
+          "label": "simulation-Misleading visualizations",
+          "samples": [211.52341700000034, 249.6880420000016, 249.52879200000098],
+          "medianMs": 249.52879200000098
+        },
+        {
+          "label": "simulation-Missing-data bias",
+          "samples": [207.87845800000287, 250.0584170000002, 231.96358300000065],
+          "medianMs": 231.96358300000065
+        },
+        {
+          "label": "simulation-P-hacking & multiple testing",
+          "samples": [241.43916700000045, 250.20358399999895, 249.95229200000176],
+          "medianMs": 249.95229200000176
+        },
+        {
+          "label": "six-module-navigation-cycle",
+          "samples": [
+            646.0609999999979, 650.4224580000009, 650.1297919999997, 666.4462500000009,
+            648.9117079999996, 634.2696660000001, 649.5831660000003, 650.346666999998,
+            650.0661660000005, 633.2712500000016
+          ],
+          "medianMs": 650.0661660000005
+        },
+        {
+          "label": "restart-canceled-full-limit-replacement",
+          "samples": [824.7163330000003],
+          "medianMs": 824.7163330000003
+        }
+      ],
+      "heap": [
+        {
+          "label": "empty",
+          "usedSize": 2665712,
+          "totalSize": 3145728,
+          "embedderHeapUsedSize": 986824,
+          "backingStorageSize": 554926,
+          "documents": 1,
+          "nodes": 264,
+          "jsEventListeners": 327
+        },
+        {
+          "label": "accepted-source",
+          "usedSize": 7201708,
+          "totalSize": 8028160,
+          "embedderHeapUsedSize": 10843744,
+          "backingStorageSize": 559266,
+          "documents": 1,
+          "nodes": 8985,
+          "jsEventListeners": 488
+        },
+        {
+          "label": "full-workflow",
+          "usedSize": 15450188,
+          "totalSize": 17203200,
+          "embedderHeapUsedSize": 5791160,
+          "backingStorageSize": 1542335,
+          "documents": 1,
+          "nodes": 10118,
+          "jsEventListeners": 1248
+        },
+        {
+          "label": "after-60-navigations",
+          "usedSize": 14248876,
+          "totalSize": 15368192,
+          "embedderHeapUsedSize": 5082120,
+          "backingStorageSize": 1547166,
+          "documents": 1,
+          "nodes": 10368,
+          "jsEventListeners": 1263
+        },
+        {
+          "label": "after-replacement",
+          "usedSize": 16007840,
+          "totalSize": 16941056,
+          "embedderHeapUsedSize": 13117728,
+          "backingStorageSize": 1545209,
+          "documents": 1,
+          "nodes": 18846,
+          "jsEventListeners": 1375
+        },
+        {
+          "label": "after-clear",
+          "usedSize": 13997480,
+          "totalSize": 15630336,
+          "embedderHeapUsedSize": 5920464,
+          "backingStorageSize": 1543953,
+          "documents": 1,
+          "nodes": 10135,
+          "jsEventListeners": 1240
+        }
+      ],
+      "screens": [
+        "docs/audit/evidence/screenshots/doctor-1440.png",
+        "docs/audit/evidence/screenshots/doctor-390.png",
+        "docs/audit/evidence/screenshots/chart-scatter-1440.png",
+        "docs/audit/evidence/screenshots/chart-scatter-390.png",
+        "docs/audit/evidence/screenshots/chart-line-1440.png",
+        "docs/audit/evidence/screenshots/chart-line-390.png",
+        "docs/audit/evidence/screenshots/chart-heatmap-1440.png",
+        "docs/audit/evidence/screenshots/chart-heatmap-390.png",
+        "docs/audit/evidence/screenshots/statistics-1440.png",
+        "docs/audit/evidence/screenshots/statistics-390.png",
+        "docs/audit/evidence/screenshots/evidence-1440.png",
+        "docs/audit/evidence/screenshots/evidence-390.png",
+        "docs/audit/evidence/screenshots/readiness-1440.png",
+        "docs/audit/evidence/screenshots/readiness-390.png",
+        "docs/audit/evidence/screenshots/bias-1440.png",
+        "docs/audit/evidence/screenshots/bias-390.png"
+      ],
+      "chartExports": [
+        {
+          "name": "Download SVG image",
+          "wallMs": 38.73912500000006,
+          "bytes": 53997
+        },
+        {
+          "name": "Download PNG image",
+          "wallMs": 66.54441700000098,
+          "bytes": 162387
+        },
+        {
+          "name": "Download visualization CSV",
+          "wallMs": 46.90483300000051,
+          "bytes": 7720
+        },
+        {
+          "name": "Download methodology JSON",
+          "wallMs": 49.08124999999927,
+          "bytes": 3546
+        }
+      ],
+      "evidenceExport": {
+        "name": "Download evidence JSON",
+        "wallMs": 40.23529100000087,
+        "bytes": 464229
+      },
+      "reportExports": [
+        {
+          "name": "Download JSON report",
+          "wallMs": 28.92512500000157,
+          "bytes": 185833
+        },
+        {
+          "name": "Download TEXT report",
+          "wallMs": 34.050624999999854,
+          "bytes": 175883
+        },
+        {
+          "name": "Download CSV report",
+          "wallMs": 34.35762500000055,
+          "bytes": 239425
+        },
+        {
+          "name": "Download manifest JSON",
+          "wallMs": 31.002583000001323,
+          "bytes": 39880
+        }
+      ],
+      "cancelMs": 322.45750000000044,
+      "worker": {
+        "created": 72,
+        "terminated": 72,
+        "records": [
+          {
+            "request": "load",
+            "response": "ready",
+            "ms": 470.80000000447035,
+            "timings": {
+              "parseMs": 38.100000001490116,
+              "profileMs": 422.8999999985099
+            },
+            "rows": 20000,
+            "columns": 100
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.20000000298023224
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 0.7000000029802322
+          },
+          {
+            "request": "load",
+            "response": "ready",
+            "ms": 466.09999999403954,
+            "timings": {
+              "parseMs": 38.80000000447035,
+              "profileMs": 412.5
+            },
+            "rows": 20000,
+            "columns": 100
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.10000000149011612
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 0.7000000029802322
+          },
+          {
+            "request": "load",
+            "response": "ready",
+            "ms": 462.5,
+            "timings": {
+              "parseMs": 37.70000000298023,
+              "profileMs": 405.1000000014901
+            },
+            "rows": 20000,
+            "columns": 100
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 0.5
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 33.5,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 11.100000001490116,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.399999998509884,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 13.299999997019768,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 15.199999995529652,
+            "chartKind": "histogram"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 15,
+            "chartKind": "histogram"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.700000002980232,
+            "chartKind": "histogram"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 15.400000005960464,
+            "chartKind": "bar"
+          },
+          {
+            "request": "categories",
+            "response": "categories",
+            "ms": 0.10000000149011612
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.5,
+            "chartKind": "bar"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.899999998509884,
+            "chartKind": "bar"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 15,
+            "chartKind": "box"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.899999998509884,
+            "chartKind": "box"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.700000002980232,
+            "chartKind": "box"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 28.399999998509884,
+            "chartKind": "line"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 15.100000001490116,
+            "chartKind": "line"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 15.399999998509884,
+            "chartKind": "line"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 403,
+            "chartKind": "heatmap"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 10.899999998509884,
+            "chartKind": "heatmap"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.100000001490116,
+            "chartKind": "heatmap"
+          },
+          {
+            "request": "chart-export",
+            "response": "chart-export",
+            "ms": 16.299999997019768
+          },
+          {
+            "request": "chart-export",
+            "response": "chart-export",
+            "ms": 16.599999994039536
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.69999999552965
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 29.399999998509884,
+            "method": "descriptive"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.200000002980232
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 28.899999998509884,
+            "method": "descriptive"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.200000002980232
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 28.30000000447035,
+            "method": "descriptive"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.299999997019768
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 31.899999998509884,
+            "method": "pearson"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.399999998509884
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 31.100000001490116,
+            "method": "pearson"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.30000000447035
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 31.299999997019768,
+            "method": "pearson"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.399999998509884
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 46,
+            "method": "spearman"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 44.30000000447035,
+            "method": "spearman"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.19999999552965
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 44.899999998509884,
+            "method": "spearman"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.30000000447035
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 47.400000005960464,
+            "method": "regression"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.700000002980232
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 42.600000001490116,
+            "method": "regression"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.69999999552965
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 44,
+            "method": "regression"
+          },
+          {
+            "request": "categories",
+            "response": "categories",
+            "ms": 0.09999999403953552
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 17.100000001490116
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 12.799999997019768,
+            "method": "welch"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 17.700000002980232
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 14.299999997019768,
+            "method": "welch"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 17.900000005960464
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 15.600000001490116,
+            "method": "welch"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.100000001490116
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 39.5,
+            "method": "paired"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.100000001490116
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 37.29999999701977,
+            "method": "paired"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.80000000447035
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 36.19999999552965,
+            "method": "paired"
+          },
+          {
+            "request": "categories",
+            "response": "categories",
+            "ms": 0
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.100000001490116
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 32.599999994039536,
+            "method": "anova"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.30000000447035
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 31.099999994039536,
+            "method": "anova"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.30000000447035
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 28.799999997019768,
+            "method": "anova"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.900000005960464
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 16.600000001490116,
+            "method": "chi-square"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 22
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 19.30000000447035,
+            "method": "chi-square"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 21.799999997019768
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 19.200000002980232,
+            "method": "chi-square"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.700000002980232
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 31.69999999552965,
+            "method": "pearson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 8.700000002980232,
+            "experiment": "simpson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 8,
+            "experiment": "simpson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 9.800000004470348,
+            "experiment": "simpson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 10,
+            "experiment": "simpson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 64.79999999701977,
+            "experiment": "sampling"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 61.5,
+            "experiment": "sampling"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 65.60000000149012,
+            "experiment": "sampling"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 65.10000000149012,
+            "experiment": "sampling"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 10.899999998509884,
+            "experiment": "confounding"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 10,
+            "experiment": "confounding"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 10.399999998509884,
+            "experiment": "confounding"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 11.199999995529652,
+            "experiment": "confounding"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 8.899999998509884,
+            "experiment": "causation"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 8.799999997019768,
+            "experiment": "causation"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 8.899999998509884,
+            "experiment": "causation"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 7.899999998509884,
+            "experiment": "causation"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 9.800000004470348,
+            "experiment": "outlier"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 9.799999997019768,
+            "experiment": "outlier"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 10.5,
+            "experiment": "outlier"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 9.899999998509884,
+            "experiment": "outlier"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 8.900000005960464,
+            "experiment": "misleading"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 7.5,
+            "experiment": "misleading"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 7.800000004470348,
+            "experiment": "misleading"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 9.100000001490116,
+            "experiment": "misleading"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 13.199999995529652,
+            "experiment": "missing"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 13.5,
+            "experiment": "missing"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 14,
+            "experiment": "missing"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 6,
+            "experiment": "missing"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 8.200000002980232,
+            "experiment": "multiple"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 9.5,
+            "experiment": "multiple"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 9.299999997019768,
+            "experiment": "multiple"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 8.700000002980232,
+            "experiment": "multiple"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.19999999552965164
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 0.6999999955296516
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 18.299999997019768,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.29999999701976776
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 0.5
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.5,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 3.1999999955296516
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 4.0999999940395355
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.6000000014901161,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 3.100000001490116
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 4
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.6999999955296516,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 3.399999998509884
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 3.600000001490116
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.5,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 3.100000001490116
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 3.8000000044703484
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.5,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 3.4000000059604645
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 4.200000002980232
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.5,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.29999999701976776
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 1.0999999940395355
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.6999999955296516,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 3.4000000059604645
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 3.5
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.7000000029802322,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 3.3000000044703484
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 3.899999998509884
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 0.6000000014901161,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 2
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 3.3000000044703484
+          },
+          {
+            "request": "load",
+            "response": "ready",
+            "ms": 500.8999999985099,
+            "timings": {
+              "parseMs": 39.80000000447035,
+              "profileMs": 440.1000000014901
+            },
+            "rows": 20000,
+            "columns": 100
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.19999999552965164
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 0.6999999955296516
+          }
+        ]
+      }
+    },
+    {
+      "cpuRate": 4,
+      "measurements": [
+        {
+          "label": "source-import-through-preview",
+          "samples": [1575.947957999997, 1549.3876249999958, 1550.8207079999993],
+          "medianMs": 1550.8207079999993
+        },
+        {
+          "label": "chart-scatter",
+          "samples": [102.65708399999858, 99.67779099999461, 83.41354200000205],
+          "medianMs": 99.67779099999461
+        },
+        {
+          "label": "chart-histogram",
+          "samples": [95.7288750000007, 83.14695899999788, 83.64020799999707],
+          "medianMs": 83.64020799999707
+        },
+        {
+          "label": "chart-bar",
+          "samples": [158.31966699999612, 99.26324999999633, 99.82070799999929],
+          "medianMs": 99.82070799999929
+        },
+        {
+          "label": "chart-box",
+          "samples": [92.00416699999914, 100.16416699999536, 99.8941660000055],
+          "medianMs": 99.8941660000055
+        },
+        {
+          "label": "chart-line",
+          "samples": [144.21016699999745, 132.03925000000163, 116.18337500000052],
+          "medianMs": 132.03925000000163
+        },
+        {
+          "label": "chart-heatmap",
+          "samples": [824.4706660000011, 100.92079200000444, 100.1608750000014],
+          "medianMs": 100.92079200000444
+        },
+        {
+          "label": "statistics-descriptive",
+          "samples": [162.1387079999986, 149.99316700000054, 149.93299999999726],
+          "medianMs": 149.99316700000054
+        },
+        {
+          "label": "statistics-pearson",
+          "samples": [143.15966599999956, 165.70708300000115, 149.77812500000437],
+          "medianMs": 149.77812500000437
+        },
+        {
+          "label": "statistics-spearman",
+          "samples": [175.61162499999773, 166.89224999999715, 166.54187500000262],
+          "medianMs": 166.89224999999715
+        },
+        {
+          "label": "statistics-regression",
+          "samples": [159.8891250000015, 166.43179199999577, 166.71800000000076],
+          "medianMs": 166.43179199999577
+        },
+        {
+          "label": "statistics-welch",
+          "samples": [138.1450829999958, 150.0176250000004, 132.51774999999907],
+          "medianMs": 138.1450829999958
+        },
+        {
+          "label": "statistics-paired",
+          "samples": [161.76962499999354, 166.46679199999926, 166.484292000001],
+          "medianMs": 166.46679199999926
+        },
+        {
+          "label": "statistics-anova",
+          "samples": [158.783792000002, 166.82670900000085, 149.95395899999858],
+          "medianMs": 158.783792000002
+        },
+        {
+          "label": "statistics-chi-square",
+          "samples": [142.70695900000283, 166.03679199999897, 151.9789579999997],
+          "medianMs": 151.9789579999997
+        },
+        {
+          "label": "evidence-30-rules",
+          "samples": [124.96462500000052, 99.7891660000023, 100.0460000000021],
+          "medianMs": 100.0460000000021
+        },
+        {
+          "label": "readiness-24-criteria-and-report",
+          "samples": [245.3383329999997, 166.59779200000048, 167.16158300000097],
+          "medianMs": 167.16158300000097
+        },
+        {
+          "label": "simulation-Simpson’s paradox",
+          "samples": [236.2418749999997, 234.22379200000432, 232.6715419999964],
+          "medianMs": 234.22379200000432
+        },
+        {
+          "label": "simulation-Sampling bias",
+          "samples": [259.97387499999604, 249.82587500000227, 249.86125000000175],
+          "medianMs": 249.86125000000175
+        },
+        {
+          "label": "simulation-Confounding variables",
+          "samples": [225.84741699999722, 232.54845799999748, 233.33608300000196],
+          "medianMs": 232.54845799999748
+        },
+        {
+          "label": "simulation-Correlation & causation",
+          "samples": [227.99579200000153, 233.57208399999945, 233.16066699999647],
+          "medianMs": 233.16066699999647
+        },
+        {
+          "label": "simulation-Outlier sensitivity",
+          "samples": [230.28075000000536, 232.80849999999919, 232.78720800000156],
+          "medianMs": 232.78720800000156
+        },
+        {
+          "label": "simulation-Misleading visualizations",
+          "samples": [228.92949999999837, 216.51937499999622, 249.75283299999865],
+          "medianMs": 228.92949999999837
+        },
+        {
+          "label": "simulation-Missing-data bias",
+          "samples": [210.32712500000343, 233.06349999999657, 233.44054200000392],
+          "medianMs": 233.06349999999657
+        },
+        {
+          "label": "simulation-P-hacking & multiple testing",
+          "samples": [227.92587499999354, 250.2363750000004, 249.90279200000077],
+          "medianMs": 249.90279200000077
+        },
+        {
+          "label": "six-module-navigation-cycle",
+          "samples": [
+            756.4656249999971, 716.112540999995, 716.7482079999972, 733.4476250000007,
+            716.7145840000012, 716.775999999998, 718.2880000000005, 714.9194579999967,
+            717.0578329999989, 716.036374999996
+          ],
+          "medianMs": 716.775999999998
+        },
+        {
+          "label": "restart-canceled-full-limit-replacement",
+          "samples": [890.4319170000017],
+          "medianMs": 890.4319170000017
+        }
+      ],
+      "heap": [
+        {
+          "label": "empty",
+          "usedSize": 2684368,
+          "totalSize": 3145728,
+          "embedderHeapUsedSize": 987448,
+          "backingStorageSize": 554828,
+          "documents": 1,
+          "nodes": 264,
+          "jsEventListeners": 327
+        },
+        {
+          "label": "accepted-source",
+          "usedSize": 6716016,
+          "totalSize": 7421952,
+          "embedderHeapUsedSize": 10126352,
+          "backingStorageSize": 559114,
+          "documents": 1,
+          "nodes": 8985,
+          "jsEventListeners": 475
+        },
+        {
+          "label": "full-workflow",
+          "usedSize": 14558908,
+          "totalSize": 15810560,
+          "embedderHeapUsedSize": 5341384,
+          "backingStorageSize": 1542174,
+          "documents": 1,
+          "nodes": 10118,
+          "jsEventListeners": 1235
+        },
+        {
+          "label": "after-60-navigations",
+          "usedSize": 13346948,
+          "totalSize": 14761984,
+          "embedderHeapUsedSize": 5329664,
+          "backingStorageSize": 1546824,
+          "documents": 1,
+          "nodes": 10368,
+          "jsEventListeners": 1250
+        },
+        {
+          "label": "after-replacement",
+          "usedSize": 14964732,
+          "totalSize": 16334848,
+          "embedderHeapUsedSize": 12887752,
+          "backingStorageSize": 1544867,
+          "documents": 1,
+          "nodes": 18846,
+          "jsEventListeners": 1362
+        },
+        {
+          "label": "after-clear",
+          "usedSize": 13046388,
+          "totalSize": 14761984,
+          "embedderHeapUsedSize": 5365408,
+          "backingStorageSize": 1543596,
+          "documents": 1,
+          "nodes": 10135,
+          "jsEventListeners": 1227
+        }
+      ],
+      "screens": [],
+      "chartExports": [
+        {
+          "name": "Download SVG image",
+          "wallMs": 42.4394589999938,
+          "bytes": 53997
+        },
+        {
+          "name": "Download PNG image",
+          "wallMs": 80.09875000000466,
+          "bytes": 162387
+        },
+        {
+          "name": "Download visualization CSV",
+          "wallMs": 48.504290999997465,
+          "bytes": 7720
+        },
+        {
+          "name": "Download methodology JSON",
+          "wallMs": 50.449249999997846,
+          "bytes": 3546
+        }
+      ],
+      "evidenceExport": {
+        "name": "Download evidence JSON",
+        "wallMs": 45.00537500000064,
+        "bytes": 464229
+      },
+      "reportExports": [
+        {
+          "name": "Download JSON report",
+          "wallMs": 46.718667000001005,
+          "bytes": 185833
+        },
+        {
+          "name": "Download TEXT report",
+          "wallMs": 50.11424999999872,
+          "bytes": 175883
+        },
+        {
+          "name": "Download CSV report",
+          "wallMs": 51.080000000001746,
+          "bytes": 239425
+        },
+        {
+          "name": "Download manifest JSON",
+          "wallMs": 43.512125000001106,
+          "bytes": 39880
+        }
+      ],
+      "cancelMs": 993.1118329999954,
+      "worker": {
+        "created": 72,
+        "terminated": 72,
+        "records": [
+          {
+            "request": "load",
+            "response": "ready",
+            "ms": 483,
+            "timings": {
+              "parseMs": 39.100000001490116,
+              "profileMs": 418.1000000014901
+            },
+            "rows": 20000,
+            "columns": 100
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 1.6999999955296516
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 1.6000000014901161
+          },
+          {
+            "request": "load",
+            "response": "ready",
+            "ms": 518.8999999985099,
+            "timings": {
+              "parseMs": 39.80000000447035,
+              "profileMs": 425.69999999552965
+            },
+            "rows": 20000,
+            "columns": 100
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.8999999985098839
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 1
+          },
+          {
+            "request": "load",
+            "response": "ready",
+            "ms": 527,
+            "timings": {
+              "parseMs": 38.399999998509884,
+              "profileMs": 431.5
+            },
+            "rows": 20000,
+            "columns": 100
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.20000000298023224
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 1.9000000059604645
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 18.30000000447035,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 10.799999997019768,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 12.200000002980232,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 12.600000001490116,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 11.5,
+            "chartKind": "histogram"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 13.100000001490116,
+            "chartKind": "histogram"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 13,
+            "chartKind": "histogram"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 13.5,
+            "chartKind": "bar"
+          },
+          {
+            "request": "categories",
+            "response": "categories",
+            "ms": 0.7999999970197678
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 11.700000002980232,
+            "chartKind": "bar"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 12.799999997019768,
+            "chartKind": "bar"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 13.700000002980232,
+            "chartKind": "box"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 12.5,
+            "chartKind": "box"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 12.5,
+            "chartKind": "box"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 21.200000002980232,
+            "chartKind": "line"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 12.600000001490116,
+            "chartKind": "line"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 13,
+            "chartKind": "line"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 377,
+            "chartKind": "heatmap"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.5,
+            "chartKind": "heatmap"
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.299999997019768,
+            "chartKind": "heatmap"
+          },
+          {
+            "request": "chart-export",
+            "response": "chart-export",
+            "ms": 15.800000004470348
+          },
+          {
+            "request": "chart-export",
+            "response": "chart-export",
+            "ms": 17.200000002980232
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 27.799999997019768
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 34.100000001490116,
+            "method": "descriptive"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.399999998509884
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 34.19999999552965,
+            "method": "descriptive"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.099999994039536
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 33.5,
+            "method": "descriptive"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 29.799999997019768
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 37.5,
+            "method": "pearson"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.899999998509884
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 37.100000001490116,
+            "method": "pearson"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 37.5,
+            "method": "pearson"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 29.799999997019768
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 52.899999998509884,
+            "method": "spearman"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 53,
+            "method": "spearman"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 30.19999999552965
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 53.600000001490116,
+            "method": "spearman"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 29.600000001490116
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 52.69999999552965,
+            "method": "regression"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.700000002980232
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 52.19999999552965,
+            "method": "regression"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.200000002980232
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 51.900000005960464,
+            "method": "regression"
+          },
+          {
+            "request": "categories",
+            "response": "categories",
+            "ms": 0
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 18.099999994039536
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 14.799999997019768,
+            "method": "welch"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 20.299999997019768
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 12.899999998509884,
+            "method": "welch"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 19.899999998509884
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 13.399999998509884,
+            "method": "welch"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 30
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 45.399999998509884,
+            "method": "paired"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 30.299999997019768
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 44.79999999701977,
+            "method": "paired"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.30000000447035
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 44.399999998509884,
+            "method": "paired"
+          },
+          {
+            "request": "categories",
+            "response": "categories",
+            "ms": 0
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 29.30000000447035
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 35.899999998509884,
+            "method": "anova"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.700000002980232
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 36.70000000298023,
+            "method": "anova"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 33.099999994039536
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 36.5,
+            "method": "anova"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 25.399999998509884,
+            "method": "chi-square"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.69999999552965
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 25.100000001490116,
+            "method": "chi-square"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 32
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 25.100000001490116,
+            "method": "chi-square"
+          },
+          {
+            "request": "analysis-input",
+            "response": "analysis-input",
+            "ms": 31.100000001490116
+          },
+          {
+            "request": "run",
+            "response": "result",
+            "ms": 37.900000005960464,
+            "method": "pearson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 5.199999995529652,
+            "experiment": "simpson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.8000000044703484,
+            "experiment": "simpson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.7999999970197678,
+            "experiment": "simpson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.8000000044703484,
+            "experiment": "simpson"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 38.20000000298023,
+            "experiment": "sampling"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 37.80000000447035,
+            "experiment": "sampling"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 38.5,
+            "experiment": "sampling"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 38.899999998509884,
+            "experiment": "sampling"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.899999998509884,
+            "experiment": "confounding"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 4.299999997019768,
+            "experiment": "confounding"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.899999998509884,
+            "experiment": "confounding"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.9000000059604645,
+            "experiment": "confounding"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 4.200000002980232,
+            "experiment": "causation"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 4.299999997019768,
+            "experiment": "causation"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.7000000029802322,
+            "experiment": "causation"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.899999998509884,
+            "experiment": "causation"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.899999998509884,
+            "experiment": "outlier"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.600000001490116,
+            "experiment": "outlier"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.7999999970197678,
+            "experiment": "outlier"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.7999999970197678,
+            "experiment": "outlier"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.600000001490116,
+            "experiment": "misleading"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 2.7999999970197678,
+            "experiment": "misleading"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.7999999970197678,
+            "experiment": "misleading"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 4.200000002980232,
+            "experiment": "misleading"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 6.200000002980232,
+            "experiment": "missing"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 5.700000002980232,
+            "experiment": "missing"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 5.200000002980232,
+            "experiment": "missing"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 5.100000001490116,
+            "experiment": "missing"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.7999999970197678,
+            "experiment": "multiple"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.2999999970197678,
+            "experiment": "multiple"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.600000001490116,
+            "experiment": "multiple"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.1999999955296516,
+            "experiment": "multiple"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.899999998509884
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 6.899999998509884
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 14.800000004470348,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 7.199999995529652
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 7.100000001490116
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 3.9000000059604645,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.199999995529652
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 7.800000004470348
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 3.3000000044703484,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.399999998509884
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 6.399999998509884
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 4.199999995529652,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.799999997019768
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 7
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 3.0999999940395355,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.199999995529652
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 7.899999998509884
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 3.399999998509884,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.4000000059604645
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 6.9000000059604645
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 3.3000000044703484,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.299999997019768
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 6.399999998509884
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 3.399999998509884,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.100000001490116
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 7.600000001490116
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 3.6999999955296516,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 6.100000001490116
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 6.100000001490116
+          },
+          {
+            "request": "chart",
+            "response": "chart",
+            "ms": 4.299999997019768,
+            "chartKind": "scatter"
+          },
+          {
+            "request": "experiment",
+            "response": "experiment",
+            "ms": 3.5,
+            "experiment": "simpson"
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 11
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 11.100000001490116
+          },
+          {
+            "request": "load",
+            "response": "ready",
+            "ms": 526.6000000014901,
+            "timings": {
+              "parseMs": 39.79999999701977,
+              "profileMs": 444.1000000014901
+            },
+            "rows": 20000,
+            "columns": 100
+          },
+          {
+            "request": "column",
+            "response": "column",
+            "ms": 0.6000000014901161
+          },
+          {
+            "request": "preview",
+            "response": "preview",
+            "ms": 0.6000000014901161
+          }
+        ]
+      }
+    }
+  ],
+  "limits": "Three UI samples per computation. CPU emulation applies to main page via CDP; worker throttling is not established. Heap is main JS isolate after requested GC, excludes workers/native/File/OS. No physical device or low-memory test. Automation/paint included in UI durations; worker durations include message cloning."
+}

@@ -1,0 +1,3 @@
+# Preserve upstream license/notice bytes, including CRLF and trailing spaces.
+# Application code and authored documentation retain normal whitespace checks.
+docs/release/third-party/*.txt -text -whitespace

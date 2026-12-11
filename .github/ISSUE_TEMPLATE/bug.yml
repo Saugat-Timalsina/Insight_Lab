@@ -1,0 +1,23 @@
+name: Synthetic bug report
+description: Report a reproducible defect without private data.
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Candidate commit, browser and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic steps and expected versus observed behavior
+      description: Use original synthetic data; omit real learner data, credentials and private exports.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Publication safety
+      options:
+        - label: I excluded private data and will use the approved private channel for security-sensitive details.
+          required: true

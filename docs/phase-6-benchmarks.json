@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-09",
+  "hardware": {
+    "model": "Apple M5",
+    "memoryGiB": 24,
+    "platform": "darwin",
+    "release": "25.5.0",
+    "arch": "arm64"
+  },
+  "node": "v24.22.0",
+  "browser": "159.0.8154.6",
+  "source": {
+    "rows": 20000,
+    "columns": 100,
+    "bytes": 5242880
+  },
+  "imports": 1,
+  "cases": [
+    {
+      "label": "demo-association",
+      "samples": [
+        {
+          "wallMs": 72.79716699999994,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 18.899999998509884,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 87.90000000000009,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 18.400000002235174,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 76.32666599999993,
+          "engineDisplayedMs": 0.4,
+          "maxHeartbeatGapMs": 21.899999998509884,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 76.32666599999993,
+      "medianEngineDisplayedMs": 0.3
+    },
+    {
+      "label": "demo-causal",
+      "samples": [
+        {
+          "wallMs": 84.83733300000017,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 20.600000001490116,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.32387500000004,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 18.5,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.73779100000002,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 18.600000001490116,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 82.73779100000002,
+      "medianEngineDisplayedMs": 0.2
+    },
+    {
+      "label": "demo-no-effect",
+      "samples": [
+        {
+          "wallMs": 83.88779199999999,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 19.700000002980232,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.57799999999997,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 18.5,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 80.72149999999988,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 17.600000001490116,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 82.57799999999997,
+      "medianEngineDisplayedMs": 0.3
+    },
+    {
+      "label": "demo-population",
+      "samples": [
+        {
+          "wallMs": 81.86420799999996,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 18.300000000745058,
+          "resultElements": 450,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.35387499999979,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 17.699999999254942,
+          "resultElements": 450,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.31608300000016,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 18.5,
+          "resultElements": 450,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 82.31608300000016,
+      "medianEngineDisplayedMs": 0.2
+    },
+    {
+      "label": "demo-small-effect",
+      "samples": [
+        {
+          "wallMs": 84.28991700000006,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 19.800000000745058,
+          "resultElements": 455,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 83.03229099999999,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 18.400000002235174,
+          "resultElements": 455,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.69283300000006,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 17.5,
+          "resultElements": 455,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 83.03229099999999,
+      "medianEngineDisplayedMs": 0.3
+    },
+    {
+      "label": "demo-anova-pair",
+      "samples": [
+        {
+          "wallMs": 81.64770799999997,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 18.400000002235174,
+          "resultElements": 464,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.21504099999993,
+          "engineDisplayedMs": 0.3,
+          "maxHeartbeatGapMs": 17.299999997019768,
+          "resultElements": 464,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.31145900000001,
+          "engineDisplayedMs": 0.5,
+          "maxHeartbeatGapMs": 19,
+          "resultElements": 464,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 82.21504099999993,
+      "medianEngineDisplayedMs": 0.3
+    },
+    {
+      "label": "demo-stale",
+      "samples": [
+        {
+          "wallMs": 79.66704200000004,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 17.300000000745058,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.81166699999994,
+          "engineDisplayedMs": 0.2,
+          "maxHeartbeatGapMs": 18.700000002980232,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.09762500000033,
+          "engineDisplayedMs": 0.1,
+          "maxHeartbeatGapMs": 17.299999997019768,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 82.09762500000033,
+      "medianEngineDisplayedMs": 0.2
+    },
+    {
+      "label": "source-at-all-caps",
+      "samples": [
+        {
+          "wallMs": 83.76050000000032,
+          "engineDisplayedMs": 1.9,
+          "maxHeartbeatGapMs": 20.699999999254942,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.54566700000032,
+          "engineDisplayedMs": 2.3,
+          "maxHeartbeatGapMs": 20.600000001490116,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.28837500000009,
+          "engineDisplayedMs": 2.3,
+          "maxHeartbeatGapMs": 21,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 82.54566700000032,
+      "medianEngineDisplayedMs": 2.3
+    },
+    {
+      "label": "source-at-all-caps-and-long-text",
+      "samples": [
+        {
+          "wallMs": 85.05958399999963,
+          "engineDisplayedMs": 1.8,
+          "maxHeartbeatGapMs": 21.5,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.45687499999985,
+          "engineDisplayedMs": 2.4,
+          "maxHeartbeatGapMs": 21,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        },
+        {
+          "wallMs": 82.45408300000054,
+          "engineDisplayedMs": 2.2,
+          "maxHeartbeatGapMs": 21,
+          "resultElements": 449,
+          "visibleFindingCards": 8
+        }
+      ],
+      "medianWallMs": 82.45687499999985,
+      "medianEngineDisplayedMs": 2.2
+    }
+  ],
+  "export": {
+    "format": "JSON",
+    "wallMs": 48.26045900000008,
+    "characters": 464005,
+    "includedIndices": 20000,
+    "note": "Browser preparation, automation and completed local download; not isolated serialization or disk latency."
+  },
+  "limits": "Desktop Chromium, warm assets, three runs per case, no throttling/concurrent tests. Engine duration is displayed to 0.1 ms. Heartbeat gap is a responsiveness proxy; no heap/mobile/battery study."
+}

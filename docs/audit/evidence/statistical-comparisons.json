@@ -1,0 +1,2312 @@
+{
+  "comparisons": 283,
+  "failed": [],
+  "worstRelativeAboveFloor": [
+    {
+      "id": "paired-normal-113",
+      "field": "upper",
+      "actual": 0.024401738579216153,
+      "expected": 0.02440173857458794,
+      "relativeError": 1.8966740686052369e-10,
+      "pass": true
+    },
+    {
+      "id": "gamma:40000,40000",
+      "field": "value",
+      "actual": 0.49933509615456717,
+      "expected": 0.49933509610698834,
+      "relativeError": 9.528436942618128e-11,
+      "pass": true
+    },
+    {
+      "id": "f:1,40000,40000",
+      "field": "value",
+      "actual": 0.4999999999725534,
+      "expected": 0.4999999999983448,
+      "relativeError": 5.158284910339739e-11,
+      "pass": true
+    },
+    {
+      "id": "critical:0.9,40000",
+      "field": "value",
+      "actual": 1.6448917220152457,
+      "expected": 1.6448917220678037,
+      "relativeError": 3.1952229609183015e-11,
+      "pass": true
+    },
+    {
+      "id": "gamma:40000,40200",
+      "field": "value",
+      "actual": 0.1586542492873346,
+      "expected": 0.15865424929160393,
+      "relativeError": 2.690967878063862e-11,
+      "pass": true
+    }
+  ],
+  "rows": [
+    {
+      "id": "summary-normal-4",
+      "field": "mean",
+      "actual": 0.3743722946913537,
+      "expected": 0.3743722946913538,
+      "relativeError": 2.965558724211857e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-4",
+      "field": "median",
+      "actual": 0.417164042899406,
+      "expected": 0.417164042899406,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-4",
+      "field": "variance",
+      "actual": 0.1959895787297226,
+      "expected": 0.19598957872972264,
+      "relativeError": 1.416176094439437e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-4",
+      "field": "sd",
+      "actual": 0.44270710264205454,
+      "expected": 0.4427071026420546,
+      "relativeError": 1.2539024312004473e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-4",
+      "field": "q1",
+      "actual": 0.04064800354456665,
+      "expected": 0.04064800354456665,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-4",
+      "field": "q3",
+      "actual": 0.7508883340461932,
+      "expected": 0.7508883340461932,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-4",
+      "field": "r",
+      "actual": -0.5990391779250295,
+      "expected": -0.5990391779250294,
+      "relativeError": 1.8533395903599859e-16,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-4",
+      "field": "p",
+      "actual": 0.4009608220749695,
+      "expected": 0.40096082207497075,
+      "relativeError": 3.0457971448874536e-15,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-4",
+      "field": "lower",
+      "actual": -0.9900981976030048,
+      "expected": -0.9900981976030048,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-4",
+      "field": "upper",
+      "actual": 0.8533407833535851,
+      "expected": 0.8533407833535852,
+      "relativeError": 1.301031248339072e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-4",
+      "field": "slope",
+      "actual": -1.0564977296038855,
+      "expected": -1.0564977296038858,
+      "relativeError": 2.1017045158088775e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-4",
+      "field": "intercept",
+      "actual": 0.1874974622138577,
+      "expected": 0.18749746221385785,
+      "relativeError": 7.401587010274081e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-4",
+      "field": "p",
+      "actual": 0.4009608220749695,
+      "expected": 0.40096082207497064,
+      "relativeError": 2.7689064953522312e-15,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-4",
+      "field": "slopeSE",
+      "actual": 0.9985708075663381,
+      "expected": 0.9985708075663382,
+      "relativeError": 1.1118120179488634e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-4",
+      "field": "interceptSE",
+      "actual": 0.5350949537587163,
+      "expected": 0.5350949537587164,
+      "relativeError": 2.074814977839943e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-4",
+      "field": "slopeLower",
+      "actual": -5.353001140627317,
+      "expected": -5.353001140574072,
+      "relativeError": 9.946667020226528e-12,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-4",
+      "field": "slopeUpper",
+      "actual": 3.240005681419546,
+      "expected": 3.2400056813663,
+      "relativeError": 1.643401323869553e-11,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-4",
+      "field": "r2",
+      "actual": 0.35884793668909515,
+      "expected": 0.358847936689095,
+      "relativeError": 4.640780583282486e-16,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-4",
+      "field": "difference",
+      "actual": 0.582398311845508,
+      "expected": 0.582398311845508,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-4",
+      "field": "t",
+      "actual": 1.0546717304401048,
+      "expected": 1.0546717304401048,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-4",
+      "field": "df",
+      "actual": 3,
+      "expected": 3,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-4",
+      "field": "p",
+      "actual": 0.3690077589469627,
+      "expected": 0.36900775894696336,
+      "relativeError": 1.805202732528006e-15,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-4",
+      "field": "lower",
+      "actual": -1.1749744348031363,
+      "expected": -1.174974434803443,
+      "relativeError": 2.6097895436573095e-13,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-4",
+      "field": "upper",
+      "actual": 2.3397710584941525,
+      "expected": 2.339771058494459,
+      "relativeError": 1.3096219550373966e-13,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-4",
+      "field": "dz",
+      "actual": 0.5273358652200524,
+      "expected": 0.5273358652200524,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "unequal-4",
+      "field": "difference",
+      "actual": -0.6538758900785548,
+      "expected": -0.6538758900785552,
+      "relativeError": 5.093732808339715e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-4",
+      "field": "t",
+      "actual": -0.3894970815031938,
+      "expected": -0.3894970815031939,
+      "relativeError": 2.8504013954108477e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-4",
+      "field": "df",
+      "actual": 22.73320138807502,
+      "expected": 22.733201388075027,
+      "relativeError": 3.125572697089746e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-4",
+      "field": "p",
+      "actual": 0.7005333838758556,
+      "expected": 0.7005333838758565,
+      "relativeError": 1.2678602335638608e-15,
+      "pass": true
+    },
+    {
+      "id": "unequal-4",
+      "field": "lower",
+      "actual": -4.128932193347364,
+      "expected": -4.128932193347349,
+      "relativeError": 3.656885709876785e-15,
+      "pass": true
+    },
+    {
+      "id": "unequal-4",
+      "field": "upper",
+      "actual": 2.8211804131902536,
+      "expected": 2.8211804131902385,
+      "relativeError": 5.352026784358639e-15,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-4",
+      "field": "f",
+      "actual": 1.9316185485431263,
+      "expected": 1.9316185485431259,
+      "relativeError": 2.2990523164369365e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-4",
+      "field": "p",
+      "actual": 0.17723914593410822,
+      "expected": 0.17723914593410833,
+      "relativeError": 6.26398315549264e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-4",
+      "field": "ssBetween",
+      "actual": 13.996419112826517,
+      "expected": 13.996419112826516,
+      "relativeError": 1.269150934307456e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-4",
+      "field": "ssWithin",
+      "actual": 57.9676318531232,
+      "expected": 57.9676318531232,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-4",
+      "field": "eta2",
+      "actual": 0.1944918181363778,
+      "expected": 0.19449181813637778,
+      "relativeError": 1.4270819143747571e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-7",
+      "field": "mean",
+      "actual": 0.06164805216519764,
+      "expected": 0.0616480521651977,
+      "relativeError": 9.00452638511678e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-7",
+      "field": "median",
+      "actual": 0.4488391194601425,
+      "expected": 0.4488391194601425,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-7",
+      "field": "variance",
+      "actual": 1.0341374046693694,
+      "expected": 1.0341374046693699,
+      "relativeError": 4.2942959788989064e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-7",
+      "field": "sd",
+      "actual": 1.016925466624457,
+      "expected": 1.0169254666244572,
+      "relativeError": 2.1834894710826502e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-7",
+      "field": "q1",
+      "actual": -0.5458930458729021,
+      "expected": -0.5458930458729021,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-7",
+      "field": "q3",
+      "actual": 0.5110558997052539,
+      "expected": 0.5110558997052539,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-7",
+      "field": "r",
+      "actual": 0.6238440810206437,
+      "expected": 0.6238440810206435,
+      "relativeError": 3.559296492190068e-16,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-7",
+      "field": "p",
+      "actual": 0.1343507917409994,
+      "expected": 0.13435079174100015,
+      "relativeError": 5.5779391539922304e-15,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-7",
+      "field": "lower",
+      "actual": -0.2437038797431587,
+      "expected": -0.24370387974315902,
+      "relativeError": 1.2527963530727844e-15,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-7",
+      "field": "upper",
+      "actual": 0.9368014475169308,
+      "expected": 0.9368014475169308,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-7",
+      "field": "slope",
+      "actual": 0.5277699100084099,
+      "expected": 0.5277699100084098,
+      "relativeError": 2.1036118269938232e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-7",
+      "field": "intercept",
+      "actual": 0.38579480890958545,
+      "expected": 0.38579480890958534,
+      "relativeError": 2.877755218539884e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-7",
+      "field": "p",
+      "actual": 0.1343507917409994,
+      "expected": 0.13435079174099995,
+      "relativeError": 4.131806780734991e-15,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-7",
+      "field": "slopeSE",
+      "actual": 0.2956920704364938,
+      "expected": 0.2956920704364937,
+      "relativeError": 3.7546594434753404e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-7",
+      "field": "interceptSE",
+      "actual": 0.27898730529123755,
+      "expected": 0.27898730529123744,
+      "relativeError": 3.979475064165319e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-7",
+      "field": "slopeLower",
+      "actual": -0.23233075519733482,
+      "expected": -0.23233075519733454,
+      "relativeError": 1.1946578313342195e-15,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-7",
+      "field": "slopeUpper",
+      "actual": 1.2878705752141546,
+      "expected": 1.2878705752141542,
+      "relativeError": 3.448244089094256e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-7",
+      "field": "r2",
+      "actual": 0.38918143742449146,
+      "expected": 0.38918143742449146,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-7",
+      "field": "difference",
+      "actual": -0.35668274368780784,
+      "expected": -0.35668274368780784,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-7",
+      "field": "t",
+      "actual": -1.1421259973554585,
+      "expected": -1.1421259973554585,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-7",
+      "field": "df",
+      "actual": 6,
+      "expected": 6,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-7",
+      "field": "p",
+      "actual": 0.2969224979696633,
+      "expected": 0.29692249796966413,
+      "relativeError": 2.804325284081165e-15,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-7",
+      "field": "lower",
+      "actual": -1.1208464477357531,
+      "expected": -1.1208464477357527,
+      "relativeError": 3.962087855541473e-16,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-7",
+      "field": "upper",
+      "actual": 0.4074809603601375,
+      "expected": 0.40748096036013703,
+      "relativeError": 1.0898403926837974e-15,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-7",
+      "field": "dz",
+      "actual": -0.43168305070059393,
+      "expected": -0.43168305070059393,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "unequal-7",
+      "field": "difference",
+      "actual": 0.06547652127348602,
+      "expected": 0.06547652127348616,
+      "relativeError": 2.1195059752562145e-15,
+      "pass": true
+    },
+    {
+      "id": "unequal-7",
+      "field": "t",
+      "actual": 0.04665722300326812,
+      "expected": 0.04665722300326822,
+      "relativeError": 2.082089511583158e-15,
+      "pass": true
+    },
+    {
+      "id": "unequal-7",
+      "field": "df",
+      "actual": 28.439973897472527,
+      "expected": 28.439973897472534,
+      "relativeError": 2.4983944722370027e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-7",
+      "field": "p",
+      "actual": 0.963112517977794,
+      "expected": 0.9631125179777938,
+      "relativeError": 1.1527448806877148e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-7",
+      "field": "lower",
+      "actual": -2.8071581777672567,
+      "expected": -2.807158177767259,
+      "relativeError": 7.909942755760199e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-7",
+      "field": "upper",
+      "actual": 2.9381112203142288,
+      "expected": 2.938111220314231,
+      "relativeError": 7.557392769538644e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-7",
+      "field": "f",
+      "actual": 10.271236565091737,
+      "expected": 10.271236565091735,
+      "relativeError": 1.7294478889109155e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-7",
+      "field": "p",
+      "actual": 0.0004513421094371358,
+      "expected": 0.0004513421094371346,
+      "relativeError": 2.6423911370055086e-15,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-7",
+      "field": "ssBetween",
+      "actual": 29.57693635940014,
+      "expected": 29.576936359400143,
+      "relativeError": 1.2011770372800553e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-7",
+      "field": "ssWithin",
+      "actual": 40.3142412705109,
+      "expected": 40.3142412705109,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-7",
+      "field": "eta2",
+      "actual": 0.4231855487686363,
+      "expected": 0.42318554876863634,
+      "relativeError": 1.3117449637111034e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-31",
+      "field": "mean",
+      "actual": 0.022069962886157313,
+      "expected": 0.02206996288615728,
+      "relativeError": 1.414819894743343e-15,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-31",
+      "field": "median",
+      "actual": -0.00763464875304253,
+      "expected": -0.00763464875304253,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-31",
+      "field": "variance",
+      "actual": 1.164806772340945,
+      "expected": 1.164806772340945,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-31",
+      "field": "sd",
+      "actual": 1.0792621425496889,
+      "expected": 1.0792621425496889,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-31",
+      "field": "q1",
+      "actual": -0.7554684389224755,
+      "expected": -0.7554684389224755,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-31",
+      "field": "q3",
+      "actual": 0.9571165946144888,
+      "expected": 0.9571165946144888,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-31",
+      "field": "r",
+      "actual": 0.6298829594197398,
+      "expected": 0.6298829594197398,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-31",
+      "field": "p",
+      "actual": 0.00014643421319506962,
+      "expected": 0.0001464342131950694,
+      "relativeError": 1.480804449765037e-15,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-31",
+      "field": "lower",
+      "actual": 0.3547120066924971,
+      "expected": 0.3547120066924971,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-31",
+      "field": "upper",
+      "actual": 0.8046344587748957,
+      "expected": 0.8046344587748957,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-31",
+      "field": "slope",
+      "actual": 0.6551704795025236,
+      "expected": 0.6551704795025237,
+      "relativeError": 1.6945559352249173e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-31",
+      "field": "intercept",
+      "actual": 0.06775377734376371,
+      "expected": 0.06775377734376369,
+      "relativeError": 4.0965355296435943e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-31",
+      "field": "p",
+      "actual": 0.00014643421319506867,
+      "expected": 0.0001464342131950696,
+      "relativeError": 6.293418911501399e-15,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-31",
+      "field": "slopeSE",
+      "actual": 0.15001794522090162,
+      "expected": 0.15001794522090164,
+      "relativeError": 1.850150365328547e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-31",
+      "field": "interceptSE",
+      "actual": 0.15931026017282718,
+      "expected": 0.15931026017282718,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-31",
+      "field": "slopeLower",
+      "actual": 0.34834933108489613,
+      "expected": 0.3483493310848956,
+      "relativeError": 1.5935483802530772e-15,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-31",
+      "field": "slopeUpper",
+      "actual": 0.961991627920151,
+      "expected": 0.9619916279201519,
+      "relativeError": 9.23270425565332e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-31",
+      "field": "r2",
+      "actual": 0.3967525425673696,
+      "expected": 0.39675254256736975,
+      "relativeError": 4.197413647714573e-16,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-31",
+      "field": "difference",
+      "actual": -0.06014340262433304,
+      "expected": -0.060143402624333,
+      "relativeError": 6.92234918657549e-16,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-31",
+      "field": "t",
+      "actual": -0.35322875630408523,
+      "expected": -0.353228756304085,
+      "relativeError": 6.286141797976356e-16,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-31",
+      "field": "df",
+      "actual": 30,
+      "expected": 30,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-31",
+      "field": "p",
+      "actual": 0.7263870490998214,
+      "expected": 0.7263870490998228,
+      "relativeError": 1.8341015732607077e-15,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-31",
+      "field": "lower",
+      "actual": -0.4078761747041076,
+      "expected": -0.40787617470410814,
+      "relativeError": 1.3609804806943707e-15,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-31",
+      "field": "upper",
+      "actual": 0.2875893694554415,
+      "expected": 0.28758936945544217,
+      "relativeError": 2.3162671695286767e-15,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-31",
+      "field": "dz",
+      "actual": -0.0634417574605373,
+      "expected": -0.06344175746053726,
+      "relativeError": 6.562454302962936e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-31",
+      "field": "difference",
+      "actual": -2.3206973697023257,
+      "expected": -2.320697369702326,
+      "relativeError": 1.913602418168921e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-31",
+      "field": "t",
+      "actual": -2.585782688950013,
+      "expected": -2.585782688950013,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "unequal-31",
+      "field": "df",
+      "actual": 53.702569634696424,
+      "expected": 53.70256963469643,
+      "relativeError": 1.3231075171885799e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-31",
+      "field": "p",
+      "actual": 0.012462705333175419,
+      "expected": 0.012462705333175474,
+      "relativeError": 4.454181475629392e-15,
+      "pass": true
+    },
+    {
+      "id": "unequal-31",
+      "field": "lower",
+      "actual": -4.120271769583376,
+      "expected": -4.120271769583383,
+      "relativeError": 1.508941469297674e-15,
+      "pass": true
+    },
+    {
+      "id": "unequal-31",
+      "field": "upper",
+      "actual": -0.5211229698212752,
+      "expected": -0.5211229698212694,
+      "relativeError": 1.1078306009099631e-14,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-31",
+      "field": "f",
+      "actual": 20.493614221696134,
+      "expected": 20.49361422169613,
+      "relativeError": 1.7335710726121323e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-31",
+      "field": "p",
+      "actual": 2.042792255200547e-8,
+      "expected": 2.0427922552005682e-8,
+      "relativeError": 1.0366117076980202e-14,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-31",
+      "field": "ssBetween",
+      "actual": 104.3781796308646,
+      "expected": 104.37817963086457,
+      "relativeError": 2.7229550784386095e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-31",
+      "field": "ssWithin",
+      "actual": 315.77871365717556,
+      "expected": 315.7787136571756,
+      "relativeError": 1.800102932920296e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-31",
+      "field": "eta2",
+      "actual": 0.248426674174087,
+      "expected": 0.24842667417408693,
+      "relativeError": 3.3517627333583726e-16,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-113",
+      "field": "mean",
+      "actual": -0.0885102484265887,
+      "expected": -0.0885102484265887,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-113",
+      "field": "median",
+      "actual": -0.17209478821529453,
+      "expected": -0.17209478821529453,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-113",
+      "field": "variance",
+      "actual": 1.0065991544992263,
+      "expected": 1.0065991544992263,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-113",
+      "field": "sd",
+      "actual": 1.0032941515324538,
+      "expected": 1.0032941515324538,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-113",
+      "field": "q1",
+      "actual": -0.7633970850443795,
+      "expected": -0.7633970850443795,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "summary-normal-113",
+      "field": "q3",
+      "actual": 0.43336704285744737,
+      "expected": 0.43336704285744737,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-113",
+      "field": "r",
+      "actual": 0.33740440180926584,
+      "expected": 0.337404401809266,
+      "relativeError": 4.935722616562498e-16,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-113",
+      "field": "p",
+      "actual": 0.00025763242250222016,
+      "expected": 0.0002576324225022174,
+      "relativeError": 1.0731240707152226e-14,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-113",
+      "field": "lower",
+      "actual": 0.16282312487786216,
+      "expected": 0.1628231248778623,
+      "relativeError": 8.523229005845781e-16,
+      "pass": true
+    },
+    {
+      "id": "pearson-normal-113",
+      "field": "upper",
+      "actual": 0.49149970913006835,
+      "expected": 0.4914997091300684,
+      "relativeError": 1.1294238877477665e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-113",
+      "field": "slope",
+      "actual": 0.3487708770410376,
+      "expected": 0.3487708770410376,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-113",
+      "field": "intercept",
+      "actual": 0.13691987140543704,
+      "expected": 0.13691987140543704,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-113",
+      "field": "p",
+      "actual": 0.00025763242250222016,
+      "expected": 0.0002576324225022191,
+      "relativeError": 3.997913204625312e-15,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-113",
+      "field": "slopeSE",
+      "actual": 0.0923599368409308,
+      "expected": 0.09235993684093079,
+      "relativeError": 1.502576580548753e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-113",
+      "field": "interceptSE",
+      "actual": 0.09261474175938632,
+      "expected": 0.0926147417593863,
+      "relativeError": 1.4984426392797206e-16,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-113",
+      "field": "slopeLower",
+      "actual": 0.16575349651151255,
+      "expected": 0.1657534965155599,
+      "relativeError": 2.4417860720462594e-11,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-113",
+      "field": "slopeUpper",
+      "actual": 0.5317882575705626,
+      "expected": 0.5317882575665154,
+      "relativeError": 7.610561076486964e-12,
+      "pass": true
+    },
+    {
+      "id": "regression-normal-113",
+      "field": "r2",
+      "actual": 0.11384173036026851,
+      "expected": 0.1138417303602686,
+      "relativeError": 7.314253444969359e-16,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-113",
+      "field": "difference",
+      "actual": -0.19456032286116431,
+      "expected": -0.1945603228611643,
+      "relativeError": 1.4265794385751985e-16,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-113",
+      "field": "t",
+      "actual": -1.760562252083584,
+      "expected": -1.7605622520835837,
+      "relativeError": 1.261214164181055e-16,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-113",
+      "field": "df",
+      "actual": 112,
+      "expected": 112,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-113",
+      "field": "p",
+      "actual": 0.08104215885536332,
+      "expected": 0.08104215885536728,
+      "relativeError": 4.8803851983826766e-14,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-113",
+      "field": "lower",
+      "actual": -0.41352238430154475,
+      "expected": -0.4135223842969165,
+      "relativeError": 1.1192241120816716e-11,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-113",
+      "field": "upper",
+      "actual": 0.024401738579216153,
+      "expected": 0.02440173857458794,
+      "relativeError": 1.8966740686052369e-10,
+      "pass": true
+    },
+    {
+      "id": "paired-normal-113",
+      "field": "dz",
+      "actual": -0.16561976506234508,
+      "expected": -0.16561976506234505,
+      "relativeError": 1.6758613082913594e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-113",
+      "field": "difference",
+      "actual": -0.8826609650568898,
+      "expected": -0.88266096505689,
+      "relativeError": 1.2578136663759677e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-113",
+      "field": "t",
+      "actual": -1.3596092792690353,
+      "expected": -1.3596092792690355,
+      "relativeError": 1.6331501138651304e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-113",
+      "field": "df",
+      "actual": 136.64370710639574,
+      "expected": 136.64370710639577,
+      "relativeError": 2.0799867064696824e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-113",
+      "field": "p",
+      "actual": 0.17619293571160377,
+      "expected": 0.17619293571160868,
+      "relativeError": 2.7882712006158124e-14,
+      "pass": true
+    },
+    {
+      "id": "unequal-113",
+      "field": "lower",
+      "actual": -2.166442946616184,
+      "expected": -2.1664429466061352,
+      "relativeError": 4.63841000577899e-12,
+      "pass": true
+    },
+    {
+      "id": "unequal-113",
+      "field": "upper",
+      "actual": 0.4011210165024043,
+      "expected": 0.4011210164923553,
+      "relativeError": 2.5052194349385817e-11,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-113",
+      "field": "f",
+      "actual": 71.72449043503964,
+      "expected": 71.72449043503963,
+      "relativeError": 1.9813113525111308e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-113",
+      "field": "p",
+      "actual": 8.839272982146208e-28,
+      "expected": 8.839272982148224e-28,
+      "relativeError": 2.280816681038207e-13,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-113",
+      "field": "ssBetween",
+      "actual": 345.84540245473244,
+      "expected": 345.8454024547324,
+      "relativeError": 1.6436077639704415e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-113",
+      "field": "ssWithin",
+      "actual": 1089.74020562139,
+      "expected": 1089.7402056213898,
+      "relativeError": 2.0864943247053955e-16,
+      "pass": true
+    },
+    {
+      "id": "unbalanced-113",
+      "field": "eta2",
+      "actual": 0.24090893674965974,
+      "expected": 0.24090893674965974,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "large-offset",
+      "field": "mean",
+      "actual": 1000000000002.5,
+      "expected": 1000000000002.5,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "large-offset",
+      "field": "median",
+      "actual": 1000000000001.5,
+      "expected": 1000000000001.5,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "large-offset",
+      "field": "variance",
+      "actual": 10.020833333333334,
+      "expected": 10.020833333333334,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "large-offset",
+      "field": "sd",
+      "actual": 3.1655699855370965,
+      "expected": 3.1655699855370965,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "large-offset",
+      "field": "q1",
+      "actual": 1000000000000.5,
+      "expected": 1000000000000.5,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "large-offset",
+      "field": "q3",
+      "actual": 1000000000003,
+      "expected": 1000000000003,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "tiny-scale",
+      "field": "mean",
+      "actual": 1.6666666666666676e-90,
+      "expected": 1.6666666666666665e-90,
+      "relativeError": 6.54022631425252e-16,
+      "pass": true
+    },
+    {
+      "id": "tiny-scale",
+      "field": "median",
+      "actual": 5e-91,
+      "expected": 5e-91,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "tiny-scale",
+      "field": "variance",
+      "actual": 5.426666666666667e-179,
+      "expected": 5.426666666666666e-179,
+      "relativeError": 1.26217522401436e-16,
+      "pass": true
+    },
+    {
+      "id": "tiny-scale",
+      "field": "sd",
+      "actual": 7.366591251499344e-90,
+      "expected": 7.366591251499343e-90,
+      "relativeError": 1.1837634877002068e-16,
+      "pass": true
+    },
+    {
+      "id": "tiny-scale",
+      "field": "q1",
+      "actual": -1.4999999999999999e-90,
+      "expected": -1.4999999999999999e-90,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "tiny-scale",
+      "field": "q3",
+      "actual": 2.4999999999999997e-90,
+      "expected": 2.4999999999999997e-90,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "r",
+      "actual": 0.9606255273510658,
+      "expected": 0.960625527351066,
+      "relativeError": 2.3114585090958534e-16,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "p",
+      "actual": 1.3217156711061903e-8,
+      "expected": 1.3217156711061463e-8,
+      "relativeError": 3.3294610595781436e-14,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "lower",
+      "actual": 0.8827649069838398,
+      "expected": 0.8827649069838405,
+      "relativeError": 7.545993384026625e-16,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "upper",
+      "actual": 0.9871292229496821,
+      "expected": 0.9871292229496822,
+      "relativeError": 1.124698771765314e-16,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "slope",
+      "actual": 1.067857142857143e180,
+      "expected": 1.067857142857143e180,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "intercept",
+      "actual": 1.457142857142856e90,
+      "expected": 1.457142857142854e90,
+      "relativeError": 1.3968485029777374e-15,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "p",
+      "actual": 1.3217156711061376e-8,
+      "expected": 1.321715671106072e-8,
+      "relativeError": 4.956641276665485e-14,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "slopeSE",
+      "actual": 8.566275923790442e178,
+      "expected": 8.566275923790406e178,
+      "relativeError": 4.201511914458638e-15,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "interceptSE",
+      "actual": 7.788561834344628e89,
+      "expected": 7.788561834344594e89,
+      "relativeError": 4.355549120012813e-15,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "slopeLower",
+      "actual": 8.827940027734563e179,
+      "expected": 8.82794002773609e179,
+      "relativeError": 1.7299429722475117e-13,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "slopeUpper",
+      "actual": 1.25292028294083e180,
+      "expected": 1.2529202829406772e180,
+      "relativeError": 1.2188990008654556e-13,
+      "pass": true
+    },
+    {
+      "id": "opposite-scales",
+      "field": "r2",
+      "actual": 0.9228014037985132,
+      "expected": 0.9228014037985143,
+      "relativeError": 1.2031007105701848e-15,
+      "pass": true
+    },
+    {
+      "id": "tied-exact",
+      "field": "rho",
+      "actual": 0.7727272727272727,
+      "expected": 0.7727272727272726,
+      "relativeError": 1.4367592083384382e-16,
+      "pass": true
+    },
+    {
+      "id": "tied-exact",
+      "field": "p",
+      "actual": 0.09444444444444444,
+      "expected": 0.09444444444444444,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "tied-asymptotic",
+      "field": "rho",
+      "actual": 0.013591790318206443,
+      "expected": 0.013591790318206447,
+      "relativeError": 2.5526048230057137e-16,
+      "pass": true
+    },
+    {
+      "id": "one-constant",
+      "field": "difference",
+      "actual": -3.8333333333333335,
+      "expected": -3.833333333333333,
+      "relativeError": 1.1584935909132068e-16,
+      "pass": true
+    },
+    {
+      "id": "one-constant",
+      "field": "t",
+      "actual": -2.3069312060694878,
+      "expected": -2.3069312060694878,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "one-constant",
+      "field": "df",
+      "actual": 5,
+      "expected": 5,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "one-constant",
+      "field": "p",
+      "actual": 0.06917154514629369,
+      "expected": 0.06917154514629387,
+      "relativeError": 2.608171338662863e-15,
+      "pass": true
+    },
+    {
+      "id": "one-constant",
+      "field": "lower",
+      "actual": -8.104764146129344,
+      "expected": -8.104764146129341,
+      "relativeError": 4.383488050663633e-16,
+      "pass": true
+    },
+    {
+      "id": "one-constant",
+      "field": "upper",
+      "actual": 0.4380974794626771,
+      "expected": 0.43809747946267574,
+      "relativeError": 3.0410301177359136e-15,
+      "pass": true
+    },
+    {
+      "id": "dense-unbalanced",
+      "field": "stat",
+      "actual": 32.23831868871682,
+      "expected": 32.23831868871682,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "dense-unbalanced",
+      "field": "df",
+      "actual": 2,
+      "expected": 2,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "dense-unbalanced",
+      "field": "p",
+      "actual": 9.989368721212041e-8,
+      "expected": 9.98936872121204e-8,
+      "relativeError": 1.3248975155701947e-16,
+      "pass": true
+    },
+    {
+      "id": "dense-unbalanced",
+      "field": "v",
+      "actual": 0.4651500348896375,
+      "expected": 0.4651500348896375,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "sparse",
+      "field": "stat",
+      "actual": 4,
+      "expected": 4,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "sparse",
+      "field": "df",
+      "actual": 2,
+      "expected": 2,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "sparse",
+      "field": "v",
+      "actual": 1,
+      "expected": 1,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "student:1e-8,1",
+      "field": "value",
+      "actual": 0.49999999681690116,
+      "expected": 0.4999999968169011,
+      "relativeError": 1.110223031693056e-16,
+      "pass": true
+    },
+    {
+      "id": "student:0.2,1",
+      "field": "value",
+      "actual": 0.43716704181099875,
+      "expected": 0.43716704181099886,
+      "relativeError": 2.539585372277769e-16,
+      "pass": true
+    },
+    {
+      "id": "student:1,1",
+      "field": "value",
+      "actual": 0.2499999999999999,
+      "expected": 0.24999999999999978,
+      "relativeError": 4.44089209850063e-16,
+      "pass": true
+    },
+    {
+      "id": "student:2,1",
+      "field": "value",
+      "actual": 0.14758361765043332,
+      "expected": 0.1475836176504332,
+      "relativeError": 7.522671162966289e-16,
+      "pass": true
+    },
+    {
+      "id": "student:12,1",
+      "field": "value",
+      "actual": 0.026464676059589888,
+      "expected": 0.02646467605958987,
+      "relativeError": 6.55486381949574e-16,
+      "pass": true
+    },
+    {
+      "id": "student:100,1",
+      "field": "value",
+      "actual": 0.0031829927649082565,
+      "expected": 0.0031829927649082547,
+      "relativeError": 5.449976183112085e-16,
+      "pass": true
+    },
+    {
+      "id": "critical:0.9,1",
+      "field": "value",
+      "actual": 6.313751514675044,
+      "expected": 6.313751514800932,
+      "relativeError": 1.993880065700139e-11,
+      "pass": true
+    },
+    {
+      "id": "critical:0.95,1",
+      "field": "value",
+      "actual": 12.706204736174694,
+      "expected": 12.706204736432095,
+      "relativeError": 2.0257914679937088e-11,
+      "pass": true
+    },
+    {
+      "id": "critical:0.99,1",
+      "field": "value",
+      "actual": 63.656741162871526,
+      "expected": 63.65674116287399,
+      "relativeError": 3.8732477472873366e-14,
+      "pass": true
+    },
+    {
+      "id": "student:1e-8,2.5",
+      "field": "value",
+      "actual": 0.4999999963819128,
+      "expected": 0.4999999963819127,
+      "relativeError": 1.1102230326589241e-16,
+      "pass": true
+    },
+    {
+      "id": "student:0.2,2.5",
+      "field": "value",
+      "actual": 0.4283048420145127,
+      "expected": 0.42830484201451274,
+      "relativeError": 1.296066394443817e-16,
+      "pass": true
+    },
+    {
+      "id": "student:1,2.5",
+      "field": "value",
+      "actual": 0.20203051363913627,
+      "expected": 0.20203051363913677,
+      "relativeError": 2.4728955645467375e-15,
+      "pass": true
+    },
+    {
+      "id": "student:2,2.5",
+      "field": "value",
+      "actual": 0.07869574787898279,
+      "expected": 0.078695747878983,
+      "relativeError": 2.6452104812236145e-15,
+      "pass": true
+    },
+    {
+      "id": "student:12,2.5",
+      "field": "value",
+      "actual": 0.001418107515039161,
+      "expected": 0.0014181075150391613,
+      "relativeError": 1.529083177385974e-16,
+      "pass": true
+    },
+    {
+      "id": "student:100,2.5",
+      "field": "value",
+      "actual": 0.0000071916492116661895,
+      "expected": 0.000007191649211666181,
+      "relativeError": 1.1778006995672936e-15,
+      "pass": true
+    },
+    {
+      "id": "critical:0.9,2.5",
+      "field": "value",
+      "actual": 2.558218614135936,
+      "expected": 2.5582186141360017,
+      "relativeError": 2.5691785172162436e-14,
+      "pass": true
+    },
+    {
+      "id": "critical:0.95,2.5",
+      "field": "value",
+      "actual": 3.5746548420036826,
+      "expected": 3.5746548420118778,
+      "relativeError": 2.2925912125156796e-12,
+      "pass": true
+    },
+    {
+      "id": "critical:0.99,2.5",
+      "field": "value",
+      "actual": 7.163728138948784,
+      "expected": 7.163728138948776,
+      "relativeError": 1.1158443791076262e-15,
+      "pass": true
+    },
+    {
+      "id": "student:1e-8,30",
+      "field": "value",
+      "actual": 0.4999999960436782,
+      "expected": 0.4999999960436782,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "student:0.2,30",
+      "field": "value",
+      "actual": 0.4214150785296619,
+      "expected": 0.4214150785296623,
+      "relativeError": 9.220791528736287e-16,
+      "pass": true
+    },
+    {
+      "id": "student:1,30",
+      "field": "value",
+      "actual": 0.16265430771301326,
+      "expected": 0.16265430771301492,
+      "relativeError": 1.023849020879317e-14,
+      "pass": true
+    },
+    {
+      "id": "student:2,30",
+      "field": "value",
+      "actual": 0.0273125224814916,
+      "expected": 0.027312522481491554,
+      "relativeError": 1.6513601190062578e-15,
+      "pass": true
+    },
+    {
+      "id": "student:12,30",
+      "field": "value",
+      "actual": 2.7900927075996606e-13,
+      "expected": 2.7900927075996303e-13,
+      "relativeError": 1.0857079651144588e-14,
+      "pass": true
+    },
+    {
+      "id": "student:100,30",
+      "field": "value",
+      "actual": 9.92305898363516e-40,
+      "expected": 9.923058983635087e-40,
+      "relativeError": 7.397887625786483e-15,
+      "pass": true
+    },
+    {
+      "id": "critical:0.9,30",
+      "field": "value",
+      "actual": 1.6972608865939538,
+      "expected": 1.6972608865939574,
+      "relativeError": 2.09320423681597e-15,
+      "pass": true
+    },
+    {
+      "id": "critical:0.95,30",
+      "field": "value",
+      "actual": 2.0422724563012338,
+      "expected": 2.0422724563012373,
+      "relativeError": 1.7395884999765535e-15,
+      "pass": true
+    },
+    {
+      "id": "critical:0.99,30",
+      "field": "value",
+      "actual": 2.7499956535672263,
+      "expected": 2.7499956535670305,
+      "relativeError": 7.121587311959873e-14,
+      "pass": true
+    },
+    {
+      "id": "student:1e-8,500",
+      "field": "value",
+      "actual": 0.4999999960125714,
+      "expected": 0.4999999960125714,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "student:0.2,500",
+      "field": "value",
+      "actual": 0.420780948512767,
+      "expected": 0.42078094851278847,
+      "relativeError": 5.105462973650735e-14,
+      "pass": true
+    },
+    {
+      "id": "student:1,500",
+      "field": "value",
+      "actual": 0.15889710363021187,
+      "expected": 0.15889710363030426,
+      "relativeError": 5.814977687661689e-13,
+      "pass": true
+    },
+    {
+      "id": "student:2,500",
+      "field": "value",
+      "actual": 0.02302034138452085,
+      "expected": 0.0230203413845157,
+      "relativeError": 2.2365694716249232e-13,
+      "pass": true
+    },
+    {
+      "id": "student:12,500",
+      "field": "value",
+      "actual": 1.2432256392312357e-29,
+      "expected": 1.243225639230943e-29,
+      "relativeError": 2.354610779894608e-13,
+      "pass": true
+    },
+    {
+      "id": "student:100,500",
+      "field": "value",
+      "actual": 0,
+      "expected": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "critical:0.9,500",
+      "field": "value",
+      "actual": 1.6479068539285495,
+      "expected": 1.6479068539295045,
+      "relativeError": 5.795314483371971e-13,
+      "pass": true
+    },
+    {
+      "id": "critical:0.95,500",
+      "field": "value",
+      "actual": 1.964719837467436,
+      "expected": 1.9647198374673438,
+      "relativeError": 4.6901603621345645e-14,
+      "pass": true
+    },
+    {
+      "id": "critical:0.99,500",
+      "field": "value",
+      "actual": 2.5856978351420263,
+      "expected": 2.5856978351416706,
+      "relativeError": 1.3757038902823326e-13,
+      "pass": true
+    },
+    {
+      "id": "student:1e-8,19998",
+      "field": "value",
+      "actual": 0.49999999601062706,
+      "expected": 0.49999999601062706,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "student:0.2,19998",
+      "field": "value",
+      "actual": 0.4207413073676176,
+      "expected": 0.4207413073670411,
+      "relativeError": 1.370292877340161e-12,
+      "pass": true
+    },
+    {
+      "id": "student:1,19998",
+      "field": "value",
+      "actual": 0.15866130373140852,
+      "expected": 0.15866130372892587,
+      "relativeError": 1.5647501399161527e-11,
+      "pass": true
+    },
+    {
+      "id": "student:2,19998",
+      "field": "value",
+      "actual": 0.022756881654132432,
+      "expected": 0.022756881654236595,
+      "relativeError": 4.577217890444649e-12,
+      "pass": true
+    },
+    {
+      "id": "student:12,19998",
+      "field": "value",
+      "actual": 2.3075788992894586e-33,
+      "expected": 2.3075788993019208e-33,
+      "relativeError": 5.400544447632817e-12,
+      "pass": true
+    },
+    {
+      "id": "student:100,19998",
+      "field": "value",
+      "actual": 0,
+      "expected": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "critical:0.9,19998",
+      "field": "value",
+      "actual": 1.6449298265997632,
+      "expected": 1.6449298265797994,
+      "relativeError": 1.2136571458318163e-11,
+      "pass": true
+    },
+    {
+      "id": "critical:0.95,19998",
+      "field": "value",
+      "actual": 1.9600826170205239,
+      "expected": 1.9600826170220886,
+      "relativeError": 7.983073352714e-13,
+      "pass": true
+    },
+    {
+      "id": "critical:0.99,19998",
+      "field": "value",
+      "actual": 2.5760751776048725,
+      "expected": 2.5760751776068695,
+      "relativeError": 7.752371491545427e-13,
+      "pass": true
+    },
+    {
+      "id": "student:1e-8,40000",
+      "field": "value",
+      "actual": 0.49999999601060213,
+      "expected": 0.49999999601060213,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "student:0.2,40000",
+      "field": "value",
+      "actual": 0.42074079891400357,
+      "expected": 0.4207407989147642,
+      "relativeError": 1.8077966199916442e-12,
+      "pass": true
+    },
+    {
+      "id": "student:1,40000",
+      "field": "value",
+      "actual": 0.15865827854333425,
+      "expected": 0.15865827854660947,
+      "relativeError": 2.0643192802783845e-11,
+      "pass": true
+    },
+    {
+      "id": "student:2,40000",
+      "field": "value",
+      "actual": 0.022753506423887848,
+      "expected": 0.022753506423654056,
+      "relativeError": 1.027499445365928e-11,
+      "pass": true
+    },
+    {
+      "id": "student:12,40000",
+      "field": "value",
+      "actual": 2.0252956938217235e-33,
+      "expected": 2.0252956937979316e-33,
+      "relativeError": 1.1747404561558897e-11,
+      "pass": true
+    },
+    {
+      "id": "student:100,40000",
+      "field": "value",
+      "actual": 0,
+      "expected": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "critical:0.9,40000",
+      "field": "value",
+      "actual": 1.6448917220152457,
+      "expected": 1.6448917220678037,
+      "relativeError": 3.1952229609183015e-11,
+      "pass": true
+    },
+    {
+      "id": "critical:0.95,40000",
+      "field": "value",
+      "actual": 1.9600232930902455,
+      "expected": 1.9600232930849129,
+      "relativeError": 2.7206938053712864e-12,
+      "pass": true
+    },
+    {
+      "id": "critical:0.99,40000",
+      "field": "value",
+      "actual": 2.5759522227651797,
+      "expected": 2.575952222760782,
+      "relativeError": 1.7072581573084467e-12,
+      "pass": true
+    },
+    {
+      "id": "f:0.0001,1,1",
+      "field": "value",
+      "actual": 0.993634014470183,
+      "expected": 0.993634014470183,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "f:0.5,1,1",
+      "field": "value",
+      "actual": 0.6081734479693928,
+      "expected": 0.6081734479693929,
+      "relativeError": 1.8255039386083654e-16,
+      "pass": true
+    },
+    {
+      "id": "f:1,1,1",
+      "field": "value",
+      "actual": 0.5000000000000002,
+      "expected": 0.5000000000000001,
+      "relativeError": 2.2204460492503126e-16,
+      "pass": true
+    },
+    {
+      "id": "f:4,1,1",
+      "field": "value",
+      "actual": 0.29516723530086664,
+      "expected": 0.29516723530086664,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "f:100,1,1",
+      "field": "value",
+      "actual": 0.06345103486110716,
+      "expected": 0.06345103486110715,
+      "relativeError": 2.1871649277576977e-16,
+      "pass": true
+    },
+    {
+      "id": "f:0.0001,2,19",
+      "field": "value",
+      "actual": 0.9999000055260928,
+      "expected": 0.9999000055260928,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "f:0.5,2,19",
+      "field": "value",
+      "actual": 0.6142911382523013,
+      "expected": 0.6142911382523008,
+      "relativeError": 9.036619246891752e-16,
+      "pass": true
+    },
+    {
+      "id": "f:1,2,19",
+      "field": "value",
+      "actual": 0.38643451492560277,
+      "expected": 0.38643451492560255,
+      "relativeError": 5.745982730548278e-16,
+      "pass": true
+    },
+    {
+      "id": "f:4,2,19",
+      "field": "value",
+      "actual": 0.03549796440106301,
+      "expected": 0.03549796440106298,
+      "relativeError": 7.818920347668662e-16,
+      "pass": true
+    },
+    {
+      "id": "f:100,2,19",
+      "field": "value",
+      "actual": 8.202384394007099e-11,
+      "expected": 8.20238439400708e-11,
+      "relativeError": 2.2060141332583665e-15,
+      "pass": true
+    },
+    {
+      "id": "f:0.0001,7,19992",
+      "field": "value",
+      "actual": 0.999999999999931,
+      "expected": 0.999999999999931,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "f:0.5,7,19992",
+      "field": "value",
+      "actual": 0.8352115776797273,
+      "expected": 0.8352115776772333,
+      "relativeError": 2.986075707252417e-12,
+      "pass": true
+    },
+    {
+      "id": "f:1,7,19992",
+      "field": "value",
+      "actual": 0.4289163072255382,
+      "expected": 0.4289163072229718,
+      "relativeError": 5.983431966808796e-12,
+      "pass": true
+    },
+    {
+      "id": "f:4,7,19992",
+      "field": "value",
+      "actual": 0.00022137365735970906,
+      "expected": 0.0002213736573631058,
+      "relativeError": 1.534397198270513e-11,
+      "pass": true
+    },
+    {
+      "id": "f:100,7,19992",
+      "field": "value",
+      "actual": 2.5237196006680495e-144,
+      "expected": 2.523719600706136e-144,
+      "relativeError": 1.509135515265658e-11,
+      "pass": true
+    },
+    {
+      "id": "f:0.0001,40000,40000",
+      "field": "value",
+      "actual": 1,
+      "expected": 0.9999999999999999,
+      "relativeError": 1.1102230246251568e-16,
+      "pass": true
+    },
+    {
+      "id": "f:0.5,40000,40000",
+      "field": "value",
+      "actual": 1,
+      "expected": 0.9999999999999999,
+      "relativeError": 1.1102230246251568e-16,
+      "pass": true
+    },
+    {
+      "id": "f:1,40000,40000",
+      "field": "value",
+      "actual": 0.4999999999725534,
+      "expected": 0.4999999999983448,
+      "relativeError": 5.158284910339739e-11,
+      "pass": true
+    },
+    {
+      "id": "f:4,40000,40000",
+      "field": "value",
+      "actual": 0,
+      "expected": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "f:100,40000,40000",
+      "field": "value",
+      "actual": 0,
+      "expected": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "gamma:0.5,0.001",
+      "field": "value",
+      "actual": 0.9643294082703201,
+      "expected": 0.9643294082703201,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "gamma:0.5,0.5",
+      "field": "value",
+      "actual": 0.3173105078629138,
+      "expected": 0.31731050786291115,
+      "relativeError": 8.397248729788504e-15,
+      "pass": true
+    },
+    {
+      "id": "gamma:0.5,0.001",
+      "field": "value",
+      "actual": 0.9643294082703201,
+      "expected": 0.9643294082703201,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "gamma:0.5,1.2071067811865475",
+      "field": "value",
+      "actual": 0.1202383406568972,
+      "expected": 0.12023834065689722,
+      "relativeError": 1.1541898974982558e-16,
+      "pass": true
+    },
+    {
+      "id": "gamma:0.5,1.5",
+      "field": "value",
+      "actual": 0.0832645166635474,
+      "expected": 0.08326451666355052,
+      "relativeError": 3.750099540450638e-14,
+      "pass": true
+    },
+    {
+      "id": "gamma:1,0.001",
+      "field": "value",
+      "actual": 0.999000499833375,
+      "expected": 0.999000499833375,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "gamma:1,1",
+      "field": "value",
+      "actual": 0.36787944117144167,
+      "expected": 0.36787944117144245,
+      "relativeError": 2.1125293513627806e-15,
+      "pass": true
+    },
+    {
+      "id": "gamma:1,0.001",
+      "field": "value",
+      "actual": 0.999000499833375,
+      "expected": 0.999000499833375,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "gamma:1,2",
+      "field": "value",
+      "actual": 0.1353352832366128,
+      "expected": 0.1353352832366127,
+      "relativeError": 8.203500211279746e-16,
+      "pass": true
+    },
+    {
+      "id": "gamma:1,3",
+      "field": "value",
+      "actual": 0.04978706836786398,
+      "expected": 0.04978706836786395,
+      "relativeError": 5.574856388520417e-16,
+      "pass": true
+    },
+    {
+      "id": "gamma:8,0.001",
+      "field": "value",
+      "actual": 1,
+      "expected": 1,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "gamma:8,8",
+      "field": "value",
+      "actual": 0.452960809486998,
+      "expected": 0.4529608094869946,
+      "relativeError": 7.598210053174155e-15,
+      "pass": true
+    },
+    {
+      "id": "gamma:8,5.17157287525381",
+      "field": "value",
+      "actual": 0.8481046464175386,
+      "expected": 0.8481046464175377,
+      "relativeError": 1.0472509771663937e-15,
+      "pass": true
+    },
+    {
+      "id": "gamma:8,10.82842712474619",
+      "field": "value",
+      "actual": 0.154620836502116,
+      "expected": 0.15462083650211647,
+      "relativeError": 3.0516248400921882e-15,
+      "pass": true
+    },
+    {
+      "id": "gamma:8,24",
+      "field": "value",
+      "actual": 0.00004749991959948742,
+      "expected": 0.00004749991959948758,
+      "relativeError": 3.4238021294372903e-15,
+      "pass": true
+    },
+    {
+      "id": "gamma:200,0.001",
+      "field": "value",
+      "actual": 1,
+      "expected": 1,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "gamma:200,200",
+      "field": "value",
+      "actual": 0.490596581992812,
+      "expected": 0.4905965819927636,
+      "relativeError": 9.855391271996009e-14,
+      "pass": true
+    },
+    {
+      "id": "gamma:200,185.85786437626905",
+      "field": "value",
+      "actual": 0.8415570897100206,
+      "expected": 0.8415570897099912,
+      "relativeError": 3.4960088284331825e-14,
+      "pass": true
+    },
+    {
+      "id": "gamma:200,214.14213562373095",
+      "field": "value",
+      "actual": 0.15846324598600925,
+      "expected": 0.158463245986027,
+      "relativeError": 1.1209898095593007e-13,
+      "pass": true
+    },
+    {
+      "id": "gamma:200,600",
+      "field": "value",
+      "actual": 7.14537027953005e-81,
+      "expected": 7.145370279530864e-81,
+      "relativeError": 1.1387448356265264e-13,
+      "pass": true
+    },
+    {
+      "id": "gamma:40000,0.001",
+      "field": "value",
+      "actual": 1,
+      "expected": 1,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "gamma:40000,40000",
+      "field": "value",
+      "actual": 0.49933509615456717,
+      "expected": 0.49933509610698834,
+      "relativeError": 9.528436942618128e-11,
+      "pass": true
+    },
+    {
+      "id": "gamma:40000,39800",
+      "field": "value",
+      "actual": 0.8413457578858419,
+      "expected": 0.841345757878,
+      "relativeError": 9.320589325384083e-12,
+      "pass": true
+    },
+    {
+      "id": "gamma:40000,40200",
+      "field": "value",
+      "actual": 0.1586542492873346,
+      "expected": 0.15865424929160393,
+      "relativeError": 2.690967878063862e-11,
+      "pass": true
+    },
+    {
+      "id": "gamma:40000,120000",
+      "field": "value",
+      "actual": 0,
+      "expected": 0,
+      "relativeError": 0,
+      "pass": true
+    }
+  ]
+}

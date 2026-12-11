@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-10",
+  "browser": "159.0.8154.6",
+  "records": [
+    {
+      "path": "/",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/about",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/docs",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/privacy",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/dataset-doctor",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/visualization-studio",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/bias-explorer",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/statistics-lab",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/evidence-checker",
+      "skipLink": true,
+      "mainFocus": true
+    },
+    {
+      "path": "/research-readiness",
+      "skipLink": true,
+      "mainFocus": true
+    }
+  ],
+  "mobileMenu": {
+    "keyboardOpen": true,
+    "escapeCloses": true,
+    "focusReturned": true
+  },
+  "normalFixtureHidden": true
+}

@@ -1,0 +1,1261 @@
+{
+  "date": "2026-12-10",
+  "browser": "159.0.8154.6",
+  "scope": "Supplemental numeric-control maxima and 80-entry journal stress; UI automation and debounce included, main-page CPU emulation only.",
+  "runs": [
+    {
+      "cpuRate": 1,
+      "experiments": [
+        {
+          "title": "Simpson’s paradox",
+          "parameters": [
+            {
+              "id": "bias-control-n",
+              "value": "400",
+              "max": "400"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-share",
+              "value": "90",
+              "max": "90"
+            },
+            {
+              "id": "bias-control-share-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-separation",
+              "value": "6",
+              "max": "6"
+            },
+            {
+              "id": "bias-control-separation-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-slope",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-slope-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noise",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-noise-help",
+              "max": null
+            }
+          ],
+          "samples": [387.7561660000001, 408.36245800000006, 394.96304199999986]
+        },
+        {
+          "title": "Sampling bias",
+          "parameters": [
+            {
+              "id": "bias-control-method",
+              "value": "Unequal weights",
+              "max": null
+            },
+            {
+              "id": "bias-control-method-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-n",
+              "value": "1000",
+              "max": "1000"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-weight",
+              "value": "5",
+              "max": "5"
+            },
+            {
+              "id": "bias-control-weight-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-gap",
+              "value": "60",
+              "max": "60"
+            },
+            {
+              "id": "bias-control-gap-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-trials",
+              "value": "400",
+              "max": "400"
+            },
+            {
+              "id": "bias-control-trials-help",
+              "max": null
+            }
+          ],
+          "samples": [380.67808300000024, 368.118958, 365.48683299999993]
+        },
+        {
+          "title": "Confounding variables",
+          "parameters": [
+            {
+              "id": "bias-control-n",
+              "value": "400",
+              "max": "400"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-share",
+              "value": "90",
+              "max": "90"
+            },
+            {
+              "id": "bias-control-share-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-delta",
+              "value": "6",
+              "max": "6"
+            },
+            {
+              "id": "bias-control-delta-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-gamma",
+              "value": "10",
+              "max": "10"
+            },
+            {
+              "id": "bias-control-gamma-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-beta",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-beta-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noiseX",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-noiseX-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noiseY",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-noiseY-help",
+              "max": null
+            }
+          ],
+          "samples": [387.171292, 405.8790419999996, 382.2692500000003]
+        },
+        {
+          "title": "Correlation & causation",
+          "parameters": [
+            {
+              "id": "bias-control-n",
+              "value": "400",
+              "max": "400"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-model",
+              "value": "Direct effect",
+              "max": null
+            },
+            {
+              "id": "bias-control-model-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-a",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-a-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noise",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-noise-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-dose",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-dose-help",
+              "max": null
+            }
+          ],
+          "samples": [383.8655409999992, 405.49304200000006, 383.36812499999996]
+        },
+        {
+          "title": "Outlier sensitivity",
+          "parameters": [
+            {
+              "id": "bias-control-n",
+              "value": "200",
+              "max": "200"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-slope",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-slope-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noise",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-noise-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-included",
+              "value": "Removed",
+              "max": null
+            },
+            {
+              "id": "bias-control-included-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-x",
+              "value": "20",
+              "max": "20"
+            },
+            {
+              "id": "bias-control-x-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-y",
+              "value": "30",
+              "max": "30"
+            },
+            {
+              "id": "bias-control-y-help",
+              "max": null
+            }
+          ],
+          "samples": [396.87837500000023, 407.8928329999999, 379.7389999999996]
+        },
+        {
+          "title": "Misleading visualizations",
+          "parameters": [
+            {
+              "id": "bias-control-mode",
+              "value": "Selective observations",
+              "max": null
+            },
+            {
+              "id": "bias-control-mode-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-baseline",
+              "value": "95",
+              "max": "95"
+            },
+            {
+              "id": "bias-control-baseline-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-span",
+              "value": "200",
+              "max": "200"
+            },
+            {
+              "id": "bias-control-span-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-bins",
+              "value": "30",
+              "max": "30"
+            },
+            {
+              "id": "bias-control-bins-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-order",
+              "value": "Value descending",
+              "max": null
+            },
+            {
+              "id": "bias-control-order-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-cut",
+              "value": "60",
+              "max": "60"
+            },
+            {
+              "id": "bias-control-cut-help",
+              "max": null
+            }
+          ],
+          "samples": [388.95387500000106, 407.0413750000007, 378.8222079999996]
+        },
+        {
+          "title": "Missing-data bias",
+          "parameters": [
+            {
+              "id": "bias-control-mechanism",
+              "value": "MNAR",
+              "max": null
+            },
+            {
+              "id": "bias-control-mechanism-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-rate",
+              "value": "100",
+              "max": "100"
+            },
+            {
+              "id": "bias-control-rate-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-strength",
+              "value": "1",
+              "max": "1"
+            },
+            {
+              "id": "bias-control-strength-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-gap",
+              "value": "60",
+              "max": "60"
+            },
+            {
+              "id": "bias-control-gap-help",
+              "max": null
+            }
+          ],
+          "samples": [398.24895800000013, 381.9016249999986, 386.23095900000044]
+        },
+        {
+          "title": "P-hacking & multiple testing",
+          "parameters": [
+            {
+              "id": "bias-control-tests",
+              "value": "200",
+              "max": "200"
+            },
+            {
+              "id": "bias-control-tests-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-alpha",
+              "value": "1",
+              "max": "1"
+            },
+            {
+              "id": "bias-control-alpha-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-trials",
+              "value": "2000",
+              "max": "2000"
+            },
+            {
+              "id": "bias-control-trials-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-dependence",
+              "value": "Perfectly shared",
+              "max": null
+            },
+            {
+              "id": "bias-control-dependence-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-reporting",
+              "value": "Only minimum p",
+              "max": null
+            },
+            {
+              "id": "bias-control-reporting-help",
+              "max": null
+            }
+          ],
+          "samples": [388.1552920000013, 390.11175000000003, 380.1803749999999]
+        }
+      ],
+      "workerRecords": [
+        {
+          "id": "simpson",
+          "ms": 12.600000001490116,
+          "error": null
+        },
+        {
+          "id": "simpson",
+          "ms": 8.200000002980232,
+          "error": null
+        },
+        {
+          "id": "simpson",
+          "ms": 12.700000002980232,
+          "error": null
+        },
+        {
+          "id": "simpson",
+          "ms": 13.600000001490116,
+          "error": null
+        },
+        {
+          "id": "sampling",
+          "ms": 66,
+          "error": null
+        },
+        {
+          "id": "sampling",
+          "ms": 162.39999999850988,
+          "error": null
+        },
+        {
+          "id": "sampling",
+          "ms": 166.79999999701977,
+          "error": null
+        },
+        {
+          "id": "sampling",
+          "ms": 167.5,
+          "error": null
+        },
+        {
+          "id": "confounding",
+          "ms": 7.399999998509884,
+          "error": null
+        },
+        {
+          "id": "confounding",
+          "ms": 10.700000002980232,
+          "error": null
+        },
+        {
+          "id": "confounding",
+          "ms": 16.799999997019768,
+          "error": null
+        },
+        {
+          "id": "confounding",
+          "ms": 17.400000005960464,
+          "error": null
+        },
+        {
+          "id": "causation",
+          "ms": 9.299999997019768,
+          "error": null
+        },
+        {
+          "id": "causation",
+          "ms": 11.699999995529652,
+          "error": null
+        },
+        {
+          "id": "causation",
+          "ms": 13,
+          "error": null
+        },
+        {
+          "id": "causation",
+          "ms": 13.5,
+          "error": null
+        },
+        {
+          "id": "outlier",
+          "ms": 10.300000004470348,
+          "error": null
+        },
+        {
+          "id": "outlier",
+          "ms": 9.600000001490116,
+          "error": null
+        },
+        {
+          "id": "outlier",
+          "ms": 13.400000005960464,
+          "error": null
+        },
+        {
+          "id": "outlier",
+          "ms": 12.899999998509884,
+          "error": null
+        },
+        {
+          "id": "misleading",
+          "ms": 8.600000001490116,
+          "error": null
+        },
+        {
+          "id": "misleading",
+          "ms": 6.800000004470348,
+          "error": null
+        },
+        {
+          "id": "misleading",
+          "ms": 9.099999994039536,
+          "error": null
+        },
+        {
+          "id": "misleading",
+          "ms": 8.800000004470348,
+          "error": null
+        },
+        {
+          "id": "missing",
+          "ms": 14.5,
+          "error": null
+        },
+        {
+          "id": "missing",
+          "ms": 10.800000004470348,
+          "error": null
+        },
+        {
+          "id": "missing",
+          "ms": 12.5,
+          "error": null
+        },
+        {
+          "id": "missing",
+          "ms": 12.199999995529652,
+          "error": null
+        },
+        {
+          "id": "multiple",
+          "ms": 8.899999998509884,
+          "error": null
+        },
+        {
+          "id": "multiple",
+          "ms": 10.299999997019768,
+          "error": null
+        },
+        {
+          "id": "multiple",
+          "ms": 13.5,
+          "error": null
+        },
+        {
+          "id": "multiple",
+          "ms": 14.400000005960464,
+          "error": null
+        }
+      ],
+      "journal": {
+        "initial": 0,
+        "final": 80,
+        "entryCharacters": 2000,
+        "fillWallMs": 2677.114667,
+        "previewMs": [73.84137499999997, 83.26749999999993, 81.42433300000084],
+        "export": {
+          "ms": 43.6729579999992,
+          "bytes": 331172
+        },
+        "reportTopLevelKeys": [
+          "schemaVersion",
+          "reportVersion",
+          "generatedAt",
+          "mode",
+          "disclosure",
+          "project",
+          "computed",
+          "assessment",
+          "reflections",
+          "presentation",
+          "alignment",
+          "manifest"
+        ]
+      }
+    },
+    {
+      "cpuRate": 4,
+      "experiments": [
+        {
+          "title": "Simpson’s paradox",
+          "parameters": [
+            {
+              "id": "bias-control-n",
+              "value": "400",
+              "max": "400"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-share",
+              "value": "90",
+              "max": "90"
+            },
+            {
+              "id": "bias-control-share-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-separation",
+              "value": "6",
+              "max": "6"
+            },
+            {
+              "id": "bias-control-separation-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-slope",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-slope-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noise",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-noise-help",
+              "max": null
+            }
+          ],
+          "samples": [401.63337500000125, 398.46199999999953, 379.6878749999996]
+        },
+        {
+          "title": "Sampling bias",
+          "parameters": [
+            {
+              "id": "bias-control-method",
+              "value": "Unequal weights",
+              "max": null
+            },
+            {
+              "id": "bias-control-method-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-n",
+              "value": "1000",
+              "max": "1000"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-weight",
+              "value": "5",
+              "max": "5"
+            },
+            {
+              "id": "bias-control-weight-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-gap",
+              "value": "60",
+              "max": "60"
+            },
+            {
+              "id": "bias-control-gap-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-trials",
+              "value": "400",
+              "max": "400"
+            },
+            {
+              "id": "bias-control-trials-help",
+              "max": null
+            }
+          ],
+          "samples": [388.02879199999734, 380.275958000002, 381.9850000000006]
+        },
+        {
+          "title": "Confounding variables",
+          "parameters": [
+            {
+              "id": "bias-control-n",
+              "value": "400",
+              "max": "400"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-share",
+              "value": "90",
+              "max": "90"
+            },
+            {
+              "id": "bias-control-share-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-delta",
+              "value": "6",
+              "max": "6"
+            },
+            {
+              "id": "bias-control-delta-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-gamma",
+              "value": "10",
+              "max": "10"
+            },
+            {
+              "id": "bias-control-gamma-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-beta",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-beta-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noiseX",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-noiseX-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noiseY",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-noiseY-help",
+              "max": null
+            }
+          ],
+          "samples": [398.00025000000096, 395.6784579999985, 383.1803749999999]
+        },
+        {
+          "title": "Correlation & causation",
+          "parameters": [
+            {
+              "id": "bias-control-n",
+              "value": "400",
+              "max": "400"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-model",
+              "value": "Direct effect",
+              "max": null
+            },
+            {
+              "id": "bias-control-model-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-a",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-a-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noise",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-noise-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-dose",
+              "value": "3",
+              "max": "3"
+            },
+            {
+              "id": "bias-control-dose-help",
+              "max": null
+            }
+          ],
+          "samples": [391.27654099999927, 399.04595800000243, 387.34370800000033]
+        },
+        {
+          "title": "Outlier sensitivity",
+          "parameters": [
+            {
+              "id": "bias-control-n",
+              "value": "200",
+              "max": "200"
+            },
+            {
+              "id": "bias-control-n-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-slope",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-slope-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-noise",
+              "value": "2",
+              "max": "2"
+            },
+            {
+              "id": "bias-control-noise-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-included",
+              "value": "Removed",
+              "max": null
+            },
+            {
+              "id": "bias-control-included-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-x",
+              "value": "20",
+              "max": "20"
+            },
+            {
+              "id": "bias-control-x-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-y",
+              "value": "30",
+              "max": "30"
+            },
+            {
+              "id": "bias-control-y-help",
+              "max": null
+            }
+          ],
+          "samples": [391.11266700000124, 402.8814999999995, 384.877790999999]
+        },
+        {
+          "title": "Misleading visualizations",
+          "parameters": [
+            {
+              "id": "bias-control-mode",
+              "value": "Selective observations",
+              "max": null
+            },
+            {
+              "id": "bias-control-mode-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-baseline",
+              "value": "95",
+              "max": "95"
+            },
+            {
+              "id": "bias-control-baseline-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-span",
+              "value": "200",
+              "max": "200"
+            },
+            {
+              "id": "bias-control-span-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-bins",
+              "value": "30",
+              "max": "30"
+            },
+            {
+              "id": "bias-control-bins-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-order",
+              "value": "Value descending",
+              "max": null
+            },
+            {
+              "id": "bias-control-order-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-cut",
+              "value": "60",
+              "max": "60"
+            },
+            {
+              "id": "bias-control-cut-help",
+              "max": null
+            }
+          ],
+          "samples": [389.59587499999907, 384.65529100000276, 384.01387500000055]
+        },
+        {
+          "title": "Missing-data bias",
+          "parameters": [
+            {
+              "id": "bias-control-mechanism",
+              "value": "MNAR",
+              "max": null
+            },
+            {
+              "id": "bias-control-mechanism-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-rate",
+              "value": "100",
+              "max": "100"
+            },
+            {
+              "id": "bias-control-rate-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-strength",
+              "value": "1",
+              "max": "1"
+            },
+            {
+              "id": "bias-control-strength-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-gap",
+              "value": "60",
+              "max": "60"
+            },
+            {
+              "id": "bias-control-gap-help",
+              "max": null
+            }
+          ],
+          "samples": [401.43595899999855, 376.28354200000103, 384.57695799999783]
+        },
+        {
+          "title": "P-hacking & multiple testing",
+          "parameters": [
+            {
+              "id": "bias-control-tests",
+              "value": "200",
+              "max": "200"
+            },
+            {
+              "id": "bias-control-tests-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-alpha",
+              "value": "1",
+              "max": "1"
+            },
+            {
+              "id": "bias-control-alpha-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-trials",
+              "value": "2000",
+              "max": "2000"
+            },
+            {
+              "id": "bias-control-trials-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-dependence",
+              "value": "Perfectly shared",
+              "max": null
+            },
+            {
+              "id": "bias-control-dependence-help",
+              "max": null
+            },
+            {
+              "id": "bias-control-reporting",
+              "value": "Only minimum p",
+              "max": null
+            },
+            {
+              "id": "bias-control-reporting-help",
+              "max": null
+            }
+          ],
+          "samples": [393.85725000000093, 375.8351249999978, 384.0751249999994]
+        }
+      ],
+      "workerRecords": [
+        {
+          "id": "simpson",
+          "ms": 4.899999998509884,
+          "error": null
+        },
+        {
+          "id": "simpson",
+          "ms": 5.5,
+          "error": null
+        },
+        {
+          "id": "simpson",
+          "ms": 5.199999995529652,
+          "error": null
+        },
+        {
+          "id": "simpson",
+          "ms": 4.899999998509884,
+          "error": null
+        },
+        {
+          "id": "sampling",
+          "ms": 37.600000001490116,
+          "error": null
+        },
+        {
+          "id": "sampling",
+          "ms": 148.70000000298023,
+          "error": null
+        },
+        {
+          "id": "sampling",
+          "ms": 148.10000000149012,
+          "error": null
+        },
+        {
+          "id": "sampling",
+          "ms": 148.10000000149012,
+          "error": null
+        },
+        {
+          "id": "confounding",
+          "ms": 4.299999997019768,
+          "error": null
+        },
+        {
+          "id": "confounding",
+          "ms": 6.5,
+          "error": null
+        },
+        {
+          "id": "confounding",
+          "ms": 7.399999998509884,
+          "error": null
+        },
+        {
+          "id": "confounding",
+          "ms": 6.800000004470348,
+          "error": null
+        },
+        {
+          "id": "causation",
+          "ms": 4,
+          "error": null
+        },
+        {
+          "id": "causation",
+          "ms": 5.700000002980232,
+          "error": null
+        },
+        {
+          "id": "causation",
+          "ms": 5.199999995529652,
+          "error": null
+        },
+        {
+          "id": "causation",
+          "ms": 4.5,
+          "error": null
+        },
+        {
+          "id": "outlier",
+          "ms": 4.100000001490116,
+          "error": null
+        },
+        {
+          "id": "outlier",
+          "ms": 5,
+          "error": null
+        },
+        {
+          "id": "outlier",
+          "ms": 4.899999998509884,
+          "error": null
+        },
+        {
+          "id": "outlier",
+          "ms": 4.299999997019768,
+          "error": null
+        },
+        {
+          "id": "misleading",
+          "ms": 4.100000001490116,
+          "error": null
+        },
+        {
+          "id": "misleading",
+          "ms": 3.399999998509884,
+          "error": null
+        },
+        {
+          "id": "misleading",
+          "ms": 4,
+          "error": null
+        },
+        {
+          "id": "misleading",
+          "ms": 3,
+          "error": null
+        },
+        {
+          "id": "missing",
+          "ms": 6.5,
+          "error": null
+        },
+        {
+          "id": "missing",
+          "ms": 5.699999995529652,
+          "error": null
+        },
+        {
+          "id": "missing",
+          "ms": 4.699999995529652,
+          "error": null
+        },
+        {
+          "id": "missing",
+          "ms": 4.9000000059604645,
+          "error": null
+        },
+        {
+          "id": "multiple",
+          "ms": 4,
+          "error": null
+        },
+        {
+          "id": "multiple",
+          "ms": 6.199999995529652,
+          "error": null
+        },
+        {
+          "id": "multiple",
+          "ms": 5,
+          "error": null
+        },
+        {
+          "id": "multiple",
+          "ms": 5.699999995529652,
+          "error": null
+        }
+      ],
+      "journal": {
+        "initial": 0,
+        "final": 80,
+        "entryCharacters": 2000,
+        "fillWallMs": 5463.119124999997,
+        "previewMs": [133.783417000006, 166.75641599999653, 133.52962500000285],
+        "export": {
+          "ms": 55.18245800000295,
+          "bytes": 331172
+        },
+        "reportTopLevelKeys": [
+          "schemaVersion",
+          "reportVersion",
+          "generatedAt",
+          "mode",
+          "disclosure",
+          "project",
+          "computed",
+          "assessment",
+          "reflections",
+          "presentation",
+          "alignment",
+          "manifest"
+        ]
+      }
+    }
+  ]
+}

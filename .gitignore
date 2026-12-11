@@ -1,0 +1,60 @@
+# macOS / editors
+.DS_Store
+._*
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# Dependencies and generated application output
+node_modules/
+.pnp.*
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+.netlify/
+
+# Tests / tooling
+playwright-report/
+test-results/
+blob-report/
+.nyc_output/
+.eslintcache
+.cache/
+.npm/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Secrets: no environment variables are needed in Phase 0
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local research downloads, scratch work, and private data
+/work/
+/tmp/
+/private-data/
+/uploads/
+/reports/
+/exports/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Example CSVs belong in public/datasets only after provenance review.
+# Do not blanket-ignore CSV or JSON: intentional fixtures must remain reviewable.
