@@ -18,3 +18,5 @@ Original SVG marks and UI illustrations are repository-created code; system font
 The project name and marks do not imply endorsement; the source license grants no third-party trademark rights. Substantial AI-assisted implementation is acknowledged rather than described as unaided authorship. No claim of exclusive human authorship in wholly generated material is made.
 
 This release publishes source, tests, documentation and the listed data. It excludes `node_modules`, generated builds, native binaries, browser engines, private history, backups and private audit diagnostics. Actual Linux/server/browser/native distributions require their own matching upstream notices and any applicable source/relinking obligations. This source publication does not clear those artifacts or authorize deployment. See [release requirements](docs/release/RELEASE_REQUIREMENTS.md).
+
+Hosted copies in `public/legal/` retain the respective terms of their source license/notice files. `THIRD_PARTY_NOTICES.txt` includes the 207 preserved upstream legal texts; aggregation does not relicense them.

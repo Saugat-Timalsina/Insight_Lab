@@ -5,3 +5,6 @@ docs/release/third-party/*.txt -text -whitespace
 # Canonical license texts retain their exact upstream bytes.
 LICENSE -text -whitespace
 LICENSES/*.txt -text -whitespace
+
+# Hosted legal copies preserve upstream bytes, including trailing whitespace.
+public/legal/*.txt -text -whitespace
