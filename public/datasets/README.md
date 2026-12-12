@@ -1,6 +1,6 @@
 # Original synthetic teaching datasets
 
-All observations are fictional, hand-authored for InsightLab on 2026-12-08. Sidecar `.provenance.json` files record creator, construction, codebook, units, row counts, teaching purpose and limitations. No observed student records or third-party datasets are included. The project license decision remains pending; no separate license grant is implied.
+All observations are fictional, hand-authored for InsightLab on 2026-12-08. Sidecar `.provenance.json` files record creator, construction, codebook, units, row counts, teaching purpose and limitations. No observed student records or third-party datasets are included. These original synthetic CSVs are released under [CC0-1.0](../../LICENSES/CC0-1.0.txt). The codebooks and provenance descriptions are CC-BY-4.0; see [exact scopes](../../LICENSE_SCOPE.md).
 
 | CSV                       | Shape  | Intentional characteristics                                                                       |
 | ------------------------- | ------ | ------------------------------------------------------------------------------------------------- |

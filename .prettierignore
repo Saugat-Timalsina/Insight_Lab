@@ -6,3 +6,9 @@ out
 coverage
 playwright-report
 test-results
+
+# Preserve canonical and upstream legal texts byte-for-byte.
+LICENSE
+NOTICE
+LICENSES/
+docs/release/third-party/*.txt

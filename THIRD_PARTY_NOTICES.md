@@ -1,6 +1,6 @@
 # Third-party notices and distribution inventory
 
-Prepared for the intended [InsightLab repository](https://github.com/Saugat-Timalsina/Insight_Lab). This file does not grant a license to InsightLab. Project and synthetic-data licenses remain owner decisions.
+Prepared for the intended [InsightLab repository](https://github.com/Saugat-Timalsina/Insight_Lab). This file preserves upstream terms. Original-material licenses are specified in [LICENSE_SCOPE.md](LICENSE_SCOPE.md); they do not replace these upstream terms.
 
 ## Direct dependencies
 
@@ -40,6 +40,6 @@ caniuse-lite data is CC-BY-4.0 (Browserslist/caniuse project contributors; upstr
 
 ## Application assets and educational sources
 
-System font stacks (Arial/Helvetica/system monospace) are referenced; no font binary is bundled. Local SVG icons, brand illustration and diagrams are repo-authored code; no imported icon/font/image pack was found. Owner must confirm rights and AI-assistance provenance; file presence is not authorship proof. Screenshots depict original synthetic fixtures and this application.
+System font stacks (Arial/Helvetica/system monospace) are referenced; no font binary is bundled. Local SVG icons, brand illustration and diagrams are repo-authored code; no imported icon/font/image pack was found. Repository history, construction records and the owner's independent-project authorization support original-material provenance; substantial AI assistance is disclosed. File presence alone is not authorship proof. Screenshots depict original synthetic fixtures and this application.
 
-Three bundled CSVs have original-construction codebooks under public/datasets; their release license is explicitly pending. The isolated shade project is a formula-generated demo. Mathematical references and DataJam links are citations, not redistributed course PDFs, endorsements or an official rubric. Do not copy linked teaching materials or logos into a release without permission. Current season/rubric remains unverified. See [license review](docs/release/LICENSE_REVIEW.md) for owner questions.
+Three bundled CSVs have original-construction codebooks under public/datasets and are CC0-1.0 within the explicit data scope. The isolated shade project is a formula-generated demo. Mathematical references and DataJam links are citations, not redistributed course PDFs, endorsements or an official rubric. Do not copy linked teaching materials or logos into a release without permission. Current season/rubric remains unverified. See [license review](docs/release/LICENSE_REVIEW.md) for the source/binary distribution boundary.

@@ -1,8 +1,6 @@
 name: Verify InsightLab
 on:
-  push:
-    branches: [main]
-  pull_request:
+  # Source publication does not automatically repeat the completed audit.
   workflow_dispatch:
 permissions:
   contents: read

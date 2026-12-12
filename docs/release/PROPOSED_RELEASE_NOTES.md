@@ -1,7 +1,9 @@
-# Proposed v0.1.0-beta notes — unpublished draft
+# v0.1.0-beta source release
 
-InsightLab connects six deterministic learning workspaces: local Dataset Doctor, six-chart Studio, eight Bias lessons, eight Statistics workflows,30-rule Evidence Checker and24-criterion Research Readiness. It uses browser workers and session-only state, with explicit local exports and contextual stale-result handling. No accounts, AI API or dataset upload endpoint.
+Independent, AI-assisted educational portfolio project maintained by Saugat Timalsina; inspired by public DataJam resources, not commissioned by or officially endorsed by The DataJam.
 
-Phase 8 engineering audit corrected eight findings and added independent numerical/lifecycle regressions. Phase 9A prepares headers, distribution notices, verification-only CI and review/pilot materials. Historical Phase 9A checks are in PHASE_9A_REPORT; the DEVELOPMENT_LOG records the separately sanitized local candidate. No GitHub CI or public deployment has run.
+Six deterministic workspaces are preserved: Dataset Doctor, Visualization Studio, Bias Explorer, Statistics Lab, Evidence Checker and Research Readiness. Uploaded data and learner text remain in browser memory, with explicit local exports and no accounts, analytics or learner AI service.
 
-Limits: supported source caps, conservative inference, heuristic diagnostics, structured assertions rather than free-text understanding, session loss on refresh and sensitive intentional downloads. No scientific/educational-effectiveness, institutional or complete accessibility/security certification. A8-08/A8-09 and device/expert/owner gates remain open. Intended repository is https://github.com/Saugat-Timalsina/Insight_Lab; it was empty at preparation. Remove draft status only after separate owner approval and satisfied applicable requirements. No tag or release was created.
+Original code is Apache-2.0, original documentation/screenshots CC-BY-4.0 and specifically listed synthetic data CC0-1.0. [Scopes/provenance](../../LICENSE_SCOPE.md) and [upstream notices](../../THIRD_PARTY_NOTICES.md) govern their respective material. This is a sanitized source lineage; complete private development history and backups are not published.
+
+Historical engineering checks remain documented in the existing audit reports. Publication uses essential changed-file/notice/link/identity/source-safety verification, not another engineering audit. No GitHub CI result, deployed service, educator approval, complete accessibility validation or scientific-validity certification is claimed. Deployment, actual binary notices, physical-device/AT and educator review remain separate gates. No hosted launch or paid service is authorized.

@@ -4,7 +4,7 @@
   "synthetic": true,
   "creator": "Saugat Timalsina / InsightLab",
   "created": "2026-12-08",
-  "license": "Release license pending; original synthetic data, no third-party source.",
+  "license": "CC0-1.0",
   "source": "Original synthetic construction; no observed people or places.",
   "description": "24 invented garden plots; complete observations, three equally sized groups, dates and protected plot labels.",
   "construction": "Hand-authored formula: i=1..24; sunlight=4+(i mod 6)*0.5; water=2+(i mod 4)*0.25; height=15+(7i mod 25).",

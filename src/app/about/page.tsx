@@ -36,15 +36,17 @@ export default function About() {
         </p>
         <h2>Built with care, in the open</h2>
         <p>
-          The intention is to release a maintainable open-source platform. A license has
-          not yet been selected and no public release has been made. This is an
-          independent portfolio project; academic submission requires explicit instructor
-          permission for AI-assisted development.
+          InsightLab is an independent personal educational portfolio project developed
+          with substantial AI assistance. The v0.1.0-beta source release uses Apache 2.0
+          for original software, with separate documentation and synthetic-data terms.
+          Academic submission requires explicit instructor permission for AI-assisted
+          development.
         </p>
         <p>
-          InsightLab is not affiliated with or endorsed by The DataJam. Public educational
-          resources informed discovery, but the project does not issue official grades,
-          awards, or certifications.
+          Public DataJam resources inspired the project, which was not commissioned by,
+          affiliated with, or officially endorsed by The DataJam. Voluntary inclusion in
+          an educational resource list would not imply endorsement. The project does not
+          issue official grades, awards, or certifications.
         </p>
         <h2>Where things stand</h2>
         <p>

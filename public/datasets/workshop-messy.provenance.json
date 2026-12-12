@@ -4,7 +4,7 @@
   "synthetic": true,
   "creator": "Saugat Timalsina / InsightLab",
   "created": "2026-12-08",
-  "license": "Release license pending; original synthetic data, no third-party source.",
+  "license": "CC0-1.0",
   "source": "Original synthetic construction; no observed people or places.",
   "description": "16 invented records; two duplicate excess rows, blanks, literal NA, spaced values, and mixed rating/minutes fields.",
   "construction": "Hand-authored 14 distinct fictional records with two exact repeated rows.",

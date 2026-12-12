@@ -1,0 +1,19 @@
+InsightLab v0.1.0-beta
+Copyright 2026 Saugat Timalsina, for eligible original contributions.
+Maintainer: Saugat Timalsina
+Repository: https://github.com/Saugat-Timalsina/Insight_Lab
+
+Independent personal educational portfolio project, developed with substantial
+AI assistance. Statistics, simulations and reasoning engines are deterministic;
+the application does not provide AI-generated research answers.
+
+Original software: Apache-2.0 (LICENSE).
+Original documentation and application screenshots: CC-BY-4.0.
+Specifically identified original synthetic data: CC0-1.0.
+Exact scopes and exclusions: LICENSE_SCOPE.md.
+Preserve applicable third-party licenses, notices and attribution listed in
+THIRD_PARTY_NOTICES.md and docs/release/third-party/.
+
+Inspired by public DataJam resources; not commissioned by, affiliated with,
+or endorsed by The DataJam. No official grade, certification, educator approval
+or third-party trademark permission is implied.

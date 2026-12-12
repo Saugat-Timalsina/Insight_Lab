@@ -2,9 +2,9 @@
 
 **Think critically. Analyze confidently.**
 
-A research and data-literacy portfolio project by **Saugat Timalsina**, developed with substantial AI-assisted implementation. The application's statistics, simulations and reasoning engines are deterministic; it is not an AI answer generator.
+An independent personal research and data-literacy portfolio project by **Saugat Timalsina**, developed with substantial AI assistance. Inspired by public DataJam resources, it was not commissioned by The DataJam and has no official affiliation or endorsement. The application's statistics, simulations and reasoning engines are deterministic; it is not an AI answer generator.
 
-Intended official repository: [Saugat-Timalsina/Insight_Lab](https://github.com/Saugat-Timalsina/Insight_Lab). **v0.1.0-beta local candidate; publication pending owner approval.** The public destination was empty when last checked during Phase 9A; it has not been rechecked for publication. No deployed service, project license, passing GitHub CI badge or educator approval is claimed.
+Repository: [Saugat-Timalsina/Insight_Lab](https://github.com/Saugat-Timalsina/Insight_Lab). **v0.1.0-beta source release.** Original code is Apache-2.0; original documentation is CC-BY-4.0; specifically listed synthetic data is CC0-1.0. See [exact scopes and provenance](LICENSE_SCOPE.md). No deployed service, passing GitHub CI badge or educator approval is claimed.
 
 ![InsightLab landing page](docs/release/images/home-desktop.png)
 
@@ -69,7 +69,7 @@ Missing/invalid inclusion, pairing, Type7 quartiles, display samples and unsuppo
 
 ## Verification and audit status
 
-Phase 8 independently reproduced the baseline, fixed eight findings, and recorded **718 unit passes, 252 browser passes /3 intentional fixture skips**, 283 new scalar reference comparisons within tolerance, all 30 rules/all 24 criteria reviewed. Phase 9A adds production-header/static-host checks; current commands/results are recorded in the [release report](docs/release/PHASE_9A_REPORT.md). CI is prepared locally and has **not run on GitHub**.
+Phase 8 independently reproduced the baseline, fixed eight findings, and recorded **718 unit passes, 252 browser passes /3 intentional fixture skips**, 283 new scalar reference comparisons within tolerance, all 30 rules/all 24 criteria reviewed. Phase 9A adds production-header/static-host checks; current commands/results are recorded in the [release report](docs/release/PHASE_9A_REPORT.md). CI is available by manual dispatch and has **not run on GitHub**. Source publication does not automatically repeat the completed audit.
 
 ```sh
 npm run typecheck
@@ -85,14 +85,14 @@ Playwright uses production port 3100 and Chromium/Firefox/WebKit; install engine
 
 ## Release, attribution and contribution status
 
-**Feature development is frozen; release remains conditional.** Project/data licensing, actual-artifact notices, final sanitized-candidate identity approval, public-host controls and external review remain gated in the [requirements register](docs/release/RELEASE_REQUIREMENTS.md). Limited native Safari 26.5 demo/preview/magnification checks do not replace VoiceOver, native uploads/downloads or physical classroom/mobile testing. No educator, institutional adoption or learning-effectiveness validation has occurred.
+**Feature development is frozen.** The owner authorized publication of the cleared source release. Hosting and binary-artifact notices, public-host controls and external review remain separate requirements in the [release register](docs/release/RELEASE_REQUIREMENTS.md). Limited native Safari 26.5 demo/preview/magnification checks do not replace VoiceOver, native uploads/downloads or physical classroom/mobile testing. No educator, institutional adoption or learning-effectiveness validation has occurred.
 
-[Third-party notices](THIRD_PARTY_NOTICES.md) · [licensing options, recommendation and pending owner decision](docs/release/LICENSE_REVIEW.md) · [contributing](CONTRIBUTING.md) · [security policy](SECURITY.md) · [changelog](CHANGELOG.md). No root project LICENSE has been applied. System fonts and local SVG assets are used; original synthetic datasets retain pending release terms. Independent project, not affiliated with or endorsed by The DataJam. Academic submission requires explicit instructor permission for AI-assisted development.
+[Apache-2.0 license](LICENSE) · [license scopes and provenance](LICENSE_SCOPE.md) · [third-party notices](THIRD_PARTY_NOTICES.md) · [contributing](CONTRIBUTING.md) · [security policy](SECURITY.md) · [changelog](CHANGELOG.md). System fonts and original SVG assets are used. Academic submission requires explicit instructor permission for AI-assisted development.
 
-Next proposed scope: owner distribution/hosting decisions, device/AT and expert/educator review, then a separately authorized supervised synthetic-data pilot. [Roadmap](docs/ROADMAP.md) · [review packet](docs/release/EDUCATOR_REVIEW_PACKET.md) · [pilot plan](docs/release/SUPERVISED_PILOT_PLAN.md) · [portfolio case study](docs/release/PORTFOLIO_CASE_STUDY.md) · [source-based mastery guide](docs/release/TECHNICAL_MASTERY_GUIDE.md). No push, deployment, outreach or participant recruitment is authorized by this README.
+Next proposed scope: separately approved hosting, device/AT and expert/educator review, then a separately authorized supervised synthetic-data pilot. [Roadmap](docs/ROADMAP.md) · [review packet](docs/release/EDUCATOR_REVIEW_PACKET.md) · [pilot plan](docs/release/SUPERVISED_PILOT_PLAN.md) · [portfolio case study](docs/release/PORTFOLIO_CASE_STUDY.md) · [source-based mastery guide](docs/release/TECHNICAL_MASTERY_GUIDE.md). No push, deployment, outreach or participant recruitment is authorized by this README.
 
 ## Sanitized distribution candidate
 
-This prospective public tree is a sanitized snapshot of private development baseline `30192b1`, not the original development history. The complete original history remains private. Machine-specific paths are replaced with neutral placeholders; private audit diagnostics, original evidence seals and history-identity reports are withheld. [Redaction record](docs/release/PUBLICATION_REDACTIONS.md). Historical phase reports retain their original dated scope.
+This public source tree is a sanitized snapshot of private development baseline `30192b1`, not the original development history. The complete original history remains private. Machine-specific paths are replaced with neutral placeholders; private audit diagnostics, original evidence seals and history-identity reports are withheld. [Redaction record](docs/release/PUBLICATION_REDACTIONS.md). Historical phase reports retain their original dated scope.
 
-Source Apache-2.0, documentation CC-BY-4.0 and eligible synthetic-data CC0-1.0 are provisional owner preferences only. No project-wide grant has been applied. Third-party notices retain their original terms. Hosting, device/assistive-technology and educator validation remain open; no publication or deployment is authorized.
+Source publication and the scoped licenses were authorized by the owner on 2026-12-11. Third-party notices retain their original terms. Hosting, device/assistive-technology and educator validation remain open; no deployment is authorized. Voluntary listing by an educational organization would not imply official endorsement.

@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.0-beta — source release (2026-12-11)
+
+- Owner authorized publication of the sanitized source candidate; private repository/history/backup remain preserved.
+- Applied Apache-2.0 to original code, CC-BY-4.0 to original documentation/screenshots and CC0-1.0 to explicitly scoped synthetic data; retained upstream notices.
+- Clarified independent personal portfolio and substantial AI assistance, with no DataJam commission or official endorsement.
+- Preserved all six modules and numerical fixtures; updated only release metadata/provenance and nonfunctional About copy. CI is manual-only.
+- Essential publication checks do not repeat the completed audit. No deployment, charges or external validation is implied.
+
 ## Unreleased — Phase 9A preparation (2026-12-10)
 
 - Prepared release requirements, distribution/license/hosting review, third-party notices and complete lock inventory.
