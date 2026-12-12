@@ -4,7 +4,7 @@
 
 An independent personal research and data-literacy portfolio project by **Saugat Timalsina**, developed with substantial AI assistance. Inspired by public DataJam resources, it was not commissioned by The DataJam and has no official affiliation or endorsement. The application's statistics, simulations and reasoning engines are deterministic; it is not an AI answer generator.
 
-Repository: [Saugat-Timalsina/Insight_Lab](https://github.com/Saugat-Timalsina/Insight_Lab). **v0.1.0-beta source release.** Original code is Apache-2.0; original documentation is CC-BY-4.0; specifically listed synthetic data is CC0-1.0. See [exact scopes and provenance](LICENSE_SCOPE.md). No deployed service, passing GitHub CI badge or educator approval is claimed.
+Repository: [Saugat-Timalsina/Insight_Lab](https://github.com/Saugat-Timalsina/Insight_Lab). **v0.1.0-beta source release.** Original code is Apache-2.0; original documentation is CC-BY-4.0; specifically listed synthetic data is CC0-1.0. See [exact scopes and provenance](LICENSE_SCOPE.md). [Live beta demonstration](https://insightlab-seven.vercel.app). No passing GitHub CI badge or educator approval is claimed.
 
 ![InsightLab landing page](docs/release/images/home-desktop.png)
 
@@ -63,11 +63,13 @@ The isolated shade project in Readiness is a **separate demonstration workspace*
 
 ## Privacy and methodological boundaries
 
-No dataset upload endpoint, accounts, analytics, tracking, learner AI service or browser persistence. Files/headers/rows/names and learner text stay in browser memory. The site still requests assets; future hosting can receive IP/request metadata. Intentional downloads can contain private text/labels/aggregates. Clear releases application references, not forensic erasure or deletion of downloaded files.
+No dataset upload endpoint, accounts, analytics, tracking, learner AI service or browser persistence. Files/headers/rows/names and learner text stay in browser memory. Vercel serves the demonstration and can receive IP/request metadata for page and asset requests. Intentional downloads can contain private text/labels/aggregates. Clear releases application references, not forensic erasure or deletion of downloaded files.
 
 Missing/invalid inclusion, pairing, Type7 quartiles, display samples and unsupported inference are explicit. Study-design/source assertions are not independently verified. Association is not causation; p-values are not hypothesis probabilities; ANOVA is not a pairwise comparison; review counts are not validity scores. A manifest needs authorized original data/settings/source to reproduce computation. [Privacy architecture](docs/PRIVACY_AND_SECURITY.md) · [statistical contracts](docs/STATISTICAL_METHODS.md).
 
 ## Verification and audit status
+
+Hosted verification on 2026-12-11: Vercel Hobby build passed; all ten public routes and the six-module synthetic workflow passed. HTTPS/security headers, true 404s, local PNG/JSON exports and served license-text hashes passed. The 48-row synthetic canary was absent from 51 browser requests; no external requests, cookies, browser persistence, CSP violations or page errors were observed. These are bounded smoke results, not a repeat audit or educational certification.
 
 Phase 8 independently reproduced the baseline, fixed eight findings, and recorded **718 unit passes, 252 browser passes /3 intentional fixture skips**, 283 new scalar reference comparisons within tolerance, all 30 rules/all 24 criteria reviewed. Phase 9A adds production-header/static-host checks; current commands/results are recorded in the [release report](docs/release/PHASE_9A_REPORT.md). CI is available by manual dispatch and has **not run on GitHub**. Source publication does not automatically repeat the completed audit.
 
@@ -89,10 +91,10 @@ Playwright uses production port 3100 and Chromium/Firefox/WebKit; install engine
 
 [Apache-2.0 license](LICENSE) · [license scopes and provenance](LICENSE_SCOPE.md) · [third-party notices](THIRD_PARTY_NOTICES.md) · [contributing](CONTRIBUTING.md) · [security policy](SECURITY.md) · [changelog](CHANGELOG.md). System fonts and original SVG assets are used. Academic submission requires explicit instructor permission for AI-assisted development.
 
-Next proposed scope: separately approved hosting, device/AT and expert/educator review, then a separately authorized supervised synthetic-data pilot. [Roadmap](docs/ROADMAP.md) · [review packet](docs/release/EDUCATOR_REVIEW_PACKET.md) · [pilot plan](docs/release/SUPERVISED_PILOT_PLAN.md) · [portfolio case study](docs/release/PORTFOLIO_CASE_STUDY.md) · [source-based mastery guide](docs/release/TECHNICAL_MASTERY_GUIDE.md). No push, deployment, outreach or participant recruitment is authorized by this README.
+Next proposed scope: device/AT and expert/educator review, then a separately authorized supervised synthetic-data pilot. [Roadmap](docs/ROADMAP.md) · [review packet](docs/release/EDUCATOR_REVIEW_PACKET.md) · [pilot plan](docs/release/SUPERVISED_PILOT_PLAN.md) · [portfolio case study](docs/release/PORTFOLIO_CASE_STUDY.md) · [source-based mastery guide](docs/release/TECHNICAL_MASTERY_GUIDE.md). No push, deployment, outreach or participant recruitment is authorized by this README.
 
 ## Sanitized distribution candidate
 
 This public source tree is a sanitized snapshot of private development baseline `30192b1`, not the original development history. The complete original history remains private. Machine-specific paths are replaced with neutral placeholders; private audit diagnostics, original evidence seals and history-identity reports are withheld. [Redaction record](docs/release/PUBLICATION_REDACTIONS.md). Historical phase reports retain their original dated scope.
 
-Source publication and the scoped licenses were authorized by the owner on 2026-12-11. Third-party notices retain their original terms. Hosting, device/assistive-technology and educator validation remain open; no deployment is authorized. Voluntary listing by an educational organization would not imply official endorsement.
+Source publication and the scoped licenses were authorized by the owner on 2026-12-11. Third-party notices retain their original terms. The owner separately authorized the Vercel Hobby portfolio demonstration; device/assistive-technology and educator validation remain open. No paid services or participant recruitment are authorized. Voluntary listing by an educational organization would not imply official endorsement.

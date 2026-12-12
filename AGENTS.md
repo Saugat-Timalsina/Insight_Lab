@@ -3,7 +3,7 @@
 ## Scope and phase gate
 
 - Work exclusively in this repository root. Never edit unrelated projects or parent repositories.
-- Current state: owner authorized licensing and source publication of the cleared sanitized v0.1.0-beta candidate to https://github.com/Saugat-Timalsina/Insight_Lab on 2026-12-11. Apply LICENSE_SCOPE.md; retain upstream terms. Feature development is frozen. Preserve the original private repository and verified backup. Vercel uploads, deployment, charges, outreach and pilot participation require separate authorization; source publication does not close hosting, device or educator validation.
+- Current state: owner authorized licensing and source publication of the cleared sanitized v0.1.0-beta candidate to https://github.com/Saugat-Timalsina/Insight_Lab on 2026-12-11. Apply LICENSE_SCOPE.md; retain upstream terms. Feature development is frozen. Preserve the original private repository and verified backup. The owner separately authorized a Vercel Hobby personal portfolio demonstration and a verified live URL in the README on 2026-12-11. No analytics, tracking, databases, paid service or purchased domain is authorized. Device/educator validation, outreach and pilot participation remain separate gates.
 - Read README, PRODUCT_REQUIREMENTS, ARCHITECTURE, PRIVACY_AND_SECURITY, and the development log before substantive work.
 - No GitHub publication, remote setup, public deployment, or paid service without explicit authorization.
 - This is an independent portfolio project; do not prepare academic submissions without explicit instructor permission for AI-assisted development.

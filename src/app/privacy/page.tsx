@@ -73,10 +73,11 @@ export default function Privacy() {
         </p>
         <h2>Loading the website still uses a connection</h2>
         <p>
-          Your browser requests site pages and assets. A future hosting provider may
-          receive IP addresses and request metadata. Hosting and logging settings will be
-          reviewed before any public release. Extensions and shared devices can also
-          affect privacy.
+          This demonstration is hosted on Vercel. Your browser requests pages and assets,
+          so Vercel can receive IP addresses and request metadata. The application does
+          not send dataset contents or learner responses with those requests. No analytics
+          or tracking service is enabled by the application. Extensions and shared devices
+          can also affect privacy.
         </p>
         <h2>Promises need verification</h2>
         <p>
