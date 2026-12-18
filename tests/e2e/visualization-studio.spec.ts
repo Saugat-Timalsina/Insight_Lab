@@ -70,6 +70,7 @@ test("recommendations, labels, exports and reset work without another import", a
   await load(page);
   expect(workers).toBe(1);
   await page.getByLabel("Analytical goal").selectOption("time");
+  await page.getByText("Suggested charts and their limits", { exact: true }).click();
   await page.getByRole("button", { name: "Use Line chart", exact: true }).click();
   await loaded(page, "line");
   await page.getByText("Title and axis labels", { exact: true }).click();

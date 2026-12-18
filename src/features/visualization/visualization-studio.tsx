@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useLayoutEffect, useState, useRef } from "react";
 import Link from "next/link";
+import { WorkspaceGuide } from "@/components/education/workspace-guide";
 import { useEvidenceSession } from "@/features/evidence/session-provider";
 import { useDataset } from "@/features/dataset/session-provider";
 import { DatasetUpload } from "@/features/dataset/upload";
@@ -130,37 +131,40 @@ function Workspace({ profile }: { profile: DatasetProfile }) {
             </select>
           </label>
         </div>
-        <div className="recommendation-cards">
-          {recommendations.slice(0, 3).map((r) => (
-            <article key={r.kind}>
-              <h3>{chartNames[r.kind]}</h3>
-              <p>{r.why}</p>
-              <p className="small-copy">Try asking: {r.question}</p>
-              <details>
-                <summary>Limits and alternatives</summary>
-                <p>{r.limitation}</p>
-                <p>{r.alternatives}</p>
-              </details>
-              <button
-                type="button"
-                className="text-button"
-                onClick={() => {
-                  const s = defaultSpec(profile, r.kind);
-                  setDraft(s);
-                  build(s);
-                }}
-              >
-                Use {chartNames[r.kind]}
-              </button>
-            </article>
-          ))}
-          {!recommendations.length && (
-            <p>
-              No compatible measurements or categories were inferred. Review the source
-              and codebook in Dataset Doctor.
-            </p>
-          )}
-        </div>
+        <details className="method-details">
+          <summary>Suggested charts and their limits</summary>
+          <div className="recommendation-cards">
+            {recommendations.slice(0, 3).map((r) => (
+              <article key={r.kind}>
+                <h3>{chartNames[r.kind]}</h3>
+                <p>{r.why}</p>
+                <p className="small-copy">Try asking: {r.question}</p>
+                <details>
+                  <summary>Limits and alternatives</summary>
+                  <p>{r.limitation}</p>
+                  <p>{r.alternatives}</p>
+                </details>
+                <button
+                  type="button"
+                  className="text-button"
+                  onClick={() => {
+                    const s = defaultSpec(profile, r.kind);
+                    setDraft(s);
+                    build(s);
+                  }}
+                >
+                  Use {chartNames[r.kind]}
+                </button>
+              </article>
+            ))}
+            {!recommendations.length && (
+              <p>
+                No compatible measurements or categories were inferred. Review the source
+                and codebook in Dataset Doctor.
+              </p>
+            )}
+          </div>
+        </details>
         <p className="small-copy">
           Suggestions use your goal and available inferred variable types. They are
           starting points, not judgments; your question may require variables or a study
@@ -422,10 +426,13 @@ export function VisualizationStudio() {
         <div>
           <p className="eyebrow">LET YOUR QUESTION SHAPE THE CHART</p>
           <h1>Visualization Studio</h1>
-          <p>Explore a pattern. Examine what it leaves out.</p>
         </div>
         <span className="local-badge">Local charts · Explicit methods</span>
       </header>
+      <WorkspaceGuide
+        module="visualization"
+        resultsId={dataset ? "chart-title" : undefined}
+      />
       <details
         className="studio-ingestion"
         open={
@@ -450,10 +457,7 @@ export function VisualizationStudio() {
             dataset will be shared here without another import.
           </p>
           <p className="small-copy">
-            Six views, explicit exclusions, and no automatic data repair. Bias Explorer
-            adds eight synthetic lessons, and Statistics Lab supports method-based
-            analysis. Evidence Checker traces claims and results; Research Readiness
-            connects your project, linked evidence and remaining work.
+            Six chart types with explicit exclusions. Your source values remain unchanged.
           </p>
         </section>
       )}

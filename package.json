@@ -1,6 +1,6 @@
 {
   "name": "insightlab",
-  "version": "0.1.0-beta",
+  "version": "0.2.0-beta",
   "private": true,
   "description": "A research intelligence and data literacy platform.",
   "scripts": {

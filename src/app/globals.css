@@ -4167,3 +4167,240 @@ tbody th {
   margin: 0;
   font-size: 0.85rem;
 }
+
+/* Phase 10: readable task guidance; mathematical content and limits are unchanged. */
+:root {
+  --text-body: 1rem;
+  --text-secondary: 0.875rem;
+}
+:is(
+    .doctor-page,
+    .studio-page,
+    .stats-shell,
+    .evidence-shell,
+    .bias-shell,
+    .readiness-page
+  )
+  :is(p, li, label, summary, select, input, textarea) {
+  font-size: var(--text-body);
+  line-height: 1.65;
+}
+:is(
+    .doctor-page,
+    .studio-page,
+    .stats-shell,
+    .evidence-shell,
+    .bias-shell,
+    .readiness-page
+  )
+  :is(.small-copy, .mono, .eyebrow, .local-badge) {
+  font-size: var(--text-secondary);
+}
+:is(
+    .doctor-page,
+    .studio-page,
+    .stats-shell,
+    .evidence-shell,
+    .bias-shell,
+    .readiness-page
+  )
+  :is(.button, .text-button, .column-select, .field-label) {
+  font-size: var(--text-body);
+}
+:is(
+    .doctor-page,
+    .studio-page,
+    .stats-shell,
+    .evidence-shell,
+    .bias-shell,
+    .readiness-page
+  )
+  :is(h2, h3, h4) {
+  line-height: 1.3;
+}
+:is(
+    .doctor-page,
+    .studio-page,
+    .stats-shell,
+    .evidence-shell,
+    .bias-shell,
+    .readiness-page
+  )
+  :is(p, li) {
+  max-width: 76ch;
+}
+.workspace-wayfinding {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem 2rem;
+  padding: 1rem 0;
+  margin-bottom: 1.5rem;
+  border-block: 1px solid var(--line);
+}
+.workspace-wayfinding p {
+  flex: 1 1 30rem;
+}
+.workspace-wayfinding a,
+.verification-nav a {
+  color: #0b5c56;
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.method-details {
+  padding-block: 0.9rem;
+}
+.method-details > summary {
+  font-weight: 600;
+  color: var(--navy);
+}
+.method-details[open] > summary {
+  margin-bottom: 1rem;
+}
+.bias-library-card {
+  min-height: 100px;
+  padding: 1rem;
+  gap: 0.45rem;
+}
+.bias-library-card[aria-pressed="true"] {
+  padding: calc(1rem - 1px);
+}
+.bias-library-card strong {
+  font-size: 1rem;
+  padding-right: 0.7rem;
+}
+.bias-library-grid {
+  gap: 0.6rem;
+}
+.verification-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-block: 1.5rem 2rem;
+}
+.verification-record {
+  padding-block: 1.25rem;
+  border-block: 1px solid var(--line);
+  margin-block: 2rem;
+}
+.verification-example {
+  padding-block: 2.5rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 7rem;
+}
+.verification-example h2 {
+  margin-top: 0;
+}
+.verification-example pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 1rem;
+  background: #eef3ef;
+  line-height: 1.6;
+}
+.verification-example code {
+  font-size: 0.9rem;
+}
+.verification-example details {
+  margin-top: 1rem;
+}
+.verification-example summary {
+  font-weight: 600;
+}
+.verification-steps > li {
+  margin-bottom: 1.5rem;
+}
+.verification-steps p {
+  margin-top: 0.5rem;
+}
+@media (max-width: 760px) {
+  .bias-library-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .bias-library-card .mono {
+    font-size: 0.78rem;
+  }
+  .workspace-wayfinding {
+    margin-bottom: 1rem;
+  }
+  .verification-example {
+    padding-block: 1.75rem;
+  }
+}
+.footer-links {
+  flex-wrap: wrap;
+  max-width: 44rem;
+}
+.prose pre {
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.verification-steps h2 {
+  font-size: 1.4rem;
+}
+@media (max-width: 1200px) {
+  .foundation-badge {
+    display: none;
+  }
+}
+:is(
+    .doctor-page,
+    .studio-page,
+    .stats-shell,
+    .evidence-shell,
+    .bias-shell,
+    .readiness-page
+  )
+  .notice {
+  font-size: var(--text-body);
+  line-height: 1.65;
+}
+.workspace-wayfinding > a {
+  color: #0b5c56;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.local-badge {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.bias-library-card strong {
+  overflow-wrap: anywhere;
+}
+.doctor-page .dataset-overview > div > p:not(.eyebrow),
+.doctor-page .dataset-diagnostics > p:not(.eyebrow),
+.studio-page .chart-result > p,
+.studio-page .chart-exports > p {
+  font-size: var(--text-body);
+  line-height: 1.65;
+}
+.desktop-nav {
+  font-size: 0.9rem;
+}
+.footer-links {
+  font-size: 0.95rem;
+}
+.menu-toggle {
+  font-size: 1rem;
+  min-height: 44px;
+}
+/* Keep the first task near the title instead of repeating an introductory lede. */
+.workspace-wayfinding {
+  border-block: 0;
+  padding-block: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+:is(.stats-shell, .evidence-shell, .readiness-page) > .page-intro {
+  margin-bottom: 0.75rem;
+}
+.doctor-intro {
+  margin-bottom: 0.75rem;
+}
+.bias-intro {
+  margin-bottom: 0.75rem;
+}

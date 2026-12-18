@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-18",
+  "commit": "dd793cb48e26ff5fcb145bc4818395855f9172ce",
+  "branch": "phase-10/educator-feedback-verification",
+  "node": "v24.22.0",
+  "npm": "11.19.1",
+  "timezone": "America/New_York",
+  "commands": [
+    {
+      "check": "registry-metadata",
+      "command": "npm view next@16.5.1 version engines peerDependencies --json",
+      "exitCode": 0,
+      "durationSeconds": 0.63
+    },
+    {
+      "check": "install",
+      "command": "npm ci",
+      "exitCode": 0,
+      "durationSeconds": 4.8
+    },
+    {
+      "check": "types",
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "durationSeconds": 2.25
+    },
+    {
+      "check": "lint",
+      "command": "npm run lint",
+      "exitCode": 0,
+      "durationSeconds": 2.76
+    },
+    {
+      "check": "format",
+      "command": "npm run format:check",
+      "exitCode": 0,
+      "durationSeconds": 1.86
+    },
+    {
+      "check": "unit",
+      "command": "npm run test:unit",
+      "exitCode": 0,
+      "durationSeconds": 2.2
+    },
+    {
+      "check": "build",
+      "command": "npm run build",
+      "exitCode": 0,
+      "durationSeconds": 5.54
+    },
+    {
+      "check": "browser",
+      "command": "npm run test:e2e",
+      "exitCode": 0,
+      "durationSeconds": 325.48
+    },
+    {
+      "check": "links",
+      "command": "node scripts/check-documentation-links.mjs",
+      "exitCode": 0,
+      "durationSeconds": 0.04
+    }
+  ],
+  "unit": {
+    "passed": 718,
+    "files": 14
+  },
+  "browser": {
+    "passed": 255,
+    "skipped": 3,
+    "failed": 0,
+    "retries": 0,
+    "engines": ["Chromium", "Firefox", "WebKit"]
+  },
+  "scope": "Local release baseline only; excludes real devices, assistive technology, expert review, classroom outcomes, production deployment and GitHub Actions."
+}

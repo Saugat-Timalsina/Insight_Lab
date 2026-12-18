@@ -1,0 +1,1057 @@
+{
+  "date": "2026-12-18",
+  "reference": {
+    "date": "2026-12-18",
+    "generator": "scripts/phase10-statistical-reference.py",
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "applicationImports": false,
+    "conventions": "Sample ddof=1; Type 7 linear quartiles; two-sided tests; chi-square correction=False; 95% intervals; exact labeled-pair Spearman enumeration for n=6; sparse inference intentionally withheld."
+  },
+  "tolerance": {
+    "absolute": 1e-11,
+    "relative": 2e-8
+  },
+  "comparisons": 78,
+  "workedPipeline": [
+    {
+      "id": "measurements",
+      "field": "mean",
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "id": "measurements",
+      "field": "median",
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "id": "measurements",
+      "field": "sd",
+      "expected": 1.632993161855452,
+      "actual": 1.632993161855452
+    },
+    {
+      "id": "shade",
+      "field": "r",
+      "expected": -0.9429080709444058,
+      "actual": -0.9429080709444059
+    },
+    {
+      "id": "paired",
+      "field": "difference",
+      "expected": -1.5999999999999996,
+      "actual": -1.6
+    },
+    {
+      "id": "paired",
+      "field": "t",
+      "expected": -4,
+      "actual": -4.000000000000001
+    },
+    {
+      "id": "paired",
+      "field": "df",
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "id": "paired",
+      "field": "p",
+      "expected": 0.01613008990009254,
+      "actual": 0.01613008990009255
+    },
+    {
+      "id": "paired",
+      "field": "dz",
+      "expected": -1.788854381999832,
+      "actual": -1.788854381999832
+    }
+  ],
+  "charts": [
+    {
+      "kind": "scatter",
+      "counts": {
+        "total": 8,
+        "missing": 2,
+        "invalid": 0,
+        "filtered": 0,
+        "eligible": 6,
+        "displayed": 6,
+        "aggregated": 0
+      },
+      "plot": {
+        "kind": "scatter",
+        "points": [
+          {
+            "x": 2,
+            "y": 8,
+            "group": "All observations",
+            "row": 1
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "group": "All observations",
+            "row": 2
+          },
+          {
+            "x": 4,
+            "y": 4,
+            "group": "All observations",
+            "row": 3
+          },
+          {
+            "x": 6,
+            "y": 2,
+            "group": "All observations",
+            "row": 4
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "group": "All observations",
+            "row": 7
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "group": "All observations",
+            "row": 8
+          }
+        ],
+        "groups": ["All observations"],
+        "xDomain": [2, 6],
+        "yDomain": [2, 8],
+        "r": {
+          "available": true,
+          "value": -0.9185586535436916
+        }
+      }
+    },
+    {
+      "kind": "histogram",
+      "counts": {
+        "total": 8,
+        "missing": 1,
+        "invalid": 0,
+        "filtered": 0,
+        "eligible": 7,
+        "displayed": 4,
+        "aggregated": 7
+      },
+      "plot": {
+        "kind": "histogram",
+        "bins": [
+          {
+            "lower": 2,
+            "upper": 4,
+            "count": 1
+          },
+          {
+            "lower": 4,
+            "upper": 6,
+            "count": 4
+          },
+          {
+            "lower": 6,
+            "upper": 8,
+            "count": 1
+          },
+          {
+            "lower": 8,
+            "upper": 10,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "kind": "bar",
+      "counts": {
+        "total": 8,
+        "missing": 1,
+        "invalid": 0,
+        "filtered": 0,
+        "eligible": 7,
+        "displayed": 2,
+        "aggregated": 7
+      },
+      "plot": {
+        "kind": "bar",
+        "items": [
+          {
+            "category": "A",
+            "value": 3.5,
+            "n": 4
+          },
+          {
+            "category": "B",
+            "value": 6.666666666666666,
+            "n": 3
+          }
+        ]
+      }
+    },
+    {
+      "kind": "box",
+      "counts": {
+        "total": 8,
+        "missing": 1,
+        "invalid": 0,
+        "filtered": 0,
+        "eligible": 7,
+        "displayed": 1,
+        "aggregated": 7
+      },
+      "plot": {
+        "kind": "box",
+        "items": [
+          {
+            "group": "All observations",
+            "n": 7,
+            "min": 2,
+            "max": 10,
+            "q1": 4,
+            "median": 4,
+            "q3": 5,
+            "low": 4,
+            "high": 6,
+            "observedLow": 4,
+            "observedHigh": 6,
+            "outliers": [2, 10],
+            "outlierCount": {
+              "available": true,
+              "value": 2
+            },
+            "whiskerPolicy": "Observed values within strict 1.5 × IQR fences"
+          }
+        ],
+        "domain": [2, 10]
+      }
+    },
+    {
+      "kind": "line",
+      "counts": {
+        "total": 8,
+        "missing": 1,
+        "invalid": 0,
+        "filtered": 0,
+        "eligible": 7,
+        "displayed": 3,
+        "aggregated": 7
+      },
+      "plot": {
+        "kind": "line",
+        "period": "day",
+        "series": [
+          {
+            "group": "All observations",
+            "points": [
+              {
+                "time": 1796083200000,
+                "label": "2026-12-01",
+                "value": 6.5,
+                "n": 4,
+                "gapBefore": false
+              },
+              {
+                "time": 1796256000000,
+                "label": "2026-12-03",
+                "value": 3,
+                "n": 2,
+                "gapBefore": true
+              },
+              {
+                "time": 1796342400000,
+                "label": "2026-12-04",
+                "value": 1,
+                "n": 1,
+                "gapBefore": false
+              }
+            ]
+          }
+        ],
+        "domain": [1, 6.5]
+      }
+    },
+    {
+      "kind": "heatmap",
+      "counts": {
+        "total": 8,
+        "missing": 2,
+        "invalid": 0,
+        "filtered": 0,
+        "eligible": 6,
+        "displayed": 4,
+        "aggregated": 0
+      },
+      "plot": {
+        "kind": "heatmap",
+        "columns": [
+          {
+            "id": "c2",
+            "name": "x"
+          },
+          {
+            "id": "c3",
+            "name": "y"
+          }
+        ],
+        "cells": [
+          {
+            "i": 0,
+            "j": 0,
+            "r": {
+              "available": true,
+              "value": 1
+            },
+            "n": 7,
+            "missing": 1,
+            "invalid": 0
+          },
+          {
+            "i": 0,
+            "j": 1,
+            "r": {
+              "available": true,
+              "value": -0.9185586535436916
+            },
+            "n": 6,
+            "missing": 2,
+            "invalid": 0
+          },
+          {
+            "i": 1,
+            "j": 0,
+            "r": {
+              "available": true,
+              "value": -0.9185586535436916
+            },
+            "n": 6,
+            "missing": 2,
+            "invalid": 0
+          },
+          {
+            "i": 1,
+            "j": 1,
+            "r": {
+              "available": true,
+              "value": 1
+            },
+            "n": 7,
+            "missing": 1,
+            "invalid": 0
+          }
+        ]
+      }
+    }
+  ],
+  "failed": [],
+  "rows": [
+    {
+      "id": "worked-descriptive",
+      "field": "mean",
+      "expected": 4,
+      "actual": 4,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "worked-descriptive",
+      "field": "median",
+      "expected": 4,
+      "actual": 4,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "worked-descriptive",
+      "field": "variance",
+      "expected": 2.6666666666666665,
+      "actual": 2.6666666666666665,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "worked-descriptive",
+      "field": "sd",
+      "expected": 1.632993161855452,
+      "actual": 1.632993161855452,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "worked-descriptive",
+      "field": "q1",
+      "expected": 3.5,
+      "actual": 3.5,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "worked-descriptive",
+      "field": "q3",
+      "expected": 4.5,
+      "actual": 4.5,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "worked-mean-ci",
+      "field": "lower",
+      "expected": 1.4015434727493252,
+      "actual": 1.4015434727497786,
+      "absoluteError": 4.5341508325691393e-13,
+      "relativeError": 3.2351125175409386e-13,
+      "pass": true
+    },
+    {
+      "id": "worked-mean-ci",
+      "field": "upper",
+      "expected": 6.598456527250675,
+      "actual": 6.598456527250221,
+      "absoluteError": 4.53859172466764e-13,
+      "relativeError": 6.878262675405846e-14,
+      "pass": true
+    },
+    {
+      "id": "constant-summary",
+      "field": "mean",
+      "expected": 7,
+      "actual": 7,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "constant-summary",
+      "field": "median",
+      "expected": 7,
+      "actual": 7,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "constant-summary",
+      "field": "variance",
+      "expected": 0,
+      "actual": 0,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "constant-summary",
+      "field": "sd",
+      "expected": 0,
+      "actual": 0,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "constant-summary",
+      "field": "q1",
+      "expected": 7,
+      "actual": 7,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "constant-summary",
+      "field": "q3",
+      "expected": 7,
+      "actual": 7,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "offset-summary",
+      "field": "mean",
+      "expected": 1000000005.6666666,
+      "actual": 1000000005.6666666,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "offset-summary",
+      "field": "median",
+      "expected": 1000000004,
+      "actual": 1000000004,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "offset-summary",
+      "field": "variance",
+      "expected": 35.86666666666667,
+      "actual": 35.86666666666665,
+      "absoluteError": 1.4210854715202004e-14,
+      "relativeError": 3.9621342142756515e-16,
+      "pass": true
+    },
+    {
+      "id": "offset-summary",
+      "field": "sd",
+      "expected": 5.988878581726855,
+      "actual": 5.988878581726854,
+      "absoluteError": 8.881784197001252e-16,
+      "relativeError": 1.4830462958626634e-16,
+      "pass": true
+    },
+    {
+      "id": "offset-summary",
+      "field": "q1",
+      "expected": 1000000001.5,
+      "actual": 1000000001.5,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "offset-summary",
+      "field": "q3",
+      "expected": 1000000008,
+      "actual": 1000000008,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "twenty-thousand-summary",
+      "field": "mean",
+      "expected": 10000.5,
+      "actual": 10000.5,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "twenty-thousand-summary",
+      "field": "median",
+      "expected": 10000.5,
+      "actual": 10000.5,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "twenty-thousand-summary",
+      "field": "variance",
+      "expected": 33335000,
+      "actual": 33334999.999999993,
+      "absoluteError": 7.450580596923828e-9,
+      "relativeError": 2.235062425955851e-16,
+      "pass": true
+    },
+    {
+      "id": "twenty-thousand-summary",
+      "field": "sd",
+      "expected": 5773.647027659381,
+      "actual": 5773.64702765938,
+      "absoluteError": 9.094947017729282e-13,
+      "relativeError": 1.575251651886372e-16,
+      "pass": true
+    },
+    {
+      "id": "twenty-thousand-summary",
+      "field": "q1",
+      "expected": 5000.75,
+      "actual": 5000.75,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "twenty-thousand-summary",
+      "field": "q3",
+      "expected": 15000.25,
+      "actual": 15000.25,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "shade-pearson",
+      "field": "r",
+      "expected": -0.9429080709444058,
+      "actual": -0.9429080709444059,
+      "absoluteError": 1.1102230246251565e-16,
+      "relativeError": 1.1774456692402367e-16,
+      "pass": true
+    },
+    {
+      "id": "shade-pearson",
+      "field": "p",
+      "expected": 0.0047961873057362926,
+      "actual": 0.004796187305736292,
+      "absoluteError": 8.673617379884035e-19,
+      "relativeError": 1.8084400852131639e-16,
+      "pass": true
+    },
+    {
+      "id": "shade-pearson",
+      "field": "lower",
+      "expected": -0.993905415010667,
+      "actual": -0.993905415010667,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "shade-pearson",
+      "field": "upper",
+      "expected": -0.5594645578145252,
+      "actual": -0.5594645578145259,
+      "absoluteError": 6.661338147750939e-16,
+      "relativeError": 1.190663117923427e-15,
+      "pass": true
+    },
+    {
+      "id": "shade-regression",
+      "field": "slope",
+      "expected": -1.3142857142857143,
+      "actual": -1.3142857142857143,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "shade-regression",
+      "field": "intercept",
+      "expected": 32.285714285714285,
+      "actual": 32.285714285714285,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "shade-regression",
+      "field": "r2",
+      "expected": 0.8890756302521009,
+      "actual": 0.8890756302521008,
+      "absoluteError": 1.1102230246251565e-16,
+      "relativeError": 1.2487385626691268e-16,
+      "pass": true
+    },
+    {
+      "id": "shade-regression",
+      "field": "p",
+      "expected": 0.004796187305736253,
+      "actual": 0.004796187305736277,
+      "absoluteError": 2.42861286636753e-17,
+      "relativeError": 5.063632238596901e-15,
+      "pass": true
+    },
+    {
+      "id": "shade-regression",
+      "field": "slopeSE",
+      "expected": 0.23211538298959877,
+      "actual": 0.23211538298959886,
+      "absoluteError": 8.326672684688674e-17,
+      "relativeError": 3.587298944793244e-16,
+      "pass": true
+    },
+    {
+      "id": "shade-regression",
+      "field": "lower",
+      "expected": -1.9587413332282981,
+      "actual": -1.9587413332282977,
+      "absoluteError": 4.440892098500626e-16,
+      "relativeError": 2.2672172293323556e-16,
+      "pass": true
+    },
+    {
+      "id": "shade-regression",
+      "field": "upper",
+      "expected": -0.6698300953431303,
+      "actual": -0.669830095343131,
+      "absoluteError": 6.661338147750939e-16,
+      "relativeError": 9.944817639671103e-16,
+      "pass": true
+    },
+    {
+      "id": "extreme-reciprocal-units",
+      "field": "slope",
+      "expected": -1.3142857142857142e160,
+      "actual": -1.3142857142857145e160,
+      "absoluteError": 3.1217485503159922e144,
+      "relativeError": 2.375243462196951e-16,
+      "pass": true
+    },
+    {
+      "id": "extreme-reciprocal-units",
+      "field": "intercept",
+      "expected": 3.2285714285714285e81,
+      "actual": 3.2285714285714285e81,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "extreme-reciprocal-units",
+      "field": "r2",
+      "expected": 0.8890756302521009,
+      "actual": 0.8890756302521008,
+      "absoluteError": 1.1102230246251565e-16,
+      "relativeError": 1.2487385626691268e-16,
+      "pass": true
+    },
+    {
+      "id": "extreme-reciprocal-units",
+      "field": "p",
+      "expected": 0.004796187305736253,
+      "actual": 0.004796187305736267,
+      "absoluteError": 1.474514954580286e-17,
+      "relativeError": 3.074348144862404e-15,
+      "pass": true
+    },
+    {
+      "id": "extreme-reciprocal-units",
+      "field": "slopeSE",
+      "expected": 2.3211538298959877e159,
+      "actual": 2.3211538298959885e159,
+      "absoluteError": 7.804371375789981e143,
+      "relativeError": 3.3622809808084537e-16,
+      "pass": true
+    },
+    {
+      "id": "extreme-reciprocal-units",
+      "field": "lower",
+      "expected": -1.958741333228298e160,
+      "actual": -1.9587413332282976e160,
+      "absoluteError": 3.1217485503159922e144,
+      "relativeError": 1.5937523231670845e-16,
+      "pass": true
+    },
+    {
+      "id": "extreme-reciprocal-units",
+      "field": "upper",
+      "expected": -6.698300953431303e159,
+      "actual": -6.6983009534313125e159,
+      "absoluteError": 9.365245650947977e144,
+      "relativeError": 1.3981524144791512e-15,
+      "pass": true
+    },
+    {
+      "id": "fresh-tied-exact",
+      "field": "rho",
+      "expected": 0.818181818181818,
+      "actual": 0.818181818181818,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "fresh-tied-exact",
+      "field": "p",
+      "expected": 0.1,
+      "actual": 0.1,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "fresh-tied-large",
+      "field": "rho",
+      "expected": 0.0001390093451530918,
+      "actual": 0.0001390093451530904,
+      "absoluteError": 1.3823577699190182e-18,
+      "relativeError": 9.94435135563454e-15,
+      "pass": true
+    },
+    {
+      "id": "unequal-groups",
+      "field": "difference",
+      "expected": -1.7333333333333338,
+      "actual": -1.7333333333333332,
+      "absoluteError": 6.661338147750939e-16,
+      "relativeError": 3.8430797006255405e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-groups",
+      "field": "t",
+      "expected": -0.9259179407344916,
+      "actual": -0.9259179407344913,
+      "absoluteError": 3.3306690738754696e-16,
+      "relativeError": 3.597153621662618e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-groups",
+      "field": "df",
+      "expected": 5.836734574134455,
+      "actual": 5.836734574134456,
+      "absoluteError": 8.881784197001252e-16,
+      "relativeError": 1.521704316718626e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-groups",
+      "field": "p",
+      "expected": 0.39116596427710243,
+      "actual": 0.39116596427710215,
+      "absoluteError": 2.7755575615628914e-16,
+      "relativeError": 7.095600883099029e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-groups",
+      "field": "lower",
+      "expected": -6.345230981223166,
+      "actual": -6.345230981223162,
+      "absoluteError": 3.552713678800501e-15,
+      "relativeError": 5.599029711154261e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-groups",
+      "field": "upper",
+      "expected": 2.8785643145564976,
+      "actual": 2.8785643145564954,
+      "absoluteError": 2.220446049250313e-15,
+      "relativeError": 7.713727423152673e-16,
+      "pass": true
+    },
+    {
+      "id": "constant-versus-variable",
+      "field": "difference",
+      "expected": -3.4000000000000004,
+      "actual": -3.4,
+      "absoluteError": 4.440892098500626e-16,
+      "relativeError": 1.3061447348531251e-16,
+      "pass": true
+    },
+    {
+      "id": "constant-versus-variable",
+      "field": "t",
+      "expected": -2.3688922485915,
+      "actual": -2.3688922485915,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "constant-versus-variable",
+      "field": "df",
+      "expected": 4,
+      "actual": 4,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "constant-versus-variable",
+      "field": "p",
+      "expected": 0.07691369672709504,
+      "actual": 0.07691369672709526,
+      "absoluteError": 2.220446049250313e-16,
+      "relativeError": 2.8869319038569857e-15,
+      "pass": true
+    },
+    {
+      "id": "constant-versus-variable",
+      "field": "lower",
+      "expected": -7.384948392348921,
+      "actual": -7.384948392348914,
+      "absoluteError": 7.105427357601002e-15,
+      "relativeError": 9.621499000538022e-16,
+      "pass": true
+    },
+    {
+      "id": "constant-versus-variable",
+      "field": "upper",
+      "expected": 0.5849483923489198,
+      "actual": 0.5849483923489145,
+      "absoluteError": 5.329070518200751e-15,
+      "relativeError": 9.110325949954877e-15,
+      "pass": true
+    },
+    {
+      "id": "worked-paired",
+      "field": "difference",
+      "expected": -1.5999999999999996,
+      "actual": -1.6,
+      "absoluteError": 4.440892098500626e-16,
+      "relativeError": 2.775557561562892e-16,
+      "pass": true
+    },
+    {
+      "id": "worked-paired",
+      "field": "t",
+      "expected": -4,
+      "actual": -4.000000000000001,
+      "absoluteError": 8.881784197001252e-16,
+      "relativeError": 2.220446049250313e-16,
+      "pass": true
+    },
+    {
+      "id": "worked-paired",
+      "field": "df",
+      "expected": 4,
+      "actual": 4,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "worked-paired",
+      "field": "p",
+      "expected": 0.01613008990009254,
+      "actual": 0.01613008990009255,
+      "absoluteError": 1.0408340855860843e-17,
+      "relativeError": 6.452748199376824e-16,
+      "pass": true
+    },
+    {
+      "id": "worked-paired",
+      "field": "lower",
+      "expected": -2.7105780420791197,
+      "actual": -2.710578042079118,
+      "absoluteError": 1.7763568394002505e-15,
+      "relativeError": 6.553424442403123e-16,
+      "pass": true
+    },
+    {
+      "id": "worked-paired",
+      "field": "upper",
+      "expected": -0.4894219579208805,
+      "actual": -0.48942195792088206,
+      "absoluteError": 1.5543122344752192e-15,
+      "relativeError": 3.1758122195377427e-15,
+      "pass": true
+    },
+    {
+      "id": "worked-paired",
+      "field": "dz",
+      "expected": -1.788854381999832,
+      "actual": -1.788854381999832,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "unequal-three-groups",
+      "field": "f",
+      "expected": 3.707989764003412,
+      "actual": 3.707989764003412,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "unequal-three-groups",
+      "field": "p",
+      "expected": 0.06689454193575865,
+      "actual": 0.06689454193575872,
+      "absoluteError": 6.938893903907228e-17,
+      "relativeError": 1.0372884996463403e-15,
+      "pass": true
+    },
+    {
+      "id": "unequal-three-groups",
+      "field": "ssBetween",
+      "expected": 48.3,
+      "actual": 48.3,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "unequal-three-groups",
+      "field": "ssWithin",
+      "expected": 58.616666666666674,
+      "actual": 58.61666666666667,
+      "absoluteError": 7.105427357601002e-15,
+      "relativeError": 1.2121855031448965e-16,
+      "pass": true
+    },
+    {
+      "id": "unequal-three-groups",
+      "field": "eta2",
+      "expected": 0.4517537022603273,
+      "actual": 0.45175370226032735,
+      "absoluteError": 5.551115123125783e-17,
+      "relativeError": 1.2287923918168357e-16,
+      "pass": true
+    },
+    {
+      "id": "dense-two-by-two",
+      "field": "stat",
+      "expected": 4.285714285714286,
+      "actual": 4.285714285714286,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "dense-two-by-two",
+      "field": "df",
+      "expected": 1,
+      "actual": 1,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "dense-two-by-two",
+      "field": "v",
+      "expected": 0.2672612419124244,
+      "actual": 0.2672612419124244,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "dense-two-by-two",
+      "field": "p",
+      "expected": 0.03843393023678176,
+      "actual": 0.038433930236780836,
+      "absoluteError": 9.228728892196614e-16,
+      "relativeError": 2.4011931216351647e-14,
+      "pass": true
+    },
+    {
+      "id": "sparse-withhold",
+      "field": "stat",
+      "expected": 3.0000000000000004,
+      "actual": 3.0000000000000004,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "sparse-withhold",
+      "field": "df",
+      "expected": 1,
+      "actual": 1,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    },
+    {
+      "id": "sparse-withhold",
+      "field": "v",
+      "expected": 1,
+      "actual": 1,
+      "absoluteError": 0,
+      "relativeError": 0,
+      "pass": true
+    }
+  ]
+}

@@ -12,6 +12,8 @@ export function SiteFooter() {
           <Link href="/about">About</Link>
           <Link href="/privacy">Privacy</Link>
           <Link href="/docs">Documentation</Link>
+          <Link href="/testing">Testing and verification</Link>
+          <Link href="/verify">Verify your results</Link>
           <a href="/legal/THIRD_PARTY_NOTICES.txt">Licenses and notices</a>
         </div>
       </div>

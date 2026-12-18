@@ -1,0 +1,85 @@
+{
+  "provenance": {
+    "date": "2026-12-18",
+    "generator": "scripts/phase10-statistical-reference.py",
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "applicationImports": false,
+    "conventions": "Sample ddof=1; Type 7 linear quartiles; two-sided tests; chi-square correction=False; 95% intervals; exact labeled-pair Spearman enumeration for n=6; sparse inference intentionally withheld."
+  },
+  "examples": [
+    {
+      "id": "measurements",
+      "title": "Describe four fictional measurements",
+      "columns": ["unit", "value"],
+      "rows": [
+        ["u1", 2],
+        ["u2", 4],
+        ["u3", 4],
+        ["u4", 6]
+      ],
+      "expected": {
+        "mean": 4.0,
+        "median": 4.0,
+        "variance": 2.6666666666666665,
+        "sd": 1.632993161855452,
+        "q1": 3.5,
+        "q3": 4.5
+      },
+      "meanCI": {
+        "lower": 1.4015434727493252,
+        "upper": 6.598456527250675
+      }
+    },
+    {
+      "id": "shade",
+      "title": "Explore a fictional shade\u2013temperature association",
+      "columns": ["site", "shade_hours", "temperature_c"],
+      "rows": [
+        ["s1", 0, 32],
+        ["s2", 1, 31],
+        ["s3", 2, 29],
+        ["s4", 3, 30],
+        ["s5", 4, 27],
+        ["s6", 5, 25]
+      ],
+      "expected": {
+        "r": -0.9429080709444058,
+        "p": 0.0047961873057362926,
+        "lower": -0.993905415010667,
+        "upper": -0.5594645578145252
+      },
+      "regression": {
+        "slope": -1.3142857142857143,
+        "intercept": 32.285714285714285,
+        "r2": 0.8890756302521009,
+        "p": 0.004796187305736253,
+        "slopeSE": 0.23211538298959877,
+        "lower": -1.9587413332282981,
+        "upper": -0.6698300953431303
+      }
+    },
+    {
+      "id": "paired",
+      "title": "Compare five fictional before/after pairs",
+      "columns": ["unit", "before", "after"],
+      "rows": [
+        ["u1", 2, 3],
+        ["u2", 4, 5],
+        ["u3", 5, 7],
+        ["u4", 7, 8],
+        ["u5", 8, 11]
+      ],
+      "expected": {
+        "difference": -1.5999999999999996,
+        "t": -4.0,
+        "df": 4.0,
+        "p": 0.01613008990009254,
+        "lower": -2.7105780420791197,
+        "upper": -0.4894219579208805,
+        "dz": -1.788854381999832
+      }
+    }
+  ]
+}

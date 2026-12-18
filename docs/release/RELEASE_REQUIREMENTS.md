@@ -14,3 +14,7 @@
 | Device / educator / participation | Physical-device/assistive-technology, expert/educator and hosted reviews remain open. No educational-effectiveness or official DataJam claim; no participants/recruitment without separate approval.                                                                                                                                                                                                                                                 |
 
 Historical A8-08/A8-09 reports are not rewritten: source-rights preparation has progressed, while actual-artifact/host obligations remain open. See [distribution checklist](DISTRIBUTION_CHECKLIST.md) and the existing review protocols.
+
+## Phase 10 scoped development (2026-12-18)
+
+Owner authorized local UX, documentation, independent numerical verification and regression work from dd793cb. Proposed v0.2.0-beta remains unpublished. General stakeholder feedback informs this work but does not close expert statistics, device/AT or classroom evaluation. The existing beta source/host authorization does not authorize a new push/release/deployment. See [Phase 10 readiness](../phase-10/RELEASE_READINESS.md).

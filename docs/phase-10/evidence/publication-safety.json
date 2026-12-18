@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-18",
+  "scope": "Bounded final Phase 10 candidate source/evidence review after documentation finalization; not a formal security audit or guarantee of absent vulnerabilities.",
+  "baselineCommit": "dd793cb48e26ff5fcb145bc4818395855f9172ce",
+  "unchangedFromBaseline": [
+    "src/lib",
+    "src/workers",
+    "src/types",
+    "src/features/dataset/session-provider.tsx",
+    "src/features/evidence/session-provider.tsx",
+    "src/features/readiness/session-provider.tsx",
+    "next.config.ts",
+    ".github",
+    "public/datasets",
+    "public/legal",
+    "LICENSE",
+    "NOTICE",
+    "LICENSES",
+    "THIRD_PARTY_NOTICES.md",
+    "docs/release/third-party",
+    "docs/audit/evidence/license-inventory.json",
+    "tests/fixtures/audit-statistics-reference.json",
+    "tests/fixtures/statistics-reference.json"
+  ],
+  "dependencyGraph": "Unchanged; root package version only moves from 0.1.0-beta to 0.2.0-beta.",
+  "licensing": "Existing Apache-2.0 code / CC-BY-4.0 documentation and screenshots / enumerated CC0 synthetic-data grants retained. New original resources enumerated in LICENSE_SCOPE.md; upstream notices and hosted legal files unchanged. No new third-party assets or dependencies.",
+  "originalPrivateRepository": {
+    "date": "2026-12-18",
+    "scope": "Read-only integrity comparison against the pre-existing private recovery-tested backup manifest. No backup rebuilt or history rewritten in Phase 10.",
+    "originalBaseline": "30192b155240eb5d8a933dcb3216be8d6a616bfc",
+    "trackedFilesVerified": 516,
+    "gitFilesVerified": 1006,
+    "archiveSha256Matched": true,
+    "bundleSha256Matched": true,
+    "mismatches": 0,
+    "privatePathsOmitted": true
+  },
+  "prospectiveScan": {
+    "prospectiveFiles": 620,
+    "textFilesScanned": 527,
+    "binaryFilesReviewedSeparately": 93,
+    "findings": [],
+    "changedFiles": 122,
+    "newNativeImages": 64,
+    "allJsonParsed": true,
+    "checks": [
+      "Machine home/temp paths",
+      "Historical private commit-email literals",
+      "Common credential/key signatures",
+      "Private artifact/environment-file names",
+      "Symlinks"
+    ]
+  },
+  "imageReview": {
+    "newNativeImages": 64,
+    "exifOrAncillaryMetadata": false,
+    "scope": "Original synthetic application screenshots only; inspected by coding agent. No account screenshots or real student data."
+  },
+  "privateArtifacts": "work/, logs, backups, audit scratch files, publication-gate records, generated builds and installed binaries remain ignored and excluded.",
+  "authorizationBoundary": {
+    "historyRewritten": false,
+    "remoteConfigured": false,
+    "pushed": false,
+    "releaseOrTagCreated": false,
+    "sourceUploadedToVercel": false,
+    "deployed": false,
+    "outreachSent": false,
+    "paidServiceAdded": false
+  },
+  "limits": "Signature/path/literal checks cannot detect every secret or security defect. Real hosting, security-response capacity, device/AT, expert/educator and participation gates remain open."
+}

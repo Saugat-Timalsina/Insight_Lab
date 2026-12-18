@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { WorkspaceGuide } from "@/components/education/workspace-guide";
 import { PageIntro, Notice } from "@/components/ui/primitives";
 import { DatasetUpload } from "@/features/dataset/upload";
 import { useDataset } from "@/features/dataset/session-provider";
@@ -269,22 +270,25 @@ function Workspace({ profile }: { profile: DatasetProfile }) {
             </select>
           </div>
         </div>
-        <div className="stats-recommendations">
-          {recommendation.methods.map((m) => (
-            <article key={m.id}>
-              <h3>{m.name}</h3>
-              <p>{m.question}</p>
-              <p className="small-copy">{m.why}</p>
-              <button
-                className="button button-secondary"
-                type="button"
-                onClick={() => method(m.id)}
-              >
-                Use {m.name}
-              </button>
-            </article>
-          ))}
-        </div>
+        <details className="method-details">
+          <summary>Suggested methods for this objective</summary>
+          <div className="stats-recommendations">
+            {recommendation.methods.map((m) => (
+              <article key={m.id}>
+                <h3>{m.name}</h3>
+                <p>{m.question}</p>
+                <p className="small-copy">{m.why}</p>
+                <button
+                  className="button button-secondary"
+                  type="button"
+                  onClick={() => method(m.id)}
+                >
+                  Use {m.name}
+                </button>
+              </article>
+            ))}
+          </div>
+        </details>
         <ul className="stats-cautions">
           {recommendation.cautions.map((c) => (
             <li key={c}>{c}</li>
@@ -717,18 +721,15 @@ export function StatisticsLab() {
         <span aria-hidden="true">/</span>
         <span>Statistics Lab</span>
       </div>
-      <PageIntro eyebrow="CHOOSE METHODS WITH A REASON" title="Statistics Lab">
-        <p>
-          Understand the estimate.
-          <br />
-          Question the assumptions.
-        </p>
-      </PageIntro>
+      <PageIntro eyebrow="CHOOSE METHODS WITH A REASON" title="Statistics Lab" />
+      <WorkspaceGuide
+        module="statistics"
+        resultsId={dataset ? "stats-results" : undefined}
+      />
       <Notice title="Local analysis, visible assumptions">
         <p>
-          Use the accepted dataset without another import. Statistical results stay in
-          browser workers and memory. This is a learning workspace; recommendations do not
-          certify methods or generate research conclusions.
+          Results stay in this browser. Recommendations do not approve a method or
+          establish that its assumptions hold.
         </p>
       </Notice>
       <details className="stats-ingestion" open={!dataset}>
@@ -752,7 +753,7 @@ export function StatisticsLab() {
           <p className="small-copy">
             Eight methods, supported confidence intervals and explicit study-design
             checks. Evidence Checker connects results to explicit claims; Research
-            Readiness remains future work.
+            Readiness connects your project and remaining work.
           </p>
         </section>
       )}

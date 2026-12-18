@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "scope": "Agent-driven native keyboard review in a separate in-app browser tab on local production build. Not a human usability/AT or physical-device test.",
+  "observations": [
+    {
+      "action": "Tab then Enter on Testing page",
+      "observed": "Skip to content focused, then main container focused."
+    },
+    {
+      "action": "Two Tabs then Enter from main",
+      "observed": "Navigated to Verify Your Results through the resource navigation."
+    },
+    {
+      "action": "Enter on the worked-example disclosure",
+      "observed": "Expanded spreadsheet/Python/R content and retained summary focus."
+    },
+    {
+      "action": "Enter on mobile Menu, then Escape",
+      "observed": "Menu expanded; Escape closed it and restored Menu focus."
+    }
+  ],
+  "testTabClosed": true,
+  "realAssistiveTechnology": false,
+  "deviceOrClassroomValidationClosed": false
+}

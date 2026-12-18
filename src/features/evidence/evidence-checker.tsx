@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useMemo, useRef, useState, useId } from "react";
 import Link from "next/link";
+import { WorkspaceGuide } from "@/components/education/workspace-guide";
 import { PageIntro, Notice } from "@/components/ui/primitives";
 import { DatasetUpload } from "@/features/dataset/upload";
 import { useDataset } from "@/features/dataset/session-provider";
@@ -1120,18 +1121,12 @@ export function EvidenceChecker() {
         <span aria-hidden="true">/</span>
         <span>Evidence Checker</span>
       </div>
-      <PageIntro eyebrow="GIVE EVERY CLAIM A FOUNDATION" title="Evidence Checker">
-        <p>
-          Connect what you found.
-          <br />
-          Question what it supports.
-        </p>
-      </PageIntro>
+      <PageIntro eyebrow="GIVE EVERY CLAIM A FOUNDATION" title="Evidence Checker" />
+      <WorkspaceGuide module="evidence" resultsId="evidence-evaluate" />
       <Notice title="Reasoning support, with limits">
         <p>
-          Use actual module results and explicit research-design information. Explainable
-          rules help you investigate connections; they do not certify research, grade your
-          work, or replace educator judgment. Claims and notes stay in browser memory.
+          Checks use structured inputs and bound results. They do not certify research.
+          Notes stay local.
         </p>
       </Notice>
       <section className="evidence-mode" aria-label="Evidence workspace selection">

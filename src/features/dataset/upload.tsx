@@ -4,7 +4,13 @@ import { useDataset } from "./session-provider";
 import { examples } from "@/content/examples";
 import exampleData from "@/content/example-data.json";
 import { Icon } from "@/components/ui/icon";
-export function DatasetUpload({ idPrefix = "doctor" }: { idPrefix?: string }) {
+export function DatasetUpload({
+  idPrefix = "doctor",
+  compact = false,
+}: {
+  idPrefix?: string;
+  compact?: boolean;
+}) {
   const {
     dataset,
     pending,
@@ -27,60 +33,77 @@ export function DatasetUpload({ idPrefix = "doctor" }: { idPrefix?: string }) {
         exampleId: id,
       });
   }
+  const chooser = (
+    <div
+      className="upload-zone"
+      data-dragging={dragging}
+      onDragOver={(event) => {
+        event.preventDefault();
+        setDragging(true);
+      }}
+      onDragLeave={() => setDragging(false)}
+      onDrop={(event) => {
+        event.preventDefault();
+        setDragging(false);
+        const files = event.dataTransfer.files;
+        if (files.length !== 1) {
+          reportError("Choose one CSV at a time.");
+          return;
+        }
+        if (files[0]) loadFile(files[0]);
+      }}
+    >
+      <div className="upload-icon">
+        <Icon name="table" />
+      </div>
+      <div>
+        <h2 id={idPrefix + "-upload-heading"}>
+          {dataset ? "Inspect another dataset" : "Start with a dataset"}
+        </h2>
+        <p>Drop one CSV here, or choose a file.</p>
+        <label htmlFor={idPrefix + "-csv-upload"} className="field-label">
+          Local CSV file
+        </label>
+        <input
+          id={idPrefix + "-csv-upload"}
+          type="file"
+          accept=".csv,text/csv"
+          aria-describedby={idPrefix + "-upload-limits " + idPrefix + "-upload-privacy"}
+          onChange={(event) => {
+            const file = event.target.files?.[0];
+            event.target.value = "";
+            if (file) loadFile(file);
+          }}
+        />
+        <p id={idPrefix + "-upload-limits"} className="small-copy">
+          UTF-8 · Comma-separated · Up to 5 MiB, 20,000 rows, 100 columns.
+          <br />
+          Headers up to 256 and cells up to 10,000 UTF-16 code units.
+        </p>
+      </div>
+    </div>
+  );
   return (
     <section
       className="ingestion"
       role="region"
       aria-labelledby={idPrefix + "-upload-heading"}
     >
-      <div
-        className="upload-zone"
-        data-dragging={dragging}
-        onDragOver={(event) => {
-          event.preventDefault();
-          setDragging(true);
-        }}
-        onDragLeave={() => setDragging(false)}
-        onDrop={(event) => {
-          event.preventDefault();
-          setDragging(false);
-          const files = event.dataTransfer.files;
-          if (files.length !== 1) {
-            reportError("Choose one CSV at a time.");
-            return;
+      {compact ? (
+        <details
+          className="method-details"
+          open={
+            !dataset || !!pending || !!error || message.startsWith("Processing canceled")
           }
-          if (files[0]) loadFile(files[0]);
-        }}
-      >
-        <div className="upload-icon">
-          <Icon name="table" />
-        </div>
-        <div>
-          <h2 id={idPrefix + "-upload-heading"}>
-            {dataset ? "Inspect another dataset" : "Start with a dataset"}
-          </h2>
-          <p>Drop one CSV here, or choose a file.</p>
-          <label htmlFor={idPrefix + "-csv-upload"} className="field-label">
-            Local CSV file
-          </label>
-          <input
-            id={idPrefix + "-csv-upload"}
-            type="file"
-            accept=".csv,text/csv"
-            aria-describedby={idPrefix + "-upload-limits " + idPrefix + "-upload-privacy"}
-            onChange={(event) => {
-              const file = event.target.files?.[0];
-              event.target.value = "";
-              if (file) loadFile(file);
-            }}
-          />
-          <p id={idPrefix + "-upload-limits"} className="small-copy">
-            UTF-8 · Comma-separated · Up to 5 MiB, 20,000 rows, 100 columns.
-            <br />
-            Headers up to 256 and cells up to 10,000 UTF-16 code units.
-          </p>
-        </div>
-      </div>
+        >
+          <summary>
+            {dataset ? "Choose or replace the dataset" : "Start with a local CSV"}
+          </summary>
+          {chooser}
+        </details>
+      ) : (
+        chooser
+      )}
       <p id={idPrefix + "-upload-privacy"} className="upload-privacy">
         <Icon name="shield" />
         <span>

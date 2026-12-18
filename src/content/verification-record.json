@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-18",
+  "scope": "Phase 10 v0.2.0-beta local candidate, normal production build",
+  "unitPassed": 746,
+  "browserPassed": 276,
+  "browserSkipped": 3,
+  "engines": ["Chromium", "Firefox", "WebKit"],
+  "githubActions": "Not verified by this execution",
+  "externalStatisticalReview": "Not completed",
+  "classroomEvaluation": "Not completed",
+  "baselineCommit": "dd793cb48e26ff5fcb145bc4818395855f9172ce",
+  "numericComparisons": 361,
+  "verificationSource": "Recorded local command execution; not GitHub Actions"
+}

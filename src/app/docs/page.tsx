@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageIntro, Notice } from "@/components/ui/primitives";
+import { VerificationNav } from "@/components/education/verification-nav";
 import { modules } from "@/content/modules";
 export const metadata: Metadata = { title: "Documentation" };
 export default function Docs() {
@@ -12,20 +13,11 @@ export default function Docs() {
           today.
         </p>
       </PageIntro>
-      <Notice title="Six learning workspaces are available">
-        <p>
-          Upload a public CSV or load a synthetic example in Dataset Doctor. Explore
-          missing values, duplicates, column profiles, distributions, and diagnostic
-          questions. Use the same accepted dataset in Visualization Studio for six chart
-          types, explicit exclusions and local image/data/methodology exports. Bias
-          Explorer adds eight seeded synthetic experiments, with predictions, controls,
-          numerical comparisons and reflection. Statistics Lab adds eight
-          reference-validated methods, supported confidence intervals, study-design
-          confirmations and local analysis exports. Evidence Checker adds structured claim
-          checks, traceable evidence and local reports. Research Readiness adds a
-          session-only project, 24 criteria across eight dimensions, a dependency-ordered
-          action plan, journal, presentation prompts and local reports/manifest.
-        </p>
+      <VerificationNav />
+      <Notice title="Six connected workspaces">
+        Inspect a public or synthetic CSV, explore it, choose a method, and evaluate what
+        it supports. Your data and notes stay in this browser session. Export before
+        leaving.
       </Notice>
       <div className="prose">
         <h2>The connected research workflow</h2>

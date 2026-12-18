@@ -1,6 +1,7 @@
 "use client";
 import { useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
+import { WorkspaceGuide } from "@/components/education/workspace-guide";
 import { PageIntro, Notice } from "@/components/ui/primitives";
 import { experiments, definition, initialConfig } from "@/content/experiments";
 import type { ExperimentConfig, ExperimentId } from "@/types/experiments";
@@ -45,11 +46,14 @@ function Workbench({
           {d.title}
         </h2>
         <p className="body-large">{d.introduction}</p>
-        <ul className="bias-objectives">
-          {d.objectives.map((o) => (
-            <li key={o}>{o}</li>
-          ))}
-        </ul>
+        <details className="method-details">
+          <summary>Learning goals for this experiment</summary>
+          <ul className="bias-objectives">
+            {d.objectives.map((o) => (
+              <li key={o}>{o}</li>
+            ))}
+          </ul>
+        </details>
       </header>
       <ol className="bias-sequence" aria-label="Learning sequence">
         {["Predict", "Experiment", "Observe", "Explain", "Reflect"].map((s, i) => (
@@ -220,7 +224,8 @@ function Workbench({
           <p key={p}>{p}</p>
         ))}
         {simulation.result && (
-          <div className="bias-equations">
+          <details className="bias-equations method-details">
+            <summary>Model equations and data-generating process</summary>
             <h4>Applied data-generating process</h4>
             {simulation.result.equations.map((e) => (
               <p key={e}>{e}</p>
@@ -228,7 +233,7 @@ function Workbench({
             {simulation.result.diagram && (
               <CausalDiagram diagram={simulation.result.diagram} />
             )}
-          </div>
+          </details>
         )}
         <h4>Assumptions</h4>
         <ul>
@@ -310,26 +315,15 @@ export function BiasExplorer() {
         <span>Bias Explorer</span>
       </div>
       <div className="bias-intro">
-        <PageIntro eyebrow="QUESTION THE FIRST IMPRESSION" title="Bias Explorer">
-          <p>
-            Change the conditions.
-            <br />
-            See how the conclusion changes.
-          </p>
-        </PageIntro>
+        <PageIntro eyebrow="QUESTION THE FIRST IMPRESSION" title="Bias Explorer" />
         <div className="bias-intro-note">
           <span className="local-badge">LOCAL · SYNTHETIC · REPRODUCIBLE</span>
-          <p>
-            Eight experiments in statistical reasoning. Make a prediction, change one
-            condition, and explain what you observe.
-          </p>
         </div>
       </div>
+      <WorkspaceGuide module="bias" resultsId="bias-step-3" />
       <Notice title="A safe place to experiment">
         <p>
-          These models use invented data. Your accepted dataset stays separate in Dataset
-          Doctor and Visualization Studio. Notes and simulations remain in browser memory
-          and clear on reload.
+          Invented data only. Your accepted dataset stays separate. Notes clear on reload.
         </p>
       </Notice>
       <section
@@ -354,7 +348,6 @@ export function BiasExplorer() {
                 {String(i + 1).padStart(2, "0")} / {e.difficulty}
               </span>
               <strong>{e.title}</strong>
-              <span>{e.objectives[0]}</span>
               <span aria-hidden="true" className="bias-card-arrow">
                 ↗
               </span>

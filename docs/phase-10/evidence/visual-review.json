@@ -1,0 +1,922 @@
+{
+  "date": "2026-12-18",
+  "scope": "Native Chromium viewport screenshots of the baseline and final normal production build with original synthetic data; reviewed by the coding agent. No real student data or user account screens.",
+  "sourceBaseline": "dd793cb48e26ff5fcb145bc4818395855f9172ce",
+  "candidateBranch": "phase-10/educator-feedback-verification",
+  "images": [
+    {
+      "path": "docs/phase-10/images/after/about-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "127ff9219e4185b2d0a584363b13c944f3f3c82d666ba5602715eed51f16b89d"
+    },
+    {
+      "path": "docs/phase-10/images/after/about-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "4e289d3384c35524485448af25a6b37b43dc1490c14cc550d588261a899774e8"
+    },
+    {
+      "path": "docs/phase-10/images/after/bias-explorer-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "48dc6bfe8779b93981972bd6f13b6667592336a6d65bfdcaabc2f7450851b7c3"
+    },
+    {
+      "path": "docs/phase-10/images/after/bias-explorer-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "c0f34bd57383ec29aaa833641435dd0c5ac74b3e9a0dd00274dd8e1b40a80f97"
+    },
+    {
+      "path": "docs/phase-10/images/after/dataset-doctor-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "810e7e8e1bf53162066d861ee06d7bb60f22d6063cf92081ecf010ae1d0eb3a7"
+    },
+    {
+      "path": "docs/phase-10/images/after/dataset-doctor-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "bb185be9c5a01ebc9f1b87b750445baea10ec94b5a9a9bc9f313e52c573afd81"
+    },
+    {
+      "path": "docs/phase-10/images/after/docs-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "366d947eda7e2c9b2c64590a68b41dbda28d6aa233a856d5bbbda020492becd2"
+    },
+    {
+      "path": "docs/phase-10/images/after/docs-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "512df671e7e0d06f3dc7e043feca61ddfe0966a0f8b6755d03efe14aa6bc5541"
+    },
+    {
+      "path": "docs/phase-10/images/after/evidence-checker-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "1b8bfb105b188c522fc7029c8a58f05f731e7715574cd07fab693def7c67c209"
+    },
+    {
+      "path": "docs/phase-10/images/after/evidence-checker-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "e2496ee79fbb96e1f5eb6a45ed05abbfdd615cccdc47a96c7ad2a22468b9800c"
+    },
+    {
+      "path": "docs/phase-10/images/after/home-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "91472b0fea934c53acd1427c92510ef328afbb69b99eec558976de0f17ce4828"
+    },
+    {
+      "path": "docs/phase-10/images/after/home-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "7a3829c9d331a80d61c1db2b15ce45ef98900a89894bee74d6bbe680d13c5ce3"
+    },
+    {
+      "path": "docs/phase-10/images/after/privacy-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "401da95c82b64d6fbaa970db49bc3618988eda8394bb7f07b1cd163ac14b711a"
+    },
+    {
+      "path": "docs/phase-10/images/after/privacy-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "d5ef0bbae46893d460ff3b7a1c666a6629299a362ccb7bfc43e8f3f1b6fe5314"
+    },
+    {
+      "path": "docs/phase-10/images/after/research-readiness-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "3d7b176ac42aa8cb40d6e306f8169ef57df3e2e0af258f852693549ce868d7ee"
+    },
+    {
+      "path": "docs/phase-10/images/after/research-readiness-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "8bd7ab2d53514a6c5c491719fa7554140966ff659dc1eee83b7b181ba311a725"
+    },
+    {
+      "path": "docs/phase-10/images/after/statistics-lab-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f2a8e67255754d6311e8a61e0e0b7b29bcf1f7d8c14be37d21e3042772da3e80"
+    },
+    {
+      "path": "docs/phase-10/images/after/statistics-lab-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "8db6c5f3916ea871ea2795ef1f78b9ff9c440a0534a115a9facb491fee7cefd7"
+    },
+    {
+      "path": "docs/phase-10/images/after/visualization-studio-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "e30e6fa6767f810d9f4f87b9c1ccfbe7f5afbc73219721945d9d8234decb9ca2"
+    },
+    {
+      "path": "docs/phase-10/images/after/visualization-studio-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "5815272ce79532ba5ba8b8ac85f4c43fda5051a06e1634021cd5f981bf026870"
+    },
+    {
+      "path": "docs/phase-10/images/before/about-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "2a8986458ca5abdd0a368c43728943c87f84e4fb08feff4b372fc4af24b6d64f"
+    },
+    {
+      "path": "docs/phase-10/images/before/about-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "8b50f7e80bba42b64730dda8ff25f916f434a0636e37f23888d6ea0b866bedc5"
+    },
+    {
+      "path": "docs/phase-10/images/before/bias-explorer-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "cde4055350b143099eb0b0113ad5f43b28de498732f5221afbe3af226c5054ed"
+    },
+    {
+      "path": "docs/phase-10/images/before/bias-explorer-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "dc3605394acf9b534fa2c453109c56af62f9e8ba1a9f5dc2a126579253dd639c"
+    },
+    {
+      "path": "docs/phase-10/images/before/dataset-doctor-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "3b419561db384946b47fc05618a20ed76ba147c5ee568c73572fbaf532a4ae06"
+    },
+    {
+      "path": "docs/phase-10/images/before/dataset-doctor-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "161d3a41e5e6d92151132f05a6052e6799c9edcff2af5e7f09fc05c861afc17e"
+    },
+    {
+      "path": "docs/phase-10/images/before/docs-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "11d6999bcdc88ae85ce4e9d85344d5c170fa0ff7f3eded39aa3ce4d33e224209"
+    },
+    {
+      "path": "docs/phase-10/images/before/docs-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "aae14745725416af8667f3236a162ac436a9c057f6d8ee1eb9f68af344d4a323"
+    },
+    {
+      "path": "docs/phase-10/images/before/evidence-checker-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "6d8fed790146eaa6cd9d3fe16a0a05a9f090642862814513c02a4e5586154416"
+    },
+    {
+      "path": "docs/phase-10/images/before/evidence-checker-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "b463de3d762345a4dc9831d8da508968bab2d3ab621f266debf3507e2d77312c"
+    },
+    {
+      "path": "docs/phase-10/images/before/home-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "4a5c4757afe69c40df2c18f141052a59c1b6148bdf978a54adeba94b535922bf"
+    },
+    {
+      "path": "docs/phase-10/images/before/home-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "947e33ea2d36da4bf6db79562fd20c46dedc3903c669cd5434033c3e92962682"
+    },
+    {
+      "path": "docs/phase-10/images/before/privacy-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "52f9b63fa1a752c2ff69a81422a2429fd54d44ef928f4d7965966cfd20d7687f"
+    },
+    {
+      "path": "docs/phase-10/images/before/privacy-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "6b3875a1623dcd3a518a855e4470b1cab256d8839c627c6dfea7bd098c493de9"
+    },
+    {
+      "path": "docs/phase-10/images/before/research-readiness-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "9fb7f27276d3f2e4f013f2e74e9cf10ca1e9b603954b7941342c92541ecf19cf"
+    },
+    {
+      "path": "docs/phase-10/images/before/research-readiness-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "12b360c6c41d5e4d4648b868121bf22087cd14f963a5b8a941e2a2e90f41e812"
+    },
+    {
+      "path": "docs/phase-10/images/before/statistics-lab-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "0444288cf509e58e0091db538b46e7481ee4ce483c122a0002e5fc3ace50f0cf"
+    },
+    {
+      "path": "docs/phase-10/images/before/statistics-lab-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "737f4ef7c6bba6c0909ce98944bd9e151439877aecd4063e058f9eb225daef34"
+    },
+    {
+      "path": "docs/phase-10/images/before/visualization-studio-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "8768427146817a2f57b41368fd7002f2e1318bb0b8e8e4459c0eac8c5ab8aceb"
+    },
+    {
+      "path": "docs/phase-10/images/before/visualization-studio-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "cf09d51ab1856ce49ba098dddd87a8e60182c6fa7fb700230c30d875e23f7e46"
+    },
+    {
+      "path": "docs/phase-10/images/resources/project-workflow-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "ef59ccdc5a10aac49b5b05a92aee258222a0a0c9f4ef704b1e893e9d794c35cb"
+    },
+    {
+      "path": "docs/phase-10/images/resources/project-workflow-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "4ef2496c5971a834f10c2184a76204b918403b8972dd31c66449456315c8c5d1"
+    },
+    {
+      "path": "docs/phase-10/images/resources/project-workflow-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "858349572d896c2f74e6951b74125f59a551dcac4173f45a7e2dfb64b1c34b26"
+    },
+    {
+      "path": "docs/phase-10/images/resources/project-workflow-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "55c1705f40af4dda9f83409e58632d571924c378de622db039d7bc020b1da401"
+    },
+    {
+      "path": "docs/phase-10/images/resources/testing-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "10c1f53afc3cbb2f3981799b17f0620abb03f341419dee44a801c62e66fc0306"
+    },
+    {
+      "path": "docs/phase-10/images/resources/testing-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "9c0183a227d6946e283245027a81bbfef6e12a017eab3c792f2d5a9962747504"
+    },
+    {
+      "path": "docs/phase-10/images/resources/testing-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "496d791f38b9c8b934e4e26457f1202993466acbacfa58ac66002a84d4305dbf"
+    },
+    {
+      "path": "docs/phase-10/images/resources/testing-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "e8b48e5d210098fd6c8af3c3b246215bc771df27e72400cd14160247275c830a"
+    },
+    {
+      "path": "docs/phase-10/images/resources/verify-1440.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "af28d9914b9968ad6268ea01fbcb1b70849778ecb65d300b54100ac9c41fe904"
+    },
+    {
+      "path": "docs/phase-10/images/resources/verify-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "f24a0a6c908549f1c8cbaae4dd75205657375d0a3604cdbf0adae136c03ba0a2"
+    },
+    {
+      "path": "docs/phase-10/images/resources/verify-390.png",
+      "width": 390,
+      "height": 1000,
+      "sha256": "b1018290e5081fbd242173ff53fe9130a6456e0bd65955cbf611acc52d2f5907"
+    },
+    {
+      "path": "docs/phase-10/images/resources/verify-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "11d989f56f1110a1627b399b4809c0d7a9ffd7fac4daf92ac156ab2373d87c88"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/bias-explorer-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "9a6d3b87368d61b3e94fdb1de8ca1d9d4cfe578cee40938e9f7862b4dbdaada6"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/bias-explorer-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "cae2e7c8dc2800c214ccc6f4d7ef71c3aa14075d20c048a8291b2e3903cdaaab"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/dataset-doctor-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "ebed229f4712151af5b8e7e88d4ff0b084d6cb48b8a4618c977c3f8ccaba754f"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/dataset-doctor-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "8da53edcb157c87ca0668cb82be20dd712424f2e52b71fe33d19f1e97c0ccecc"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/evidence-checker-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "e1c361c3d93b3a34b734a1f87066da49f20a9673978d7f3dc016bc50a882ea63"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/evidence-checker-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "4708d9bdeb25c6cba47d31a2a55a10327c7b2d80a8dd776e104a2adeb5f35088"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/research-readiness-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "5635497f252d7d46850cf1eca54a9d14019a3207eb42fb217b2d0a775e577de1"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/research-readiness-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "79d7fe26af9d0c4fe37c4a0674f1eca3f1dda454869480aa3a1b96d584c8bf7b"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/statistics-lab-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "6910c9fa34609f2b89144129fdfe945da26881351b247ca017800dbaf8c1c2f5"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/statistics-lab-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "7cab77af99cd32c44177b2baaddd2e2783bf3b72ed68bbbedabb4b465faf12ac"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/visualization-studio-320.png",
+      "width": 320,
+      "height": 1000,
+      "sha256": "ed211a96e95c0ee1529b2bd486745ff6af28836338582eeba53909d5a595399c"
+    },
+    {
+      "path": "docs/phase-10/images/responsive/visualization-studio-768.png",
+      "width": 768,
+      "height": 1000,
+      "sha256": "f5fb757f909936a880c9f911e3c1d99f59c863d616cb055703734d5b224ca656"
+    }
+  ],
+  "imageCount": 64,
+  "metadataReview": "No EXIF or ancillary image metadata in captured PNGs.",
+  "metrics": [
+    {
+      "phase": "before",
+      "route": "statistics-lab",
+      "width": 1440,
+      "bodyFontSizes": [
+        "13.12px",
+        "13.92px",
+        "14.08px",
+        "14.4px",
+        "15.2px",
+        "16px",
+        "17.92px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "evidence-checker",
+      "width": 1440,
+      "bodyFontSizes": ["14.08px", "16px", "17.92px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "dataset-doctor",
+      "width": 1440,
+      "bodyFontSizes": [
+        "11.52px",
+        "12.48px",
+        "12.8px",
+        "12px",
+        "13.12px",
+        "13.76px",
+        "13.92px",
+        "14.4px",
+        "14.72px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "visualization-studio",
+      "width": 1440,
+      "bodyFontSizes": ["12.8px", "13.28px", "13.44px", "13.6px", "14.08px", "16px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "bias-explorer",
+      "width": 1440,
+      "bodyFontSizes": [
+        "12.8px",
+        "12px",
+        "13.6px",
+        "14.08px",
+        "14.4px",
+        "14.72px",
+        "16px",
+        "17.92px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "research-readiness",
+      "width": 1440,
+      "bodyFontSizes": ["13.6px", "16px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "home",
+      "width": 1440,
+      "bodyFontSizes": [
+        "11.04px",
+        "11.52px",
+        "12.16px",
+        "12px",
+        "13.44px",
+        "13.76px",
+        "14.24px",
+        "14.4px",
+        "16px",
+        "17.28px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "about",
+      "width": 1440,
+      "bodyFontSizes": ["16px", "17.92px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "docs",
+      "width": 1440,
+      "bodyFontSizes": ["14.08px", "16px", "17.92px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "privacy",
+      "width": 1440,
+      "bodyFontSizes": ["14.08px", "16px", "17.92px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "statistics-lab",
+      "width": 390,
+      "bodyFontSizes": [
+        "13.12px",
+        "13.28px",
+        "13.92px",
+        "14.08px",
+        "14.4px",
+        "15.2px",
+        "16.32px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "evidence-checker",
+      "width": 390,
+      "bodyFontSizes": ["13.28px", "14.4px", "16.32px", "16px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "dataset-doctor",
+      "width": 390,
+      "bodyFontSizes": [
+        "11.52px",
+        "12.48px",
+        "12.8px",
+        "12px",
+        "13.12px",
+        "13.44px",
+        "13.76px",
+        "13.92px",
+        "14.4px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "visualization-studio",
+      "width": 390,
+      "bodyFontSizes": ["12.8px", "13.28px", "13.44px", "13.6px", "14.08px", "16px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "bias-explorer",
+      "width": 390,
+      "bodyFontSizes": [
+        "12.8px",
+        "12px",
+        "13.28px",
+        "13.6px",
+        "14.4px",
+        "14.72px",
+        "16.32px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "research-readiness",
+      "width": 390,
+      "bodyFontSizes": ["13.6px", "16px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "home",
+      "width": 390,
+      "bodyFontSizes": [
+        "10.24px",
+        "10.4px",
+        "11.04px",
+        "11.52px",
+        "13.44px",
+        "13.76px",
+        "14.24px",
+        "14.4px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "about",
+      "width": 390,
+      "bodyFontSizes": ["15.04px", "16.32px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "docs",
+      "width": 390,
+      "bodyFontSizes": ["13.28px", "15.04px", "16.32px", "16px"],
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "privacy",
+      "width": 390,
+      "bodyFontSizes": ["13.28px", "15.04px", "16.32px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "statistics-lab",
+      "width": 1440,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "evidence-checker",
+      "width": 1440,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "dataset-doctor",
+      "width": 1440,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "visualization-studio",
+      "width": 1440,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "bias-explorer",
+      "width": 1440,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "research-readiness",
+      "width": 1440,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "home",
+      "width": 1440,
+      "bodyFontSizes": [
+        "11.04px",
+        "11.52px",
+        "12.16px",
+        "12px",
+        "13.44px",
+        "13.76px",
+        "14.24px",
+        "14.4px",
+        "16px",
+        "17.28px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "about",
+      "width": 1440,
+      "bodyFontSizes": ["16px", "17.92px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "docs",
+      "width": 1440,
+      "bodyFontSizes": ["16px", "17.92px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "privacy",
+      "width": 1440,
+      "bodyFontSizes": ["14.08px", "16px", "17.92px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "statistics-lab",
+      "width": 390,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "evidence-checker",
+      "width": 390,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "dataset-doctor",
+      "width": 390,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "visualization-studio",
+      "width": 390,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "bias-explorer",
+      "width": 390,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "research-readiness",
+      "width": 390,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "home",
+      "width": 390,
+      "bodyFontSizes": [
+        "10.24px",
+        "10.4px",
+        "11.04px",
+        "11.52px",
+        "13.44px",
+        "13.76px",
+        "14.24px",
+        "14.4px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "about",
+      "width": 390,
+      "bodyFontSizes": ["15.04px", "16.32px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "docs",
+      "width": 390,
+      "bodyFontSizes": ["15.04px", "16.32px", "16px"],
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "privacy",
+      "width": 390,
+      "bodyFontSizes": ["13.28px", "15.04px", "16.32px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "statistics-lab",
+      "width": 320,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "evidence-checker",
+      "width": 320,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "dataset-doctor",
+      "width": 320,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "visualization-studio",
+      "width": 320,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "bias-explorer",
+      "width": 320,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "research-readiness",
+      "width": 320,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "statistics-lab",
+      "width": 768,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "evidence-checker",
+      "width": 768,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "dataset-doctor",
+      "width": 768,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "visualization-studio",
+      "width": 768,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "bias-explorer",
+      "width": 768,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    },
+    {
+      "phase": "responsive",
+      "route": "research-readiness",
+      "width": 768,
+      "bodyFontSizes": ["16px"],
+      "overflow": false
+    }
+  ],
+  "resources": [
+    {
+      "route": "testing",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "verify",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "project-workflow",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "testing",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "verify",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "project-workflow",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "testing",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "verify",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "project-workflow",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "testing",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "verify",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "project-workflow",
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "limits": "Screenshots cover representative viewport states. Font arrays exclude eyebrows/monospace/some secondary metadata; not a universal text-size assertion. Scrollable data regions are intentional. No human readability score, physical device, native zoom or assistive-technology validation is inferred."
+}

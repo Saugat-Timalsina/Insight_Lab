@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { WorkspaceGuide } from "@/components/education/workspace-guide";
 import { PageIntro, Notice } from "@/components/ui/primitives";
 import { useDataset } from "@/features/dataset/session-provider";
 import { useEvidenceSession } from "@/features/evidence/session-provider";
@@ -980,15 +981,11 @@ export function ResearchReadiness() {
   };
   return (
     <div className="shell module-page readiness-page">
-      <PageIntro eyebrow="06 / RESEARCH READINESS" title="Research Readiness">
-        Bring the question, evidence and remaining work into one transparent review. You
-        provide the reasoning; InsightLab keeps the connections visible.
-      </PageIntro>
+      <PageIntro eyebrow="06 / RESEARCH READINESS" title="Research Readiness" />
+      <WorkspaceGuide module="readiness" />
       <Notice title="Browser memory only · export before leaving">
-        Refresh or closing the tab loses the dataset, project, reviews, journal and
-        responses. Local exports are explicit and may contain private text. No accounts,
-        AI, tracking or remote storage. A completed checklist is not scientific
-        certification.
+        Refresh loses unsaved work. Review local downloads for private text before
+        sharing. A completed checklist is not scientific certification.
       </Notice>
       <div className="readiness-mode readiness-no-print">
         <button
@@ -1032,11 +1029,12 @@ export function ResearchReadiness() {
                 counts and warnings.
               </li>
               <li>
-                Bias concepts: <Link href="/bias-explorer#sampling">sampling</Link>,{" "}
-                <Link href="/bias-explorer#confounding">confounding</Link> and{" "}
-                <Link href="/bias-explorer#missing">missingness</Link> are educational
-                links only. Returning here preserves your real project; reopening the
-                demonstration starts its isolated review again.
+                Bias concepts:{" "}
+                <Link href="/bias-explorer#experiment-sampling">sampling</Link>,{" "}
+                <Link href="/bias-explorer#experiment-confounding">confounding</Link> and{" "}
+                <Link href="/bias-explorer#experiment-missing">missingness</Link> are
+                educational links only. Returning here preserves your real project;
+                reopening the demonstration starts its isolated review again.
               </li>
               <li>
                 Statistics: Pearson association and supported interval computed with

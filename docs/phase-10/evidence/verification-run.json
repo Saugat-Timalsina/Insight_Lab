@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18",
+  "timezone": "America/New_York",
+  "scope": "Final Phase 10 application source, v0.2.0-beta local candidate; normal production build. Only documentation/evidence finalization follows this execution.",
+  "baselineCommit": "dd793cb48e26ff5fcb145bc4818395855f9172ce",
+  "branch": "phase-10/educator-feedback-verification",
+  "node": "24.22.0",
+  "npm": "11.19.1",
+  "playwright": "1.65.2",
+  "unitPassed": 746,
+  "unitFilesPassed": 15,
+  "browserPassed": 276,
+  "browserSkipped": 3,
+  "browserFailed": 0,
+  "browserRetries": 0,
+  "engines": ["Chromium", "Firefox", "WebKit"],
+  "commands": [
+    {
+      "check": "install",
+      "command": "npm ci",
+      "started": "2026-12-18T14:49:24.233987-05:00",
+      "exitCode": 0,
+      "durationSeconds": 4.77
+    },
+    {
+      "check": "types",
+      "command": "npm run typecheck",
+      "started": "2026-12-18T14:49:29.006100-05:00",
+      "exitCode": 0,
+      "durationSeconds": 1.09
+    },
+    {
+      "check": "lint",
+      "command": "npm run lint",
+      "started": "2026-12-18T14:49:30.092824-05:00",
+      "exitCode": 0,
+      "durationSeconds": 2.7
+    },
+    {
+      "check": "format",
+      "command": "npm run format:check",
+      "started": "2026-12-18T14:49:32.789026-05:00",
+      "exitCode": 0,
+      "durationSeconds": 1.89
+    },
+    {
+      "check": "unit",
+      "command": "npm run test:unit",
+      "started": "2026-12-18T14:49:34.683088-05:00",
+      "exitCode": 0,
+      "durationSeconds": 2.13
+    },
+    {
+      "check": "build",
+      "command": "npm run build",
+      "started": "2026-12-18T14:49:36.817977-05:00",
+      "exitCode": 0,
+      "durationSeconds": 6.54
+    },
+    {
+      "check": "browser",
+      "command": "npm run test:e2e",
+      "started": "2026-12-18T14:49:43.357365-05:00",
+      "exitCode": 0,
+      "durationSeconds": 361.0
+    },
+    {
+      "check": "links",
+      "command": "node scripts/check-documentation-links.mjs",
+      "started": "2026-12-18T14:55:44.364358-05:00",
+      "exitCode": 0,
+      "durationSeconds": 0.04
+    }
+  ],
+  "rawLogs": "Git-ignored local logs; omitted from distribution to avoid machine-path disclosures.",
+  "githubActionsClaimed": false,
+  "hostedCandidateTested": false
+}

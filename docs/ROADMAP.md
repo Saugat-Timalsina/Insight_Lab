@@ -1,20 +1,26 @@
 # Development roadmap
 
+## Phase 10 — scoped local candidate (2026-12-18)
+
+Owner authorized readability, transparent testing, independent worked examples and a student research workflow after relaying December 17 stakeholder feedback. All six existing modules and deterministic engines are reused. See [Phase 10](phase-10/PHASE_10_REPORT.md). Publication/deployment require separate approval; statistics/educator, physical-device/AT and educational-effectiveness evaluation remain open. Listing/newsletter/video/Data Playground opportunities are unconfirmed. Unrestricted feature development is not authorized.
+
 ## Current gate
 
-Phase 8 independent audit and localized remediation are complete from 70017d9. All six modules remain implemented locally. See the [audit and conditional release decision](audit/PHASE_8_AUDIT_REPORT.md). **Phase 9A release preparation is authorized; stop before publication or pilot participation.** No remote publication/deployment is authorized.
+All six modules remain implemented. The sanitized v0.1.0-beta source and personal portfolio demonstration were authorized on December 11. Phase 10 local development continues from dd793cb; its final engineering checks pass, while a new push/release/deployment still requires explicit owner approval. Expert statistics/educator, physical-device/AT/zoom, actual hosted-candidate and classroom/participation work remains open. See [Phase 10 readiness](phase-10/RELEASE_READINESS.md).
 
-| Stage                       | Deliverable                                                                           | Status                                                                                    |
-| --------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| 0 Discovery                 | Isolated repository, public-source research, requirements and architecture            | Complete; approved                                                                        |
-| 1 Foundation                | Strict Next/TS/Tailwind, real shell/routes and technical fixture                      | Complete; approved                                                                        |
-| 2 Dataset Doctor            | Local immutable CSV ingestion, profiling and synthetic examples                       | Complete; approved                                                                        |
-| 3 Visualization Studio      | Six charts, numerical alternatives and local exports                                  | Complete; approved                                                                        |
-| 4 Bias Explorer             | All eight seeded experiments with learning workflow                                   | Complete; approved                                                                        |
-| 5 Statistics Lab            | Eight statistical workflows, supported intervals, design guidance and exports         | Implemented; see Phase 5 report                                                           |
-| 6 Evidence Checker          | Structured claims, 30 scoped rules, traceability and local reports                    | Implemented; see Phase 6 report                                                           |
-| 7 Research Readiness        | Eight dimensions, 24 contextual criteria, journal, presentation, reports and manifest | Implemented; see Phase 7 report                                                           |
-| 8 Independent audit/release | Independent scientific/software audit, targeted fixes and release decision            | Independent audit complete; conditional readiness; publication requires separate approval |
+| Stage                        | Deliverable                                                    | Status                                                                           |
+| ---------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| 0 Discovery                  | Requirements, architecture and isolated repository             | Complete; approved                                                               |
+| 1 Foundation                 | Strict Next/TS/Tailwind, routes and technical fixture          | Complete; approved                                                               |
+| 2 Dataset Doctor             | Immutable local CSV profiling                                  | Implemented                                                                      |
+| 3 Visualization Studio       | Six computed charts and local exports                          | Implemented                                                                      |
+| 4 Bias Explorer              | Eight deterministic learning experiments                       | Implemented                                                                      |
+| 5 Statistics Lab             | Eight statistical workflows and supported intervals            | Implemented                                                                      |
+| 6 Evidence Checker           | Thirty structured rules and traceability                       | Implemented                                                                      |
+| 7 Research Readiness         | Twenty-four criteria and connected local review                | Implemented                                                                      |
+| 8 Independent audit          | Scientific/software review and localized fixes                 | Complete; external conditions recorded in dated reports                          |
+| 9 Release preparation        | Sanitized licensed source and portfolio beta                   | v0.1.0-beta published with owner authorization; external validation remains open |
+| 10 Feedback and verification | Readability, worked resources, fresh references and regression | Local v0.2.0-beta candidate complete; publication/deployment approval withheld   |
 
 ## Phase 1 acceptance criteria
 

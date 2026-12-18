@@ -43,13 +43,13 @@ export function PageIntro({
 }: {
   eyebrow: string;
   title: string;
-  children: React.ReactNode;
+  children?: React.ReactNode;
 }) {
   return (
     <header className="page-intro">
       <p className="eyebrow">{eyebrow}</p>
       <h1>{title}</h1>
-      <div className="lede">{children}</div>
+      {children != null && <div className="lede">{children}</div>}
     </header>
   );
 }

@@ -61,6 +61,9 @@ export function SiteHeader() {
           <Link href="/docs" aria-current={path === "/docs" ? "page" : undefined}>
             Documentation
           </Link>
+          <Link href="/testing" aria-current={path === "/testing" ? "page" : undefined}>
+            Testing
+          </Link>
         </nav>
         <span className="foundation-badge">
           <span />
@@ -101,6 +104,12 @@ export function SiteHeader() {
         </Link>
         <Link href="/docs" onClick={close}>
           Documentation
+        </Link>
+        <Link href="/testing" onClick={close}>
+          Testing and verification
+        </Link>
+        <Link href="/verify" onClick={close}>
+          Verify your results
         </Link>
         <Link href="/privacy" onClick={close}>
           Privacy

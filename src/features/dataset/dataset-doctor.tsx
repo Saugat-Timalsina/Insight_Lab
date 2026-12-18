@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import { WorkspaceGuide } from "@/components/education/workspace-guide";
 import { useDataset } from "./session-provider";
 import { DatasetUpload } from "./upload";
 import { ColumnInspector } from "./column-inspector";
@@ -56,11 +57,14 @@ function DatasetWorkspace({ profile }: { profile: DatasetProfile }) {
             </dd>
           </div>
         </dl>
-        <p className="small-copy">
-          Missing means blank or whitespace-only. NA and similar tokens stay literal
-          values. {profile.skippedBlankRecords} wholly blank records skipped. Duplicate
-          counts include occurrences after the first.
-        </p>
+        <details className="method-details">
+          <summary>How missing values and duplicates are counted</summary>
+          <p>
+            Missing means blank or whitespace-only. NA and similar tokens stay literal
+            values. {profile.skippedBlankRecords} wholly blank records skipped. Duplicate
+            counts include occurrences after the first.
+          </p>
+        </details>
       </section>
       <section
         className="column-workspace"
@@ -187,7 +191,9 @@ export function DatasetDoctor() {
         </div>
         <span className="local-badge">Local processing · No account</span>
       </header>
-      <DatasetUpload />
+      {dataset && <WorkspaceGuide module="dataset" resultsId="overview-heading" />}
+      <DatasetUpload compact={!!dataset} />
+      {!dataset && <WorkspaceGuide module="dataset" />}
       {dataset ? (
         <DatasetWorkspace key={dataset.id} profile={dataset} />
       ) : (

@@ -1,5 +1,11 @@
 # InsightLab
 
+**Phase 10 local candidate: v0.2.0-beta.** Scoped readability and verification improvements respond to owner-relayed December 17 educator/stakeholder feedback. The live link below still describes v0.1.0-beta; this branch has not been published or deployed.
+
+[Phase 10 report](docs/phase-10/PHASE_10_REPORT.md) · [testing evidence](docs/phase-10/FINAL_TEST_REPORT.md) · [independent numerical checks](docs/phase-10/STATISTICAL_VERIFICATION_REPORT.md) · [student verification guide](docs/phase-10/USER_VERIFICATION_GUIDE.md) · [before/after screenshots](docs/phase-10/UX_READABILITY_AUDIT.md).
+
+For a local review, use `npm ci`, `npm run dev`, then open `/testing`, `/verify` and `/project-workflow`. These resources are linked from the existing six-module application; no data upload, analytics or backend was added.
+
 **Think critically. Analyze confidently.**
 
 An independent personal research and data-literacy portfolio project by **Saugat Timalsina**, developed with substantial AI assistance. Inspired by public DataJam resources, it was not commissioned by The DataJam and has no official affiliation or endorsement. The application's statistics, simulations and reasoning engines are deterministic; it is not an AI answer generator.
@@ -18,7 +24,7 @@ Getting a chart or p-value is easier than explaining data quality, assumptions a
 | Visualization Studio | Scatter, histogram, bar, box, chronological line and correlation heatmap; numerical alternatives and local exports                         |
 | Bias Explorer        | Eight seeded lessons on Simpson's paradox, sampling, confounding, causation, outliers, misleading charts, missingness and multiple testing |
 | Statistics Lab       | Descriptive summaries, Pearson/Spearman, simple regression, Welch/paired t, one-way ANOVA, chi-square and supported intervals/effects      |
-| Evidence Checker     | Explicit result bindings and30 versioned structured rules, scoped findings and traceability                                                |
+| Evidence Checker     | Explicit result bindings and 30 versioned structured rules, scoped findings and traceability                                               |
 | Research Readiness   | Eight dimensions/24 criteria, contextual reviews, journal, presentation prompts and local reports/manifests                                |
 
 ## Architecture and stack
@@ -87,7 +93,7 @@ Playwright uses production port 3100 and Chromium/Firefox/WebKit; install engine
 
 ## Release, attribution and contribution status
 
-**Feature development is frozen.** The owner authorized publication of the cleared source release. Hosting and binary-artifact notices, public-host controls and external review remain separate requirements in the [release register](docs/release/RELEASE_REQUIREMENTS.md). Limited native Safari 26.5 demo/preview/magnification checks do not replace VoiceOver, native uploads/downloads or physical classroom/mobile testing. No educator, institutional adoption or learning-effectiveness validation has occurred.
+**Development is scoped to the authorized Phase 10 UX/documentation/verification work.** The owner authorized publication of the cleared source release. Hosting and binary-artifact notices, public-host controls and external review remain separate requirements in the [release register](docs/release/RELEASE_REQUIREMENTS.md). Limited native Safari 26.5 demo/preview/magnification checks do not replace VoiceOver, native uploads/downloads or physical classroom/mobile testing. No educator, institutional adoption or learning-effectiveness validation has occurred.
 
 [Apache-2.0 license](LICENSE) · [license scopes and provenance](LICENSE_SCOPE.md) · [third-party notices](THIRD_PARTY_NOTICES.md) · [contributing](CONTRIBUTING.md) · [security policy](SECURITY.md) · [changelog](CHANGELOG.md). System fonts and original SVG assets are used. Academic submission requires explicit instructor permission for AI-assisted development.
 
