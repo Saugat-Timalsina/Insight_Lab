@@ -1,8 +1,8 @@
 # InsightLab
 
-**Phase 10 local candidate: v0.2.0-beta.** Scoped readability and verification improvements respond to owner-relayed December 17 educator/stakeholder feedback. The live link below still describes v0.1.0-beta; this branch has not been published or deployed.
+**v0.2.0-beta** improves readability across all six workspaces, explains how InsightLab is tested, and gives students three worked examples they can reproduce independently.
 
-[Phase 10 report](docs/phase-10/PHASE_10_REPORT.md) · [testing evidence](docs/phase-10/FINAL_TEST_REPORT.md) · [independent numerical checks](docs/phase-10/STATISTICAL_VERIFICATION_REPORT.md) · [student verification guide](docs/phase-10/USER_VERIFICATION_GUIDE.md) · [before/after screenshots](docs/phase-10/UX_READABILITY_AUDIT.md).
+[Phase 10 report](docs/phase-10/PHASE_10_REPORT.md) · [testing evidence](docs/phase-10/FINAL_TEST_REPORT.md) · [independent numerical checks](docs/phase-10/STATISTICAL_VERIFICATION_REPORT.md) · [student verification guide](docs/phase-10/USER_VERIFICATION_GUIDE.md) · [before/after screenshots](docs/phase-10/UX_READABILITY_AUDIT.md) · [release notes](docs/phase-10/RELEASE_NOTES.md).
 
 For a local review, use `npm ci`, `npm run dev`, then open `/testing`, `/verify` and `/project-workflow`. These resources are linked from the existing six-module application; no data upload, analytics or backend was added.
 
@@ -10,7 +10,7 @@ For a local review, use `npm ci`, `npm run dev`, then open `/testing`, `/verify`
 
 An independent personal research and data-literacy portfolio project by **Saugat Timalsina**, developed with substantial AI assistance. Inspired by public DataJam resources, it was not commissioned by The DataJam and has no official affiliation or endorsement. The application's statistics, simulations and reasoning engines are deterministic; it is not an AI answer generator.
 
-Repository: [Saugat-Timalsina/Insight_Lab](https://github.com/Saugat-Timalsina/Insight_Lab). **v0.1.0-beta source release.** Original code is Apache-2.0; original documentation is CC-BY-4.0; specifically listed synthetic data is CC0-1.0. See [exact scopes and provenance](LICENSE_SCOPE.md). [Live beta demonstration](https://insightlab-seven.vercel.app). No passing GitHub CI badge or educator approval is claimed.
+Repository: [Saugat-Timalsina/Insight_Lab](https://github.com/Saugat-Timalsina/Insight_Lab). Original code is Apache-2.0; original documentation is CC-BY-4.0; specifically listed synthetic data is CC0-1.0. See [exact scopes and provenance](LICENSE_SCOPE.md). [Live beta demonstration](https://insightlab-seven.vercel.app). [GitHub releases](https://github.com/Saugat-Timalsina/Insight_Lab/releases).
 
 ![InsightLab landing page](docs/release/images/home-desktop.png)
 
@@ -93,14 +93,14 @@ Playwright uses production port 3100 and Chromium/Firefox/WebKit; install engine
 
 ## Release, attribution and contribution status
 
-**Development is scoped to the authorized Phase 10 UX/documentation/verification work.** The owner authorized publication of the cleared source release. Hosting and binary-artifact notices, public-host controls and external review remain separate requirements in the [release register](docs/release/RELEASE_REQUIREMENTS.md). Limited native Safari 26.5 demo/preview/magnification checks do not replace VoiceOver, native uploads/downloads or physical classroom/mobile testing. No educator, institutional adoption or learning-effectiveness validation has occurred.
+v0.2.0-beta is a portfolio beta for guided exploration with public or synthetic data. Expert statistical review, educator usability, physical device and assistive technology checks, and educational effectiveness evaluation remain open. [Release register](docs/release/RELEASE_REQUIREMENTS.md).
 
 [Apache-2.0 license](LICENSE) · [license scopes and provenance](LICENSE_SCOPE.md) · [third-party notices](THIRD_PARTY_NOTICES.md) · [contributing](CONTRIBUTING.md) · [security policy](SECURITY.md) · [changelog](CHANGELOG.md). System fonts and original SVG assets are used. Academic submission requires explicit instructor permission for AI-assisted development.
 
 Next proposed scope: device/AT and expert/educator review, then a separately authorized supervised synthetic-data pilot. [Roadmap](docs/ROADMAP.md) · [review packet](docs/release/EDUCATOR_REVIEW_PACKET.md) · [pilot plan](docs/release/SUPERVISED_PILOT_PLAN.md) · [portfolio case study](docs/release/PORTFOLIO_CASE_STUDY.md) · [source-based mastery guide](docs/release/TECHNICAL_MASTERY_GUIDE.md). No push, deployment, outreach or participant recruitment is authorized by this README.
 
-## Sanitized distribution candidate
+## Source history and licensing
 
-This public source tree is a sanitized snapshot of private development baseline `30192b1`, not the original development history. The complete original history remains private. Machine-specific paths are replaced with neutral placeholders; private audit diagnostics, original evidence seals and history-identity reports are withheld. [Redaction record](docs/release/PUBLICATION_REDACTIONS.md). Historical phase reports retain their original dated scope.
+The public Git history starts from a sanitized snapshot of private development baseline `30192b1`. The complete original history and backups remain private. Machine-specific paths are replaced with neutral placeholders; private audit diagnostics, original evidence seals and history-identity reports are withheld. [Redaction record](docs/release/PUBLICATION_REDACTIONS.md). Historical phase reports retain their original dated scope.
 
 Source publication and the scoped licenses were authorized by the owner on 2026-12-11. Third-party notices retain their original terms. The owner separately authorized the Vercel Hobby portfolio demonstration; device/assistive-technology and educator validation remain open. No paid services or participant recruitment are authorized. Voluntary listing by an educational organization would not imply official endorsement.

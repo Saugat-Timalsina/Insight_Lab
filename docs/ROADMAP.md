@@ -1,12 +1,12 @@
 # Development roadmap
 
-## Phase 10 — scoped local candidate (2026-12-18)
+## Phase 10 — v0.2.0-beta (2026-12-18)
 
-Owner authorized readability, transparent testing, independent worked examples and a student research workflow after relaying December 17 stakeholder feedback. All six existing modules and deterministic engines are reused. See [Phase 10](phase-10/PHASE_10_REPORT.md). Publication/deployment require separate approval; statistics/educator, physical-device/AT and educational-effectiveness evaluation remain open. Listing/newsletter/video/Data Playground opportunities are unconfirmed. Unrestricted feature development is not authorized.
+Owner authorized readability, transparent testing, independent worked examples and a student research workflow after relaying December 17 stakeholder feedback. All six existing modules and deterministic engines are reused. See [Phase 10](phase-10/PHASE_10_REPORT.md). The owner authorized this beta release. Expert statistical review, educator usability, physical device and assistive technology checks, and classroom evaluation remain open. Listing/newsletter/video/Data Playground opportunities are unconfirmed. Unrestricted feature development is not authorized.
 
 ## Current gate
 
-All six modules remain implemented. The sanitized v0.1.0-beta source and personal portfolio demonstration were authorized on December 11. Phase 10 local development continues from dd793cb; its final engineering checks pass, while a new push/release/deployment still requires explicit owner approval. Expert statistics/educator, physical-device/AT/zoom, actual hosted-candidate and classroom/participation work remains open. See [Phase 10 readiness](phase-10/RELEASE_READINESS.md).
+All six modules remain implemented. The sanitized v0.1.0-beta source and personal portfolio demonstration were authorized on December 11. The owner authorized the v0.2.0-beta GitHub release and deployment to the existing Vercel project. Future releases require their own approval. See the [release notes](phase-10/RELEASE_NOTES.md) and [external evaluation tasks](phase-10/EXTERNAL_EVALUATION.md).
 
 | Stage                        | Deliverable                                                    | Status                                                                           |
 | ---------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------- |
@@ -20,7 +20,7 @@ All six modules remain implemented. The sanitized v0.1.0-beta source and persona
 | 7 Research Readiness         | Twenty-four criteria and connected local review                | Implemented                                                                      |
 | 8 Independent audit          | Scientific/software review and localized fixes                 | Complete; external conditions recorded in dated reports                          |
 | 9 Release preparation        | Sanitized licensed source and portfolio beta                   | v0.1.0-beta published with owner authorization; external validation remains open |
-| 10 Feedback and verification | Readability, worked resources, fresh references and regression | Local v0.2.0-beta candidate complete; publication/deployment approval withheld   |
+| 10 Feedback and verification | Readability, worked resources, fresh references and regression | v0.2.0-beta release approved                                                     |
 
 ## Phase 1 acceptance criteria
 

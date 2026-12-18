@@ -1,8 +1,13 @@
 # Changelog
 
-## v0.2.0-beta — local candidate, unpublished (2026-12-18)
+## v0.2.0-beta (2026-12-18)
 
-Readability improvements across all six tools, progressive disclosure and task/result navigation; new testing/verification and illustrative workflow pages; three independently checked synthetic worked datasets; fresh numerical and browser regressions. No formula, worker/provider or privacy-boundary change; no production release. [Phase 10 report](docs/phase-10/PHASE_10_REPORT.md).
+- Increased instructional text size, shortened repeated introductions, and made each workspace's next action easier to find. Optional explanations and recommendations can be expanded as needed.
+- Added Testing and Verification, Verify Your Results, and a ten-stage student research workflow. Three downloadable synthetic CSVs accompany worked calculations.
+- Added independent NumPy/SciPy reference cases and browser tests for worked results, keyboard interaction, reflow and local data handling.
+- Preserved all six workspaces, statistical conventions, local processing, existing license grants and third-party notices.
+
+[Release notes](docs/phase-10/RELEASE_NOTES.md) · [Phase 10 test report](docs/phase-10/FINAL_TEST_REPORT.md).
 
 ## v0.1.0-beta — source release (2026-12-11)
 

@@ -4,8 +4,7 @@ import { PageIntro } from "@/components/ui/primitives";
 import { VerificationNav } from "@/components/education/verification-nav";
 import record from "@/content/verification-record.json";
 export const metadata: Metadata = { title: "Testing and Verification" };
-const source =
-  "https://github.com/Saugat-Timalsina/Insight_Lab/blob/dd793cb48e26ff5fcb145bc4818395855f9172ce/";
+const source = "https://github.com/Saugat-Timalsina/Insight_Lab/blob/v0.2.0-beta/";
 export default function TestingPage() {
   return (
     <article className="shell reading-page wide-reading">
@@ -95,29 +94,26 @@ npm run build
 npm run test:e2e
 node scripts/check-documentation-links.mjs`}</code>
           </pre>
-          <p>
-            Source evidence:{" "}
-            <a href={source + "docs/audit/STATISTICAL_VALIDATION.md"}>
-              independent numerical references
-            </a>
-            , <a href={source + "docs/audit/TEST_QUALITY_AUDIT.md"}>test scope</a>,{" "}
-            <a href={source + "docs/audit/ACCESSIBILITY_AUDIT.md"}>
-              accessibility limits
-            </a>{" "}
-            and <a href={source + "docs/STATISTICAL_METHODS.md"}>method definitions</a>.
-            These links pin the published beta evidence; they do not claim Phase 10 has
-            been published.
-          </p>
-          <p>
-            The Phase 10 candidate also contains dated execution records, per-result
-            comparisons and generators under <code>docs/phase-10/</code> and{" "}
-            <code>scripts/</code>. Those changes require owner approval before appearing
-            in the{" "}
-            <a href="https://github.com/Saugat-Timalsina/Insight_Lab">
-              public repository
-            </a>
-            .
-          </p>
+          <ul>
+            <li>
+              <a href={source + "docs/phase-10/FINAL_TEST_REPORT.md"}>
+                Test results and accessibility checks
+              </a>
+            </li>
+            <li>
+              <a href={source + "docs/phase-10/STATISTICAL_VERIFICATION_REPORT.md"}>
+                Independent numerical comparisons
+              </a>
+            </li>
+            <li>
+              <a href={source + "scripts/phase10-statistical-reference.py"}>
+                Python reference generator
+              </a>
+            </li>
+            <li>
+              <a href={source + "docs/STATISTICAL_METHODS.md"}>Method definitions</a>
+            </li>
+          </ul>
         </details>
         <h2>Privacy and security checks</h2>
         <p>

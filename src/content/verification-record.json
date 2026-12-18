@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "scope": "Phase 10 v0.2.0-beta local candidate, normal production build",
+  "scope": "Phase 10 local regression run for v0.2.0-beta, normal production build",
   "unitPassed": 746,
   "browserPassed": 276,
   "browserSkipped": 3,
